@@ -83,6 +83,8 @@ jobs:
             fi
             xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularBars 4 || true
             xcrun simctl install "$UDID" "$APP"
+            # review video (App Review attachment): the whole tour on the iPhone pass
+            VIDPID=""; [ "$TAG" = iphone69 ] && { xcrun simctl io "$UDID" recordVideo --codec=h264 --force "$D/raw-tour.mov" >/dev/null 2>&1 & VIDPID=$!; sleep 2; }
             xcrun simctl launch --console-pty "$UDID" "$BID" > "$D/app.log" 2>&1 & APPPID=$!
             seen=""
             DATA=""
@@ -102,6 +104,18 @@ jobs:
               kill -0 $APPPID 2>/dev/null || { echo "app exited"; break; }
             done
             kill $APPPID 2>/dev/null || true
+            if [ -n "$VIDPID" ]; then
+              kill -INT $VIDPID 2>/dev/null || true; sleep 5
+              # landscape game in a portrait framebuffer: turn it, 1280 px wide, small enough for App Review
+              if command -v ffmpeg >/dev/null; then
+                fw=$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0 "$D/raw-tour.mov" 2>/dev/null || true); echo "raw video size $fw"
+                VF="scale=1280:-2"; [ "${fw%%,*}" -lt "${fw##*,}" ] 2>/dev/null && VF="transpose=2,$VF" # same turn as the shots (sips -r 270)
+                ffmpeg -loglevel error -y -i "$D/raw-tour.mov" -vf "$VF" -c:v libx264 -preset veryfast -crf 28 -pix_fmt yuv420p -an "$D/tour.mp4" || true
+              else
+                avconvert --source "$D/raw-tour.mov" --preset Preset1280x720 --output "$D/tour.mp4" --replace || true
+              fi
+              rm -f "$D/raw-tour.mov"; ls -la "$D"/tour.mp4 2>/dev/null || echo "no tour video"
+            fi
             # the game's own frame per shot (DevAutoplay ScreenCapture, exact store size, never rotated) beats the simctl capture
             mkdir -p "$D/u"; [ -n "$DATA" ] && cp "$DATA"/Documents/shot-*.png "$D/u/" 2>/dev/null || true
             echo "unity frames: $(ls "$D/u" | wc -l)"
