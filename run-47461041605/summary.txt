@@ -1,0 +1,22 @@
+casino run 47461041605
+app AmysTastyIsland.app com.nyrathen.tastyisland 2.1.0 (51)
+device iPhone_18_Pro_Max 2E87A852-7C24-466D-96AE-9F1A90009DE4 iOS-27-2
+boot rc=0
+bootstatus rc=0
+scene intro first content after about 15 s
+scene intro process alive (pid ?)
+scene intro: 61 log lines, '[Tasty] start' lines: 1
+scene board first content after about 15 s
+scene board process alive (pid ?)
+scene board: 62 log lines, '[Tasty] start' lines: 1
+scene shop first content after about 15 s
+scene shop process alive (pid ?)
+scene shop: 61 log lines, '[Tasty] start' lines: 1
+video walkthrough.mp4 14404362 bytes
+content intro.png colours=525 top=18.0%
+content board.png colours=986 top=19.5%
+content shop.png colours=455 top=28.5%
+scene differs intro vs board diff=46.4 (-tishot ignored if equal)
+scene differs intro vs shop diff=48.1 (-tishot ignored if equal)
+scene differs board vs shop diff=56.3 (-tishot ignored if equal)
+RESULT OK
