@@ -115,6 +115,8 @@ jobs:
                 avconvert --source "$D/raw-tour.mov" --preset Preset1280x720 --output "$D/tour.mp4" --replace || true
               fi
               rm -f "$D/raw-tour.mov"; ls -la "$D"/tour.mp4 2>/dev/null || echo "no tour video"
+              # run 47455370053: avconvert gave 203 MB and GitHub refuses files over 100 MB; push it in parts
+              if [ -f "$D/tour.mp4" ] && [ $(stat -f%z "$D/tour.mp4") -gt 95000000 ]; then split -b 90m "$D/tour.mp4" "$D/tour.mp4.part-"; rm "$D/tour.mp4"; ls -la "$D"/tour.mp4.part-*; fi
             fi
             # the game's own frame per shot (DevAutoplay ScreenCapture, exact store size, never rotated) beats the simctl capture
             mkdir -p "$D/u"; [ -n "$DATA" ] && cp "$DATA"/Documents/shot-*.png "$D/u/" 2>/dev/null || true
