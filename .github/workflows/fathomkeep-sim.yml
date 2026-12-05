@@ -39,6 +39,7 @@ jobs:
           test -d "$RUNNER_TEMP/b/iOSSim/Unity-iPhone.xcodeproj"
           # fk-boot: which engine library the simulator export links (sim2 logged "debug build True", device export has Libraries/libiPhone-lib.a)
           ( cd "$RUNNER_TEMP/b/iOSSim" && find . \( -name '*.a' -o -name '*.framework' -o -name '*.dylib' \) -not -path './Il2CppOutputProject/*' -exec ls -ld {} \; | head -40 ) || true
+          ( cd "$RUNNER_TEMP/b/iOSSim" && ls -la | grep -iE 'launch|storyboard' ; plutil -p Info.plist | grep -iE 'launch|storyboard' ) || true
           ( cd "$RUNNER_TEMP/b/iOSSim/Frameworks/UnityRuntime.framework" 2>/dev/null && ls -laR . | head -30 && plutil -p Info.plist 2>/dev/null | head -30 ) || true
           grep -oE '"?[A-Za-z0-9_./-]*(iPhone-lib|UnityRuntime|Unity[A-Za-z]*\.a|\.framework)[A-Za-z0-9_./-]*"?' "$RUNNER_TEMP/b/iOSSim/Unity-iPhone.xcodeproj/project.pbxproj" | sort -u | head -30 || true
           xcodebuild -version
