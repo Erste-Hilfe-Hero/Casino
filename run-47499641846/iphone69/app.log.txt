@@ -1,0 +1,481 @@
+[Boot] t=0.034 utc=08:46:03.280 dt=0.000 scene loaded, boot start
+[Boot] t=0.042 utc=08:46:03.288 dt=0.009 awake
+[Fathomkeep] art manifest zones 8 anims 89 sprites 918
+[Boot] t=0.060 utc=08:46:03.305 dt=0.018 art manifest + ui
+[Boot] t=0.082 utc=08:46:03.327 dt=0.022 state
+[Boot] t=0.085 utc=08:46:03.330 dt=0.003 game + audio
+[Boot] t=0.171 utc=08:46:03.417 dt=0.087 canvas + loading screen
+[Boot] t=0.171 utc=08:46:03.417 dt=0.000 game root awake done
+[Fathomkeep] boot 1.0.0 IPhonePlayer 1320x2868 gfx Metal
+[Boot] t=0.185 utc=08:46:03.430 dt=0.013 loading screen frame
+[Boot] t=0.266 utc=08:46:03.511 dt=0.081 stage battle view
+[Boot] t=2.234 utc=08:46:05.480 dt=1.969 frame 1 rendered
+[Boot] t=2.772 utc=08:46:06.018 dt=0.538 stage hud + tab
+[Boot] t=2.881 utc=08:46:06.126 dt=0.108 frame 2 rendered
+[Fathomkeep] graphics high msaa 4 1320x2868
+[Boot] t=3.063 utc=08:46:06.309 dt=0.183 world rules + graphics
+[Fathomkeep] debug build True define DEVELOPMENT_BUILD False DEBUG False
+[Boot] t=3.076 utc=08:46:06.321 dt=0.013 world tour state
+[Boot] t=3.103 utc=08:46:06.349 dt=0.027 world sim
+[Fathomkeep] world view ready, island 0 unlocked 6 shaders Fathomkeep/World / Fathomkeep/WorldFx
+[Boot] t=3.267 utc=08:46:06.513 dt=0.164 world view
+[Boot] t=3.498 utc=08:46:06.743 dt=0.231 world hud
+[Boot] t=3.498 utc=08:46:06.744 dt=0.001 loading screen built
+[Fathomkeep] world mode: island 0 unlocked 6 dmg 2.60K hp 52.0K items 15
+[Boot] t=3.499 utc=08:46:06.744 dt=0.000 world enter
+[Store] connecting, 21 products
+[Boot] t=3.577 utc=08:46:06.822 dt=0.079 iap init
+[Boot] t=3.577 utc=08:46:06.822 dt=0.000 wake hooks
+[Boot] t=3.577 utc=08:46:06.822 dt=0.000 notify cancel
+[Fathomkeep] ready lang en stage 47 best 47 pearls 4.82B tokens 86 demo True
+[Boot] t=3.597 utc=08:46:06.842 dt=0.020 start end
+[Boot] t=3.810 utc=08:46:07.055 dt=0.213 frame 3 rendered
+[Boot] t=3.822 utc=08:46:07.068 dt=0.013 first update
+[Boot] t=3.935 utc=08:46:07.180 dt=0.112 music zone 0 built
+[Store] products fetch failed Retrieve Products failed, and could not retrieve any products.
+[Autoplay] shot-40-shop-offers
+[Boot] t=8.172 utc=08:46:11.417 dt=4.237 shot 40-shop-offers
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 56
+[Autoplay] shot-41-tide-pass
+[Boot] t=18.271 utc=08:46:21.517 dt=10.100 shot 41-tide-pass
+[Autoplay] shot-42-loyalty
+[Boot] t=23.771 utc=08:46:27.016 dt=5.500 shot 42-loyalty
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 58
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 59
+[Autoplay] shot-43-post-offers
+[Boot] t=36.440 utc=08:46:39.685 dt=12.669 shot 43-post-offers
+[Autoplay] shot-44-return
+[Boot] t=41.941 utc=08:46:45.187 dt=5.502 shot 44-return
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 55
+[Autoplay] shot-45-purchase-done
+[Boot] t=47.957 utc=08:46:51.202 dt=6.015 shot 45-purchase-done
+[Autoplay] shot-46-odds-vip
+[Boot] t=52.939 utc=08:46:56.185 dt=4.983 shot 46-odds-vip
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 61
+[Autoplay] shot-progress-1-tree-new-layer
+[Boot] t=58.958 utc=08:47:02.203 dt=6.018 shot progress-1-tree-new-layer
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 60
+[Autoplay] shot-progress-2-tree-page2
+[Boot] t=65.506 utc=08:47:08.752 dt=6.548 shot progress-2-tree-page2
+[Autoplay] shot-progress-3-talents
+[Boot] t=71.023 utc=08:47:14.269 dt=5.517 shot progress-3-talents
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 60
+[Autoplay] shot-progress-4-research
+[Boot] t=78.057 utc=08:47:21.302 dt=7.033 shot progress-4-research
+[Autoplay] shot-progress-5-depths
+[Boot] t=84.072 utc=08:47:27.317 dt=6.015 shot progress-5-depths
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 60
+[Autoplay] shot-progress-5b-depths-deep
+[Boot] t=90.088 utc=08:47:33.334 dt=6.017 shot progress-5b-depths-deep
+[Fathomkeep] language fr
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 36
+[Autoplay] shot-progress-5c-depths-gate-fr
+[Boot] t=96.609 utc=08:47:39.854 dt=6.520 shot progress-5c-depths-gate-fr
+[Fathomkeep] language en
+[Autoplay] shot-progress-6-milestones
+[Boot] t=102.657 utc=08:47:45.902 dt=6.048 shot progress-6-milestones
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 61
+[Autoplay] shot-progress-7-tower-list
+[Boot] t=108.274 utc=08:47:51.519 dt=5.617 shot progress-7-tower-list
+[ui] panel screen 1320x2868 safe (x:0.00, y:102.00, width:1320.00, height:2580.00)
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 61
+[Autoplay] shot-01-world-sunreef
+[Boot] t=119.133 utc=08:48:02.379 dt=10.859 shot 01-world-sunreef
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 60
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 60
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 60
+[Autoplay] shot-02-world-fight
+[Boot] t=152.443 utc=08:48:35.688 dt=33.309 shot 02-world-fight
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 60
+[Boot] t=165.864 utc=08:48:49.110 dt=13.422 music zone 1 built
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 44
+[Autoplay] shot-03-world-kelp-forest
+[Boot] t=171.422 utc=08:48:54.667 dt=5.558 shot 03-world-kelp-forest
+[Boot] t=176.168 utc=08:48:59.413 dt=4.746 music zone 2 built
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 59
+[Autoplay] shot-04-world-coral-gorge
+[Boot] t=181.756 utc=08:49:05.001 dt=5.588 shot 04-world-coral-gorge
+[Boot] t=186.578 utc=08:49:09.824 dt=4.822 music zone 4 built
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 60
+[Autoplay] shot-05-world-twilight
+[Boot] t=192.173 utc=08:49:15.418 dt=5.595 shot 05-world-twilight
+[Boot] t=198.404 utc=08:49:21.649 dt=6.231 music zone 5 built
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 59
+[Autoplay] shot-06-world-ice-grotto
+[Boot] t=204.027 utc=08:49:27.273 dt=5.624 shot 06-world-ice-grotto
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 173M fps 60
+[Autoplay] shot-07-world-guardian-gate
+[Boot] t=216.040 utc=08:49:39.285 dt=12.013 shot 07-world-guardian-gate
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-08-world-guardian-fight
+[Boot] t=239.107 utc=08:50:02.352 dt=23.067 shot 08-world-guardian-fight
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 33
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 61
+[Autoplay] shot-08b-combat-elite-traits
+[Boot] t=257.573 utc=08:50:20.819 dt=18.467 shot 08b-combat-elite-traits
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 61
+[Autoplay] shot-08c-guardian-enraged-warning
+[Boot] t=265.273 utc=08:50:28.518 dt=7.700 shot 08c-guardian-enraged-warning
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 57
+[Autoplay] shot-fight-01-skill-bar
+[Boot] t=273.207 utc=08:50:36.452 dt=7.934 shot fight-01-skill-bar
+[Fathomkeep] tour skill 0 cast True usable True slot 2
+[Autoplay] shot-fight-02-riptide-whirl
+[Boot] t=279.108 utc=08:50:42.353 dt=5.901 shot fight-02-riptide-whirl
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] tour skill 1 cast True usable True slot 4
+[Autoplay] shot-fight-03-depth-light
+[Boot] t=289.323 utc=08:50:52.568 dt=10.215 shot fight-03-depth-light
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 59
+[Fathomkeep] tour skill 2 cast False usable False slot -1
+[Autoplay] shot-fight-04-anchor-drop
+[Boot] t=296.475 utc=08:50:59.720 dt=7.152 shot fight-04-anchor-drop
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 23
+[Fathomkeep] tour numbers 0 combo 4 clear none
+[Autoplay] shot-fight-05-guardian-number-lane
+[Boot] t=308.822 utc=08:51:12.067 dt=12.347 shot fight-05-guardian-number-lane
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 61
+[Fathomkeep] tour rush started True wave 1
+[Boot] t=316.777 utc=08:51:20.023 dt=7.956 music zone 7 built
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-fight-06-rush-wave-1
+[Boot] t=321.638 utc=08:51:24.884 dt=4.861 shot fight-06-rush-wave-1
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 51
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-fight-07-rush-wave-4
+[Boot] t=344.556 utc=08:51:47.801 dt=22.918 shot fight-07-rush-wave-4
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 61
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] tour rush wave 4 beaten 3 left 17.9
+[Autoplay] shot-fight-08-rush-result
+[Boot] t=408.457 utc=08:52:51.703 dt=63.901 shot fight-08-rush-result
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-fight-09-hud-new-player
+[Boot] t=439.990 utc=08:53:23.235 dt=31.533 shot fight-09-hud-new-player
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 61
+[Autoplay] shot-fight-10-hud-after-tutorial
+[Boot] t=457.724 utc=08:53:40.970 dt=17.734 shot fight-10-hud-after-tutorial
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-fight-11-hud-after-guardian-1
+[Boot] t=465.807 utc=08:53:49.052 dt=8.083 shot fight-11-hud-after-guardian-1
+[Fathomkeep] tour reveal stage 3 seen 14
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-09-world-toasts-banner
+[Boot] t=474.388 utc=08:53:57.634 dt=8.582 shot 09-world-toasts-banner
+[Boot] t=478.642 utc=08:54:01.888 dt=4.254 music zone 3 built
+[Autoplay] shot-10-backpack
+[Boot] t=482.190 utc=08:54:05.435 dt=3.547 shot 10-backpack
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-11-weapon
+[Boot] t=488.723 utc=08:54:11.968 dt=6.533 shot 11-weapon
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 61
+[Autoplay] shot-12-shipyard
+[Boot] t=500.040 utc=08:54:23.286 dt=11.318 shot 12-shipyard
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-13-shop-stats
+[Boot] t=507.056 utc=08:54:30.301 dt=7.016 shot 13-shop-stats
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 36
+[Autoplay] shot-14-shop-chests
+[Boot] t=526.391 utc=08:54:49.636 dt=19.335 shot 14-shop-chests
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-15-shop-echoes
+[Boot] t=539.074 utc=08:55:02.320 dt=12.683 shot 15-shop-echoes
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-16-shop-crystals
+[Boot] t=547.091 utc=08:55:10.337 dt=8.017 shot 16-shop-crystals
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 58
+[Autoplay] shot-17-chest-opened
+[Boot] t=557.241 utc=08:55:20.486 dt=10.150 shot 17-chest-opened
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-18-odds
+[Boot] t=569.557 utc=08:55:32.803 dt=12.316 shot 18-odds
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-gear-1-compare
+[Boot] t=577.141 utc=08:55:40.386 dt=7.584 shot gear-1-compare
+[Autoplay] shot-gear-2-substat-odds
+[Boot] t=584.160 utc=08:55:47.405 dt=7.018 shot gear-2-substat-odds
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 61
+[Autoplay] shot-gear-3-codex
+[Boot] t=592.893 utc=08:55:56.138 dt=8.733 shot gear-3-codex
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-gear-4-chest-glow
+[Boot] t=598.356 utc=08:56:01.601 dt=5.464 shot gear-4-chest-glow
+[Autoplay] shot-gear-5-chest-reveal
+[Boot] t=605.492 utc=08:56:08.737 dt=7.136 shot gear-5-chest-reveal
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-19-vip
+[Boot] t=610.974 utc=08:56:14.219 dt=5.482 shot 19-vip
+[Autoplay] shot-20-coral-tree
+[Boot] t=617.507 utc=08:56:20.753 dt=6.533 shot 20-coral-tree
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 17
+[Autoplay] shot-21-world-map
+[Boot] t=623.060 utc=08:56:26.306 dt=5.553 shot 21-world-map
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-22-island
+[Boot] t=631.158 utc=08:56:34.403 dt=8.098 shot 22-island
+[Autoplay] shot-23-league
+[Boot] t=637.706 utc=08:56:40.951 dt=6.548 shot 23-league
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 56
+[Autoplay] shot-24-tasks
+[Boot] t=643.724 utc=08:56:46.969 dt=6.018 shot 24-tasks
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 59
+[Autoplay] shot-25-post
+[Boot] t=650.759 utc=08:56:54.005 dt=7.035 shot 25-post
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 58
+[Autoplay] shot-26-tower
+[Boot] t=659.824 utc=08:57:03.070 dt=9.065 shot 26-tower
+[Autoplay] shot-27-settings
+[Boot] t=665.945 utc=08:57:09.190 dt=6.120 shot 27-settings
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-28-medal
+[Boot] t=672.490 utc=08:57:15.736 dt=6.546 shot 28-medal
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-29-death
+[Boot] t=680.057 utc=08:57:23.302 dt=7.566 shot 29-death
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-30-tower-fight
+[Boot] t=691.405 utc=08:57:34.650 dt=11.348 shot 30-tower-fight
+[Fathomkeep] language de
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-31-world-de
+[Boot] t=703.790 utc=08:57:47.036 dt=12.385 shot 31-world-de
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-32-shop-de
+[Boot] t=710.357 utc=08:57:53.602 dt=6.567 shot 32-shop-de
+[Autoplay] shot-33-backpack-de
+[Boot] t=717.991 utc=08:58:01.236 dt=7.633 shot 33-backpack-de
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] language es
+[Autoplay] shot-34-world-es
+[Boot] t=728.325 utc=08:58:11.571 dt=10.335 shot 34-world-es
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-35-backpack-es
+[Boot] t=739.475 utc=08:58:22.721 dt=11.150 shot 35-backpack-es
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 59
+[Fathomkeep] language fr
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 58
+[Autoplay] shot-36-shop-fr
+[Boot] t=751.105 utc=08:58:34.350 dt=11.629 shot 36-shop-fr
+[Fathomkeep] language pt
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 58
+[Autoplay] shot-37-tasks-pt
+[Boot] t=761.224 utc=08:58:44.469 dt=10.119 shot 37-tasks-pt
+[Fathomkeep] language en
+[Autoplay] shot-hud-01-diver-look
+[Boot] t=768.807 utc=08:58:52.053 dt=7.583 shot hud-01-diver-look
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 43
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-hud-02-look-window
+[Boot] t=783.022 utc=08:59:06.267 dt=14.215 shot hud-02-look-window
+[Autoplay] shot-hud-03-look-window-2
+[Boot] t=789.559 utc=08:59:12.804 dt=6.537 shot hud-03-look-window-2
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-hud-04-toast-above-window
+[Boot] t=795.558 utc=08:59:18.803 dt=5.999 shot hud-04-toast-above-window
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-hud-05-purchase-confirm
+[Boot] t=809.207 utc=08:59:32.452 dt=13.649 shot hud-05-purchase-confirm
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] language de
+[Autoplay] shot-hud-06-settings-de
+[Boot] t=817.289 utc=08:59:40.534 dt=8.082 shot hud-06-settings-de
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] language en
+[Autoplay] shot-hud-07-gift-timer
+[Boot] t=824.724 utc=08:59:47.970 dt=7.435 shot hud-07-gift-timer
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-hud-08-guardian-bar-phase2
+[Boot] t=834.573 utc=08:59:57.819 dt=9.849 shot hud-08-guardian-bar-phase2
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 61
+[Autoplay] shot-meta-01-tutorial-swim
+[Boot] t=844.776 utc=09:00:08.021 dt=10.202 shot meta-01-tutorial-swim
+[Autoplay] shot-meta-02-tutorial-harpoon
+[Boot] t=851.093 utc=09:00:14.339 dt=6.318 shot meta-02-tutorial-harpoon
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-meta-03-tutorial-essence
+[Boot] t=859.973 utc=09:00:23.219 dt=8.880 shot meta-03-tutorial-essence
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-meta-04-tutorial-shop
+[Boot] t=866.289 utc=09:00:29.535 dt=6.316 shot meta-04-tutorial-shop
+[Autoplay] shot-meta-05-tutorial-guardian
+[Boot] t=872.675 utc=09:00:35.920 dt=6.386 shot meta-05-tutorial-guardian
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-meta-06-tutorial-map
+[Boot] t=878.990 utc=09:00:42.236 dt=6.315 shot meta-06-tutorial-map
+[Fathomkeep] language de
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-meta-07-tutorial-de
+[Boot] t=885.257 utc=09:00:48.503 dt=6.267 shot meta-07-tutorial-de
+[Fathomkeep] language en
+[Autoplay] shot-meta-08-achievement-toast
+[Boot] t=891.673 utc=09:00:54.918 dt=6.415 shot meta-08-achievement-toast
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-meta-09-achievements
+[Boot] t=897.773 utc=09:01:01.019 dt=6.101 shot meta-09-achievements
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-meta-10-hud-profile-button
+[Boot] t=904.924 utc=09:01:08.169 dt=7.150 shot meta-10-hud-profile-button
+[Autoplay] shot-meta-11-profile
+[Boot] t=910.607 utc=09:01:13.852 dt=5.683 shot meta-11-profile
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-meta-12-avatars
+[Boot] t=917.240 utc=09:01:20.486 dt=6.634 shot meta-12-avatars
+[Autoplay] shot-meta-13-achievements-claimed
+[Boot] t=924.792 utc=09:01:28.038 dt=7.552 shot meta-13-achievements-claimed
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-meta-14-statistics
+[Boot] t=931.827 utc=09:01:35.073 dt=7.035 shot meta-14-statistics
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-meta-15-rank-up
+[Boot] t=940.440 utc=09:01:43.686 dt=8.613 shot meta-15-rank-up
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-meta-16-settings-buttons
+[Boot] t=946.957 utc=09:01:50.203 dt=6.517 shot meta-16-settings-buttons
+[Fathomkeep] language de
+[Autoplay] shot-meta-17-profile-de
+[Boot] t=953.990 utc=09:01:57.235 dt=7.032 shot meta-17-profile-de
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 61
+[Fathomkeep] language fr
+[Autoplay] shot-meta-18-achievements-fr
+[Boot] t=960.591 utc=09:02:03.836 dt=6.601 shot meta-18-achievements-fr
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Fathomkeep] language es
+[Autoplay] shot-meta-19-statistics-es
+[Boot] t=967.691 utc=09:02:10.936 dt=7.100 shot meta-19-statistics-es
+[Fathomkeep] language pt
+[Autoplay] shot-meta-20-avatars-pt
+[Boot] t=974.239 utc=09:02:17.485 dt=6.548 shot meta-20-avatars-pt
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 61
+[Fathomkeep] language en
+[Autoplay] shot-events-01-whale
+[Boot] t=984.546 utc=09:02:27.791 dt=10.306 shot events-01-whale
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-events-02-whale-gift
+[Boot] t=992.591 utc=09:02:35.837 dt=8.046 shot events-02-whale-gift
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-events-03-chest-open-button
+[Boot] t=1002.324 utc=09:02:45.569 dt=9.732 shot events-03-chest-open-button
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-events-04-chest-opened-toast
+[Boot] t=1011.074 utc=09:02:54.319 dt=8.750 shot events-04-chest-opened-toast
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-events-05-wreck-in-world
+[Boot] t=1019.275 utc=09:03:02.520 dt=8.202 shot events-05-wreck-in-world
+[Autoplay] shot-events-06-events
+[Boot] t=1026.374 utc=09:03:09.619 dt=7.099 shot events-06-events
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-events-07-daily-tasks
+[Boot] t=1031.890 utc=09:03:15.135 dt=5.516 shot events-07-daily-tasks
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 61
+[Autoplay] shot-events-08-lucky-wheel
+[Boot] t=1037.907 utc=09:03:21.153 dt=6.018 shot events-08-lucky-wheel
+[Autoplay] shot-events-09-wreck-map
+[Boot] t=1043.441 utc=09:03:26.687 dt=5.534 shot events-09-wreck-map
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-events-10-pearl-dive
+[Boot] t=1050.508 utc=09:03:33.753 dt=7.066 shot events-10-pearl-dive
+[Autoplay] shot-events-11-boss-rush
+[Boot] t=1056.991 utc=09:03:40.236 dt=6.483 shot events-11-boss-rush
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 59
+[Autoplay] shot-events-12-lantern-shop
+[Boot] t=1062.990 utc=09:03:46.235 dt=5.999 shot events-12-lantern-shop
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 60
+[Autoplay] shot-events-13-island-locked
+[Boot] t=1068.457 utc=09:03:51.702 dt=5.467 shot events-13-island-locked
+[Fathomkeep] language de
+[Autoplay] shot-events-14-events-de
+[Boot] t=1073.456 utc=09:03:56.701 dt=4.999 shot events-14-events-de
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 176M fps 59
+[Autoplay] shot-events-15-sea-chart-de
+[Boot] t=1080.508 utc=09:04:03.753 dt=7.052 shot events-15-sea-chart-de
+[Fathomkeep] language en
+[Autoplay] shot-mates-0-backpack-entry
+[Boot] t=1086.657 utc=09:04:09.902 dt=6.149 shot mates-0-backpack-entry
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 198M fps 60
+[Autoplay] shot-mates-1-reef
+[Boot] t=1094.674 utc=09:04:17.919 dt=8.017 shot mates-1-reef
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 198M fps 61
+[Autoplay] shot-mates-2-profile-shimmer
+[Boot] t=1101.724 utc=09:04:24.969 dt=7.050 shot mates-2-profile-shimmer
+[Autoplay] shot-mates-3-profile-five-stars
+[Boot] t=1108.290 utc=09:04:31.535 dt=6.566 shot mates-3-profile-five-stars
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 198M fps 60
+[Autoplay] shot-mates-4-odds
+[Boot] t=1113.791 utc=09:04:37.036 dt=5.501 shot mates-4-odds
+[Autoplay] shot-mates-5-shell-glow
+[Boot] t=1119.358 utc=09:04:42.603 dt=5.567 shot mates-5-shell-glow
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 201M fps 59
+[Autoplay] shot-mates-6-shell-reveal
+[Boot] t=1125.776 utc=09:04:49.022 dt=6.419 shot mates-6-shell-reveal
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 201M fps 37
+[Autoplay] shot-mates-7-aquarium
+[Boot] t=1131.355 utc=09:04:54.600 dt=5.578 shot mates-7-aquarium
+[Autoplay] shot-mates-8-expeditions
+[Boot] t=1136.873 utc=09:05:00.118 dt=5.518 shot mates-8-expeditions
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 201M fps 61
+[Fathomkeep] language de
+[Autoplay] shot-mates-9-profile-de
+[Boot] t=1142.358 utc=09:05:05.603 dt=5.485 shot mates-9-profile-de
+[Fathomkeep] language fr
+[Autoplay] shot-mates-10-reef-fr
+[Boot] t=1147.908 utc=09:05:11.153 dt=5.550 shot mates-10-reef-fr
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 201M fps 59
+[Fathomkeep] language en
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 217M fps 60
+[Autoplay] shot-mates-11-abilities-shot-stun-poison
+[Boot] t=1164.224 utc=09:05:27.470 dt=16.316 shot mates-11-abilities-shot-stun-poison
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 190M fps 60
+[Autoplay] shot-mates-12-abilities-heal-shield
+[Boot] t=1171.423 utc=09:05:34.669 dt=7.199 shot mates-12-abilities-heal-shield
+[Autoplay] shot-r4-01-loading
+[Boot] t=1177.938 utc=09:05:41.184 dt=6.515 shot r4-01-loading
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 190M fps 61
+[Autoplay] shot-r4-02-speed-button
+[Boot] t=1184.243 utc=09:05:47.488 dt=6.305 shot r4-02-speed-button
+[Autoplay] shot-r4-03-offline
+[Boot] t=1190.291 utc=09:05:53.536 dt=6.048 shot r4-03-offline
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 190M fps 60
+[Autoplay] shot-r4-04-guardian-defeated
+[Boot] t=1196.290 utc=09:05:59.535 dt=5.999 shot r4-04-guardian-defeated
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 190M fps 48
+[Autoplay] shot-r4-05-guardian-island
+[Boot] t=1203.806 utc=09:06:07.052 dt=7.517 shot r4-05-guardian-island
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 190M fps 60
+[Autoplay] shot-r4-06-vip-up
+[Boot] t=1213.391 utc=09:06:16.637 dt=9.585 shot r4-06-vip-up
+[Autoplay] shot-r4-07-relic-found
+[Boot] t=1218.907 utc=09:06:22.153 dt=5.516 shot r4-07-relic-found
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 190M fps 59
+[Autoplay] shot-r4-08-codex-relic-button
+[Boot] t=1225.424 utc=09:06:28.669 dt=6.517 shot r4-08-codex-relic-button
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 190M fps 61
+[Autoplay] shot-r4-09-relics
+[Boot] t=1231.988 utc=09:06:35.234 dt=6.564 shot r4-09-relics
+[Autoplay] shot-r4-10-update
+[Boot] t=1237.474 utc=09:06:40.719 dt=5.486 shot r4-10-update
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 190M fps 59
+[Fathomkeep] language de
+[Autoplay] shot-r4-11-guardian-de
+[Boot] t=1244.007 utc=09:06:47.253 dt=6.534 shot r4-11-guardian-de
+[Fathomkeep] language fr
+[Autoplay] shot-r4-12-offline-fr
+[Boot] t=1250.041 utc=09:06:53.286 dt=6.034 shot r4-12-offline-fr
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 190M fps 59
+[Fathomkeep] language es
+[Autoplay] shot-r4-13-relics-es
+[Boot] t=1256.574 utc=09:06:59.820 dt=6.533 shot r4-13-relics-es
+[Fathomkeep] language pt
+[Fathomkeep] status stage 47 best 47 pearls 4.82B kills 0 power 190M fps 59
+[Autoplay] shot-r4-14-loading-pt
+[Boot] t=1262.573 utc=09:07:05.819 dt=5.999 shot r4-14-loading-pt
+[Fathomkeep] language en
+[Autoplay] done
