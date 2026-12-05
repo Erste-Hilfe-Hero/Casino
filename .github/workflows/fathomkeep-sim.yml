@@ -37,6 +37,9 @@ jobs:
           curl -fsS --retry 3 -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
           tar -xzf "$RUNNER_TEMP/x.tgz" -C "$RUNNER_TEMP/b" && rm "$RUNNER_TEMP/x.tgz"
           test -d "$RUNNER_TEMP/b/iOSSim/Unity-iPhone.xcodeproj"
+          # fk-boot: which engine library the simulator export links (sim2 logged "debug build True", device export has Libraries/libiPhone-lib.a)
+          ( cd "$RUNNER_TEMP/b/iOSSim" && find . \( -name '*.a' -o -name '*.framework' -o -name '*.dylib' \) -not -path './Il2CppOutputProject/*' -exec ls -ld {} \; | head -40 ) || true
+          grep -oE '"?[A-Za-z0-9_./-]*(iPhone-lib|UnityRuntime|Unity[A-Za-z]*\.a|\.framework)[A-Za-z0-9_./-]*"?' "$RUNNER_TEMP/b/iOSSim/Unity-iPhone.xcodeproj/project.pbxproj" | sort -u | head -30 || true
           xcodebuild -version
       - name: Build the simulator app
         run: |
@@ -83,7 +86,11 @@ jobs:
             fi
             xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularBars 4 || true
             xcrun simctl install "$UDID" "$APP"
+            echo "launch $TAG utc $(python3 -c 'import datetime; print(datetime.datetime.utcnow().strftime("%H:%M:%S.%f")[:-3])')"; T0=$(date +%s)
             xcrun simctl launch --console-pty "$UDID" "$BID" > "$D/app.log" 2>&1 & APPPID=$!
+            # start-up check (fk-boot): early timed shots show how soon the loading screen is on screen
+            ( for s in 3 5 8 12 15 20 30; do while [ $(( $(date +%s) - T0 )) -lt $s ]; do sleep 0.2; done
+                xcrun simctl io "$UDID" screenshot "$D/raw-start-$s.png" >/dev/null 2>&1 && echo "timed shot $TAG start-$s at +$(( $(date +%s) - T0 ))s"; done ) &
             seen=""
             DATA=""
             # the app waits after each shot until ack-<shot> sits in its Documents folder (DevAutoplay.Shot, the sim draws ~9 fps)
@@ -97,7 +104,7 @@ jobs:
                 [ -n "$DATA" ] && mkdir -p "$DATA/Documents" && touch "$DATA/Documents/ack-${s#shot-}"
               done
               grep -qE '\[Autoplay\] (done|quit)' "$D/app.log" && break
-              case $i in 45|90|150) [ -z "$seen" ] && xcrun simctl io "$UDID" screenshot "$D/raw-start-$i.png" >/dev/null 2>&1 && echo "timed shot $TAG start-$i";; esac
+              case $i in 45|60|90|150) [ -z "$seen" ] && xcrun simctl io "$UDID" screenshot "$D/raw-start-$i.png" >/dev/null 2>&1 && echo "timed shot $TAG start-$i";; esac
               [ $i -ge 900 ] && { echo "tour did not finish in 15 min"; break; }
               kill -0 $APPPID 2>/dev/null || { echo "app exited"; break; }
             done
