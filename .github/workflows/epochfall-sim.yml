@@ -98,6 +98,11 @@ jobs:
                 kill -0 $APPPID 2>/dev/null || { echo "app exited"; break; }
               done
               sleep 2; [ -n "$REC" ] && { kill -INT $REC; wait $REC 2>/dev/null || true; }
+              # run 47664041497: the raw clip was 343 MB, over GitHub's 100 MB file limit; shrink it with macOS avconvert
+              if [ -f "$D/demo.mp4" ]; then
+                avconvert --source "$D/demo.mp4" --preset Preset960x540 --output "$D/demo-540.mp4" --replace > "$D/conv.log" 2>&1 || cat "$D/conv.log"
+                if [ -f "$D/demo-540.mp4" ] && [ "$(stat -f %z "$D/demo-540.mp4")" -lt 95000000 ]; then rm -f "$D/demo.mp4"; else rm -f "$D/demo.mp4" "$D/demo-540.mp4"; echo "demo clip too big"; fi
+              fi
               ls -la "$D"; kill $APPPID 2>/dev/null || true
               grep -E '\[Autoplay\]|Exception|rror' "$D/app.log" | head -60 || true
               xcrun simctl shutdown "$UDID" || true
