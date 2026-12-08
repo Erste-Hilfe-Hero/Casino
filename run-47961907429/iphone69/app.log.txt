@@ -1,0 +1,1051 @@
+[Quality] detect ram 7168 gpu 'Apple iOS simulator GPU' api Metal shader 45 screen 2868x1320 score 164 -> Low
+[Quality] thermal source ios
+[ui] CJK fallback fonts 5 for en, first KR
+[ui] ios panel by height 412 dp model iPhone18,2 dpi 460 screen 2868x1320
+Nyrathen.World.CharacterPreview:Awake()
+Nyrathen.World.CharacterPreview:Awake()
+[render] CharacterPreview target msaa 4 pipeline Nyrathen-URP tier lowDetail False
+Nyrathen.World.CharacterPreview:Awake()
+[matdump] stage root mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+Nyrathen.World.CharacterPreview:Awake()
+[matdump] stage slot_glow_1 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+Nyrathen.World.CharacterPreview:Awake()
+[matdump] stage slot_glow_2 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+Nyrathen.World.CharacterPreview:Awake()
+[matdump] stage slot_glow_3 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+Nyrathen.World.CharacterPreview:Awake()
+[matdump] stage slot_glow_4 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+Nyrathen.World.CharacterPreview:Awake()
+[matdump] stage torch_flame_0 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+Nyrathen.World.CharacterPreview:Awake()
+[matdump] stage torch_flame_1 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+Nyrathen.World.CharacterPreview:Awake()
+[matdump] stage torch_flame_2 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+Nyrathen.World.CharacterPreview:Awake()
+[matdump] stage torch_flame_3 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+Nyrathen.World.CharacterPreview:Awake()
+[Boot] awake 10195 ms, since start 31389 ms
+[Life] Boot -> Login session Idle
+[Boot] first frame 10629 ms after awake, since start 31822 ms
+[Load] music mu_pk_menu_theme long clips loaded 0
+[Quality] menu cap 30
+[ui] safe area l 186 t 0 r 186 b 60 px cutouts 1 dpi 460 orientation LandscapeLeft
+[Autoplay] login
+[Life] sleep system state Login idle 32 s
+[ui] inset lean orb 43 column 23 top-right 46 map 38 cutouts 1
+HudArc: w 895 h 412 n 6 scale 1.00 pivot 768,336 R 281 button 62 passed True touch True attack 91 (22.0%) skill 62 (15.0%) ult 70 (17.0%) dodge 54 (13.0%) potion 54 (13.0%) reach 344 row shift 37 potion at 810,268 under map
+HudArc cover 18.4%
+[Autoplay] no button a11y-continue
+[Autoplay] shot-01-login
+[Autoplay] shot-02-sign-in
+[Life] Login -> CharacterList session Idle
+[Load] music mu_pk_char_select long clips loaded 1
+[Autoplay] list
+[Autoplay] cover a11y-continue
+[Autoplay] shot-03-character-list
+[Life] CharacterList -> Loading session Idle
+[Life] sleep never state Loading idle 159 s
+[Net] state Connecting srtt 0 jitter 0 outliers 0 frames/s in 0.0 out 0.1 bytes/s in 0 out 4 maxDrain 0 maxAge 0 ms superseded 0 seqErrors 0 buffered 54 reconnects 0 interpDelay 100 underruns 0 maxFrozen 0 reconciles 0 horizonHolds 0 busyMuted 0
+[Quality] cap restored 60 state Loading
+[Quality] texture formats astc False etc2 True dxt False
+[Net] bound Connected gap 0 ms resync
+Nyrathen.Game.GameLoop:EnterZone(UInt16, UInt32)
+Nyrathen.Game.GameLoop:EnterZone(UInt16, UInt32)
+[Net] drain 15 frames superseded 0 in 732.4 ms
+HudArc cover 13.9%
+[Net] connect open 2366 seed 2521 reply 2739 keyframe 3582 ms type NEW
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+HudArc: w 895 h 412 n 8 scale 1.00 pivot 768,336 R 281 button 62 passed True touch True attack 91 (22.0%) skill 62 (15.0%) ult 70 (17.0%) dodge 54 (13.0%) potion 54 (13.0%) reach 344 row shift 37 potion at 810,268 under map
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+HudArc cover 19.8%
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+[ui] hud.layout from the account: leftHand=False scale=80 opacity=80 keys=123456r
+HudArc: w 895 h 412 n 8 scale 0.80 pivot 777,345 R 228 button 49 passed True touch True attack 73 (17.6%) skill 49 (12.0%) ult 56 (13.6%) dodge 43 (10.4%) potion 43 (10.4%) reach 344 row shift 30 potion at 796,261 under map
+HudArc cover 12.2%
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Load] gear Ritter 12 items 167.9 ms
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.ZoneView:Build()
+ZoneView: key 0.287 ambient eq 0.267,0.163,0.191 env ambient eq.g 1.167 light scale 0.595 zone env 1.00 ambient weight 0.45 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Build()
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+Nyrathen.Game.ZoneView:Atlas(Texture2D[], Boolean, Int32)
+Nyrathen.Game.ZoneView:EnsureArtSet(String)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+Nyrathen.Game.ZoneView:Atlas(Texture2D[], Boolean, Int32)
+Nyrathen.Game.ZoneView:EnsureArtSet(String)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 7 trail cells, 0 leaf litter cells, 108 wet bank cells (wet 1) in art set 'nexus'.
+Nyrathen.Game.ZoneView:SetSplat(ZoneLook, ZoneInfo)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: ground layers 264/3415/2192/467 cells, 190 crack and 0 soot decal cells in art set 'nexus'.
+Nyrathen.Game.ZoneView:SetSplat(ZoneLook, ZoneInfo)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 0 flowing water cells in art set 'nexus'.
+Nyrathen.Game.ZoneView:SetShore(CellLook[], Int32, Int32)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: banner cloth of 'Art/Models/Props/banner_pole.obj' sways (Optik D16).
+Nyrathen.Game.ZoneView:PropMesh(String, Boolean)
+Nyrathen.Game.ZoneView:ScatterInto(Dictionary`2, ZoneLook, Part)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 30 scatter chunks cast shadows (tier High, Haenger-Plan H017)
+Nyrathen.Game.ZoneView:BakeScatter(Dictionary`2)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+ZoneView: light bake 192x160 in nexus: 14 torch pools, 0 camp fire pools, 3 glow prop pools, 1 scattered glow pools, 0 lava rim pools, glow colour #FF8A3A, torch light 1.53 glow light 0.77 (tier High).
+Nyrathen.Game.ZoneView:BakeLight(Int32, Int32, List`1, Int32, List`1, List`1, Int32, Int32, Color)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 35 props, 541 scatter pieces in 30 chunk meshes, 120 chunk renderers; 40 materials off the zone shaders: Weather_1_0:Nyr/VFX, Weather_1_1:Nyr/VFX, Weather_1_2:Nyr/VFX, Weather_1_3:Nyr/VFX, Weather_1_4:Nyr/VFX, Weather_1_5:Nyr/VFX, Weather_1_6:Nyr/VFX, Weather_1_7:Nyr/VFX.
+Nyrathen.Game.ZoneView:AuditProps(Int32)
+Nyrathen.Game.ZoneView:Build()
+[Load] zone view build nexus tier High: setup 66 ms artset 1993 ms look 60 ms splat 46 ms shore 21 ms cells 57 ms cliffs 82 ms props 491 ms chunks 5 ms scatter 42 ms glints 11 ms light 10 ms finish 15 ms
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+[Load] zone nexus handler ZoneView.Build 2918 ms over 50 ms
+[Net] snapshot starved True
+[Load] world entry 36 rpcs, last answer 7056 ms
+[Net] drain 79 frames superseded 47 in 283.3 ms
+[Net] socket closed code 1000  phase Bound state Connected
+[Load] gear Ritter 12 items 301.1 ms
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Load] music mu_pk_event_theme long clips loaded 1
+[Net] unsent LadderPage
+[Load] zone nexus handler CityView.Build 400 ms over 50 ms
+[Net] state Reconnecting srtt 827 jitter 414 outliers 0 frames/s in 20.5 out 4.6 bytes/s in 1530 out 67 maxDrain 115 maxAge 7052 ms superseded 48 seqErrors 0 buffered 54 reconnects 1 interpDelay 300 underruns 2 maxFrozen 0 reconciles 0 horizonHolds 1 busyMuted 0
+[Load] zone nexus handler AmbientLife.Build 200 ms over 50 ms
+[Load] zone nexus handler WorldMomentsView.<Start>b__47_0 52 ms over 50 ms
+[Net] reconnect tries 1 ok 1 gap 6544 ms
+[Net] bound ReconnectSucceeded gap 6544 ms resync
+[Load] gear Ritter 12 items 9.4 ms
+[Load] slow nexus: missing zoneBuilt
+Nyrathen.Game.GameLoop:Update()
+[Load] zone nexus handler TownCrowd.Build 578 ms over 50 ms
+[Load] gear Ritter 12 items 8.6 ms
+[Load] gear Ritter 12 items 15.6 ms
+[Load] gear Ritter 12 items 12.8 ms
+[Load] gear Ritter 12 items 16.3 ms
+[Load] gear Ritter 12 items 13.0 ms
+[Net] connect open 1986 seed 3472 reply 3668 keyframe 5870 ms type RE
+[Load] world entry 3 rpcs, last answer 2202 ms
+[Net] drain 52 frames superseded 25 in 3657.1 ms
+[Load] ready nav ashen-wilds parse 0.1 ms
+[Net] snapshot starved False
+[Net] socket closed code 1000  phase Bound state Connected
+[Net] 4 rpc lost with the socket, answered ERROR
+[Quality] zone load nexus 17694 ms (fetch 3923 ms, build 13771 ms) memory 231 MB reserved 406 MB managed 63 MB over 3000 ms
+Nyrathen.Game.GameLoop:LogLoad(String, Single, Single, QualityTier)
+[Load] zone build stages nexus: <>c__DisplayClass358_0.<Awake>b__6 2 ms <>c__DisplayClass358_0.<Awake>b__694 3 ms ZoneView.Build 2918 ms CityView.Build 400 ms AmbientLife.Build 200 ms WorldMomentsView.<Start>b__47_0 52 ms TownCrowd.Build 578 ms LifeCount.<Start>b__16_1 1 ms FieldNpcView.Build 2 ms
+[Load] zone build frames nexus: 9367 ms in 6 frames between 19 handlers, longest 4429 ms after TownCrowd.Build
+[Load] steps files 3/3 handlers 19/19 thrown 0 hero 1/1 share 1.00
+[Load] unload skipped reserved 406 MB under 60% of 2200 MB (High)
+[Load] world ready nexus: zone built 0 ms before, ms=180340
+Nyrathen.Game.GameLoop:TryWorldReady()
+Nyrathen.Game.GameLoop:TryWorldReady()
+[Life] Loading -> InWorld session Reconnecting
+Nyrathen.Game.GameLoop:TryWorldReady()
+[Net] unsent OnboardingSync
+Nyrathen.Game.GameLoop:TryWorldReady()
+[Net] snapshot starved True
+[Quality] idle cap 30
+[Autoplay] world
+[Load] ready nav ashen-wilds parse 0.1 ms
+[Net] state Reconnecting srtt 839 jitter 330 outliers 0 frames/s in 8.0 out 2.0 bytes/s in 526 out 40 maxDrain 52 maxAge 4119 ms superseded 73 seqErrors 0 buffered 54 reconnects 2 interpDelay 140 underruns 4 maxFrozen 0 reconciles 0 horizonHolds 2 busyMuted 0
+[Load] ready nav gruft parse 0.0 ms
+[Load] ready nav gruft parse 0.0 ms
+[Load] ready nav gezeitenhoehle parse 0.0 ms
+[Load] ready nav gezeitenhoehle parse 0.3 ms
+[Net] reconnect tries 1 ok 1 gap 4194 ms
+[Net] bound ReconnectSucceeded gap 4194 ms keeps interpolation and prediction
+[Load] gear Ritter 12 items 13.0 ms
+[Load] gear Ritter 12 items 14.4 ms
+[Net] drain 20 frames superseded 0 in 281.5 ms
+[Load] ready nav versunkene-kanaele parse 0.2 ms
+[Load] ready nav versunkene-kanaele parse 0.1 ms
+[Net] connect open 2467 seed 2677 reply 2792 keyframe 3579 ms type RE
+[Load] ready nav versunkene-kanaele parse 0.0 ms
+[Load] ready nav sandgruft parse 0.0 ms
+[Load] ready nav sandgruft parse 0.0 ms
+[Net] snapshot starved False
+[Load] ready nav sandgruft parse 0.0 ms
+[Load] ready nav burg-schwarzwacht parse 0.0 ms
+[Load] ready nav burg-schwarzwacht parse 0.0 ms
+[Load] ready nav burg-schwarzwacht parse 0.0 ms
+[Load] ready nav eisgruft parse 0.1 ms
+[Load] ready nav eisgruft parse 0.0 ms
+[Load] ready nav eisgruft parse 0.0 ms
+[Load] ready nav glutgruft parse 0.0 ms
+[Load] ready nav glutgruft parse 0.1 ms
+[Load] ready nav glutgruft parse 0.0 ms
+[Load] ready nav quiekgruft parse 0.0 ms
+[Load] ready nav quiekgruft parse 0.0 ms
+[Load] world entry 23 rpcs, last answer 787 ms
+[Load] ready nav quiekgruft parse 0.0 ms
+[Net] drain 4 frames superseded 1 in 0.8 ms
+[Net] state Connected srtt 339 jitter 281 outliers 0 frames/s in 26.5 out 24.6 bytes/s in 1969 out 466 maxDrain 28 maxAge 702 ms superseded 78 seqErrors 0 buffered 20 reconnects 2 interpDelay 269 underruns 4 maxFrozen 0 reconciles 0 horizonHolds 3 busyMuted 0
+[Autoplay] shot-04-world-start
+[Net] high latency srtt=319 ms jitter=245 ms
+[Net] snapshot starved True
+[Net] drain 13 frames superseded 0 in 0.2 ms
+[Net] snapshot starved False
+[Net] drain 4 frames superseded 2 in 0.2 ms
+[Net] state Connected srtt 191 jitter 108 outliers 0 frames/s in 22.2 out 25.3 bytes/s in 1998 out 484 maxDrain 13 maxAge 613 ms superseded 82 seqErrors 0 buffered 0 reconnects 2 interpDelay 190 underruns 5 maxFrozen 0 reconciles 0 horizonHolds 3 busyMuted 0
+[Net] drain 4 frames superseded 2 in 0.1 ms
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Quality] draws over budget zone nexus avg 1442 budget 400
+[Quality] fps zone nexus avg 21.6 p95 63.9 ms worst 1866.8 ms min 0.5 fps frames 649 cap 30 scale 1.00 shadows 2048 vfx 1.00 draws avg 1442 max 1509 setpass 116 batches 1407 casters 1014 anim posed 0.0 skipped 0.0 eval 3.11 ms anim changes/s 4.2 midfade cuts 16 cpu 36.9 ms render 19.2 ms gpu 1.8 ms after load below 30 fps
+[Net] state Connected srtt 164 jitter 24 outliers 0 frames/s in 22.9 out 29.0 bytes/s in 2007 out 554 maxDrain 4 maxAge 78 ms superseded 85 seqErrors 0 buffered 20 reconnects 2 interpDelay 170 underruns 5 maxFrozen 0 reconciles 0 horizonHolds 3 busyMuted 0
+[Net] drain 4 frames superseded 2 in 0.2 ms
+[Quality] T3 measured demotion to Mid
+[Autoplay] step dismiss
+[Net] state Connected srtt 150 jitter 22 outliers 0 frames/s in 22.2 out 26.7 bytes/s in 1995 out 512 maxDrain 21 maxAge 908 ms superseded 88 seqErrors 0 buffered 20 reconnects 2 interpDelay 150 underruns 5 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.2 ms
+[Autoplay] step dismiss
+[Autoplay] step dismiss
+[Net] state Connected srtt 137 jitter 24 outliers 0 frames/s in 22.3 out 25.9 bytes/s in 1993 out 494 maxDrain 5 maxAge 192 ms superseded 91 seqErrors 0 buffered 0 reconnects 2 interpDelay 130 underruns 5 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Autoplay] shot-05-town
+[Net] drain 14 frames superseded 0 in 0.6 ms
+[Quality] draws over budget zone nexus avg 1302 budget 250
+[Quality] fps zone nexus avg 23.8 p95 62.2 ms worst 817.1 ms min 1.2 fps frames 716 cap 30 scale 0.85 shadows 1024 vfx 0.60 draws avg 1302 max 1403 setpass 103 batches 1273 casters 919 anim posed 0.0 skipped 0.0 eval 2.99 ms anim changes/s 3.7 midfade cuts 17 cpu 26.1 ms render 15.9 ms gpu 1.6 ms below 30 fps
+[Net] state Connected srtt 135 jitter 18 outliers 0 frames/s in 22.7 out 25.7 bytes/s in 2000 out 487 maxDrain 14 maxAge 587 ms superseded 94 seqErrors 0 buffered 29 reconnects 2 interpDelay 132 underruns 6 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Autoplay] shot-06-menu
+[Net] drain 12 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 137 jitter 12 outliers 0 frames/s in 22.3 out 28.4 bytes/s in 2005 out 547 maxDrain 12 maxAge 485 ms superseded 96 seqErrors 0 buffered 0 reconnects 2 interpDelay 123 underruns 6 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Autoplay] shot-07-menu-tab-1
+[Net] drain 14 frames superseded 0 in 0.9 ms
+[Quality] T3 measured demotion to Low
+Nyrathen.Game.ZoneView:SetWind(Single)
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+[Net] drain 11 frames superseded 7 in 0.4 ms
+[Net] state Connected srtt 126 jitter 12 outliers 0 frames/s in 22.2 out 27.2 bytes/s in 1998 out 522 maxDrain 14 maxAge 618 ms superseded 106 seqErrors 0 buffered 20 reconnects 2 interpDelay 120 underruns 6 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Autoplay] shot-08-menu-tab-2
+[Net] drain 11 frames superseded 0 in 0.2 ms
+[Quality] draws over budget zone nexus avg 1006 budget 150
+[Quality] fps zone nexus avg 26.3 p95 53.8 ms worst 633.3 ms min 1.6 fps frames 788 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 1006 max 1364 setpass 86 batches 961 casters 599 anim posed 0.0 skipped 0.0 eval 3.06 ms anim changes/s 3.9 midfade cuts 13 cpu 23.5 ms render 12.9 ms gpu 1.0 ms below 30 fps
+[Net] state Connected srtt 132 jitter 14 outliers 0 frames/s in 22.5 out 30.1 bytes/s in 2002 out 578 maxDrain 11 maxAge 518 ms superseded 109 seqErrors 0 buffered 20 reconnects 2 interpDelay 136 underruns 7 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Net] drain 8 frames superseded 0 in 0.4 ms
+[Autoplay] shot-09-menu-tab-3
+[Net] state Connected srtt 136 jitter 22 outliers 0 frames/s in 22.3 out 29.6 bytes/s in 2004 out 569 maxDrain 9 maxAge 430 ms superseded 111 seqErrors 0 buffered 20 reconnects 2 interpDelay 136 underruns 8 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Net] drain 7 frames superseded 0 in 0.2 ms
+[Autoplay] step bag
+[Net] state Connected srtt 144 jitter 21 outliers 0 frames/s in 22.0 out 30.6 bytes/s in 1987 out 591 maxDrain 7 maxAge 229 ms superseded 113 seqErrors 0 buffered 29 reconnects 2 interpDelay 136 underruns 9 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Autoplay] shot-10-bag
+[Net] drain 10 frames superseded 0 in 11.1 ms
+[Quality] draws over budget zone nexus avg 416 budget 150
+[Quality] fps zone nexus avg 28.1 p95 42.2 ms worst 496.5 ms min 2.0 fps frames 844 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 416 max 469 setpass 54 batches 377 casters 0 anim posed 0.0 skipped 0.0 eval 3.05 ms anim changes/s 3.6 midfade cuts 7 cpu 21.3 ms render 8.8 ms gpu 0.7 ms below 30 fps
+[Net] state Connected srtt 145 jitter 44 outliers 0 frames/s in 22.2 out 29.6 bytes/s in 1990 out 570 maxDrain 10 maxAge 492 ms superseded 116 seqErrors 0 buffered 20 reconnects 2 interpDelay 136 underruns 10 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Autoplay] step close
+[Autoplay] step bagitem
+[Net] drain 10 frames superseded 0 in 33.6 ms
+[Autoplay] shot-11-bag-item
+[Net] state Connected srtt 127 jitter 24 outliers 0 frames/s in 22.5 out 29.1 bytes/s in 2006 out 556 maxDrain 15 maxAge 680 ms superseded 118 seqErrors 0 buffered 91 reconnects 2 interpDelay 136 underruns 11 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Autoplay] step close
+[Autoplay] step quests
+[Net] drain 6 frames superseded 0 in 0.4 ms
+[Net] state Connected srtt 125 jitter 23 outliers 0 frames/s in 22.2 out 31.2 bytes/s in 1992 out 605 maxDrain 6 maxAge 267 ms superseded 120 seqErrors 0 buffered 20 reconnects 2 interpDelay 117 underruns 11 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Autoplay] shot-12-quests
+[Quality] draws over budget zone nexus avg 414 budget 150
+[Quality] fps zone nexus avg 27.9 p95 41.4 ms worst 682.4 ms min 1.5 fps frames 836 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 414 max 463 setpass 54 batches 386 casters 0 anim posed 0.0 skipped 0.0 eval 3.10 ms anim changes/s 3.8 midfade cuts 9 cpu 21.5 ms render 8.6 ms gpu 0.7 ms below 30 fps
+[Net] drain 4 frames superseded 0 in 10.3 ms
+[Net] state Connected srtt 128 jitter 9 outliers 0 frames/s in 22.4 out 29.9 bytes/s in 1997 out 574 maxDrain 9 maxAge 428 ms superseded 122 seqErrors 0 buffered 20 reconnects 2 interpDelay 141 underruns 13 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Autoplay] step close
+ZoneView: key 0.237 ambient eq 0.267,0.163,0.191 env ambient eq.g 1.167 light scale 0.595 zone env 1.00 ambient weight 0.45 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Autoplay] step skills
+CharacterPreview: key light on
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[Load] gear Ritter 12 items 45.3 ms
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] look sun Sun on True i 0.24 c RGBA(1.000, 0.659, 0.315, 1.000) toward-cam -0.47 key i 1.00 toward-cam 0.65 fill 0.35 rim 0.60 directional on 4 ambient Trilight sky RGBA(0.711, 0.553, 0.531, 2.384) x 1.00 nyrAmbSky RGBA(3.316, 1.907, 1.742, 17.040) cam (-1.84, -498.05, 1.32) fov 30 target 512x1024
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat hips palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.51, 0.43, 0.44)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat spine palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.45, 0.21, 0.37)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chest palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.71, 1.09, 0.65)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat neck skin shader Nyr/Hero tex none base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.30 low - layer 0 bounds (0.12, 0.11, 0.13)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat head skin shader Nyr/Hero tex none base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.30 low - layer 0 bounds (0.28, 0.24, 0.29)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat Gear:Art/Models/ArmorMatched/helm/chain_coif palette Cell shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.43, 0.36, 0.44)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chain_coif_black chain_coif_blackMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.16, 0.18, 0.12)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chain_coif_bronze chain_coif_bronzeMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.43, 0.02, 0.44)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chain_coif_chain chain_coif_chainMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.40, 0.37, 0.43)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chain_coif_black chain_coif_blackMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.15, 0.17, 0.12)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chain_coif_bronze chain_coif_bronzeMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.43, 0.02, 0.44)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chain_coif_chain chain_coif_chainMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.39, 0.36, 0.41)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+CharacterPreview: loop skill_whirlwind|skill_warrior_ground_slam|cast_aoe len 0.80
+Nyrathen.World.CharacterPreview:Loop(String[])
+[Net] drain 21 frames superseded 0 in 124.2 ms
+[Autoplay] shot-13-skills
+[Net] state Connected srtt 151 jitter 40 outliers 0 frames/s in 22.8 out 22.0 bytes/s in 2015 out 410 maxDrain 24 maxAge 984 ms superseded 125 seqErrors 0 buffered 91 reconnects 2 interpDelay 141 underruns 14 maxFrozen 0 reconciles 0 horizonHolds 4 busyMuted 0
+[Net] drain 9 frames superseded 0 in 1.0 ms
+[Net] drain 5 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 143 jitter 32 outliers 0 frames/s in 21.9 out 23.4 bytes/s in 1963 out 448 maxDrain 9 maxAge 279 ms superseded 128 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 19 maxFrozen 0 reconciles 0 horizonHolds 5 busyMuted 0
+[Autoplay] step close
+CharacterPreview: key light off
+[Quality] draws over budget zone nexus avg 429 budget 150
+[Quality] fps zone nexus avg 21.0 p95 81.4 ms worst 983.1 ms min 1.0 fps frames 632 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 429 max 482 setpass 57 batches 405 casters 0 anim posed 0.0 skipped 0.0 eval 3.87 ms anim changes/s 4.5 midfade cuts 9 cpu 31.0 ms render 13.5 ms gpu 3.5 ms below 30 fps
+[Net] snapshot starved True
+[Net] drain 23 frames superseded 0 in 27.5 ms
+[Net] snapshot starved False
+[Net] state Connected srtt 132 jitter 16 outliers 0 frames/s in 22.3 out 20.1 bytes/s in 1996 out 377 maxDrain 23 maxAge 1013 ms superseded 130 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 20 maxFrozen 0 reconciles 0 horizonHolds 6 busyMuted 0
+[Autoplay] shot-14-mastery
+[Net] state Connected srtt 148 jitter 20 outliers 0 frames/s in 22.3 out 24.6 bytes/s in 2001 out 471 maxDrain 16 maxAge 713 ms superseded 134 seqErrors 0 buffered 20 reconnects 2 interpDelay 180 underruns 20 maxFrozen 0 reconciles 0 horizonHolds 6 busyMuted 0
+[Net] state Connected srtt 138 jitter 24 outliers 0 frames/s in 22.2 out 31.1 bytes/s in 1995 out 601 maxDrain 3 maxAge 120 ms superseded 136 seqErrors 0 buffered 20 reconnects 2 interpDelay 160 underruns 20 maxFrozen 0 reconciles 0 horizonHolds 6 busyMuted 0
+[Autoplay] step close
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] snapshot starved True
+[Net] drain 52 frames superseded 41 in 1.3 ms
+[Net] socket closed code 1000  phase Bound state Connected
+[Net] 3 rpc lost with the socket, answered ERROR
+[Net] state Reconnecting srtt 132 jitter 17 outliers 0 frames/s in 16.6 out 16.5 bytes/s in 1499 out 312 maxDrain 52 maxAge 4997 ms superseded 178 seqErrors 0 buffered 0 reconnects 3 interpDelay 150 underruns 21 maxFrozen 0 reconciles 0 horizonHolds 7 busyMuted 0
+[Quality] draws over budget zone nexus avg 400 budget 150
+[Quality] fps zone nexus avg 21.4 p95 66.6 ms worst 4948.3 ms min 0.2 fps frames 733 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 400 max 507 setpass 55 batches 383 casters 0 anim posed 0.0 skipped 0.0 eval 3.60 ms anim changes/s 3.9 midfade cuts 7 cpu 24.4 ms render 12.7 ms gpu 2.5 ms below 30 fps
+[Autoplay] shot-15-achievements
+[Net] reconnect tries 1 ok 1 gap 1652 ms
+[Net] bound ReconnectSucceeded gap 1652 ms keeps interpolation and prediction
+[Load] gear Ritter 12 items 50.2 ms
+[Load] gear Ritter 12 items 15.2 ms
+[Load] gear Ritter 12 items 15.3 ms
+[Net] connect open 789 seed 920 reply 1030 keyframe 1322 ms type RE
+[Net] snapshot starved False
+[Load] world entry 30 rpcs, last answer 306 ms
+[Autoplay] step close
+[Net] drain 17 frames superseded 0 in 1.5 ms
+[Net] state Connected srtt 137 jitter 16 outliers 0 frames/s in 25.4 out 27.5 bytes/s in 1870 out 529 maxDrain 47 maxAge 795 ms superseded 184 seqErrors 0 buffered 20 reconnects 3 interpDelay 150 underruns 22 maxFrozen 0 reconciles 0 horizonHolds 7 busyMuted 0
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] shot-16-mount
+[Net] drain 13 frames superseded 0 in 0.5 ms
+[Net] state Connected srtt 127 jitter 18 outliers 0 frames/s in 22.0 out 26.6 bytes/s in 1982 out 509 maxDrain 13 maxAge 534 ms superseded 186 seqErrors 0 buffered 20 reconnects 3 interpDelay 150 underruns 23 maxFrozen 0 reconciles 0 horizonHolds 7 busyMuted 0
+[Autoplay] step close
+[Net] drain 5 frames superseded 0 in 0.1 ms
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] shot-17-codex
+[Net] drain 12 frames superseded 0 in 0.4 ms
+[Net] state Connected srtt 196 jitter 92 outliers 0 frames/s in 22.4 out 25.5 bytes/s in 2043 out 485 maxDrain 26 maxAge 1005 ms superseded 189 seqErrors 0 buffered 91 reconnects 3 interpDelay 200 underruns 32 maxFrozen 0 reconciles 0 horizonHolds 8 busyMuted 0
+[Quality] draws over budget zone nexus avg 412 budget 150
+[Quality] fps zone nexus avg 23.3 p95 58.5 ms worst 998.0 ms min 1.0 fps frames 709 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 412 max 2008 setpass 54 batches 392 casters 0 anim posed 0.0 skipped 0.0 eval 3.26 ms anim changes/s 3.9 midfade cuts 9 cpu 34.6 ms render 10.1 ms gpu 0.9 ms below 30 fps
+[Autoplay] step close
+[Net] snapshot starved True
+[Net] drain 15 frames superseded 0 in 0.3 ms
+[Net] snapshot starved False
+CharacterPreview: key light on
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[Load] gear Ritter 12 items 26.6 ms
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] look sun Sun on True i 0.21 c RGBA(1.000, 0.638, 0.278, 1.000) toward-cam -0.41 key i 1.00 toward-cam 0.65 fill 0.35 rim 0.60 directional on 4 ambient Trilight sky RGBA(0.711, 0.553, 0.531, 2.384) x 1.00 nyrAmbSky RGBA(3.316, 1.907, 1.742, 17.040) cam (-1.84, -498.05, 1.32) fov 30 target 512x1024
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat hips palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.54, 0.46, 0.45)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat spine palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.46, 0.24, 0.37)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chest palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.80, 1.15, 0.68)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat neck skin shader Nyr/Hero tex none base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.30 low - layer 0 bounds (0.13, 0.12, 0.13)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat head skin shader Nyr/Hero tex none base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.30 low - layer 0 bounds (0.32, 0.28, 0.32)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat Gear:Art/Models/ArmorMatched/helm/chain_coif palette Cell shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.49, 0.42, 0.49)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chain_coif_black chain_coif_blackMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.18, 0.19, 0.14)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chain_coif_bronze chain_coif_bronzeMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.45, 0.08, 0.46)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chain_coif_chain chain_coif_chainMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.45, 0.42, 0.47)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chain_coif_black chain_coif_blackMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.17, 0.19, 0.14)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chain_coif_bronze chain_coif_bronzeMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.45, 0.08, 0.46)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[preview] mat chain_coif_chain chain_coif_chainMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.44, 0.41, 0.46)
+Nyrathen.World.CharacterPreview:LogLook()
+Nyrathen.World.CharacterPreview:Show(Body, UInt16, IReadOnlyList`1, UInt32, IReadOnlyList`1)
+[Net] state Connected srtt 144 jitter 39 outliers 0 frames/s in 22.7 out 26.4 bytes/s in 1986 out 501 maxDrain 15 maxAge 652 ms superseded 192 seqErrors 0 buffered 69 reconnects 3 interpDelay 200 underruns 33 maxFrozen 0 reconciles 0 horizonHolds 8 busyMuted 0
+[Net] snapshot starved True
+[Net] drain 5 frames superseded 3 in 0.1 ms
+[Net] snapshot starved False
+[Autoplay] shot-18-profile
+[Net] drain 6 frames superseded 0 in 0.1 ms
+[Net] state Connected srtt 256 jitter 132 outliers 0 frames/s in 22.8 out 28.2 bytes/s in 2026 out 544 maxDrain 20 maxAge 936 ms superseded 199 seqErrors 0 buffered 20 reconnects 3 interpDelay 200 underruns 43 maxFrozen 0 reconciles 0 horizonHolds 11 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Quality] draws over budget zone nexus avg 428 budget 150
+[Quality] fps zone nexus avg 25.8 p95 52.9 ms worst 961.2 ms min 1.0 fps frames 775 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 428 max 555 setpass 55 batches 394 casters 0 anim posed 0.0 skipped 0.0 eval 3.44 ms anim changes/s 3.9 midfade cuts 11 cpu 25.4 ms render 11.1 ms gpu 1.9 ms below 30 fps
+[Net] state Connected srtt 211 jitter 58 outliers 0 frames/s in 22.4 out 29.0 bytes/s in 1997 out 557 maxDrain 6 maxAge 226 ms superseded 201 seqErrors 0 buffered 20 reconnects 3 interpDelay 180 underruns 43 maxFrozen 0 reconciles 0 horizonHolds 11 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.4 ms
+[Autoplay] step close
+CharacterPreview: key light off
+[Net] state Connected srtt 172 jitter 44 outliers 0 frames/s in 22.4 out 26.4 bytes/s in 2006 out 507 maxDrain 7 maxAge 71 ms superseded 207 seqErrors 0 buffered 20 reconnects 3 interpDelay 190 underruns 49 maxFrozen 0 reconciles 0 horizonHolds 11 busyMuted 0
+[Net] drain 4 frames superseded 0 in 6.0 ms
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Autoplay] shot-19-friends
+[Net] state Connected srtt 153 jitter 26 outliers 0 frames/s in 22.1 out 20.3 bytes/s in 1990 out 384 maxDrain 19 maxAge 840 ms superseded 221 seqErrors 0 buffered 20 reconnects 3 interpDelay 190 underruns 50 maxFrozen 0 reconciles 0 horizonHolds 12 busyMuted 0
+[Quality] draws over budget zone nexus avg 412 budget 150
+[Quality] fps zone nexus avg 23.6 p95 72.7 ms worst 933.4 ms min 1.1 fps frames 708 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 412 max 482 setpass 53 batches 378 casters 0 anim posed 0.0 skipped 0.0 eval 3.70 ms anim changes/s 3.6 midfade cuts 5 cpu 26.7 ms render 13.4 ms gpu 3.2 ms below 30 fps
+[Net] state Connected srtt 137 jitter 20 outliers 0 frames/s in 22.3 out 28.6 bytes/s in 2002 out 549 maxDrain 3 maxAge 71 ms superseded 224 seqErrors 0 buffered 20 reconnects 3 interpDelay 170 underruns 50 maxFrozen 0 reconciles 0 horizonHolds 12 busyMuted 0
+[Net] drain 11 frames superseded 0 in 0.7 ms
+[Autoplay] step close
+[Net] snapshot starved True
+[Net] drain 15 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 133 jitter 22 outliers 0 frames/s in 22.1 out 25.5 bytes/s in 1987 out 483 maxDrain 15 maxAge 734 ms superseded 226 seqErrors 0 buffered 81 reconnects 3 interpDelay 170 underruns 51 maxFrozen 0 reconciles 0 horizonHolds 12 busyMuted 0
+[Net] snapshot starved False
+[Autoplay] shot-20-guild
+ZoneView: key 0.187 ambient eq 0.266,0.163,0.192 env ambient eq.g 1.167 light scale 0.595 zone env 1.00 ambient weight 0.45 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Net] drain 6 frames superseded 0 in 0.6 ms
+[Net] state Connected srtt 135 jitter 15 outliers 0 frames/s in 22.7 out 27.9 bytes/s in 2004 out 538 maxDrain 11 maxAge 507 ms superseded 230 seqErrors 0 buffered 20 reconnects 3 interpDelay 170 underruns 52 maxFrozen 0 reconciles 0 horizonHolds 12 busyMuted 0
+[Autoplay] step close
+[Net] drain 6 frames superseded 0 in 0.3 ms
+[Quality] draws over budget zone nexus avg 386 budget 150
+[Quality] fps zone nexus avg 25.2 p95 54.4 ms worst 779.8 ms min 1.3 fps frames 757 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 386 max 420 setpass 54 batches 358 casters 0 anim posed 0.0 skipped 0.0 eval 3.38 ms anim changes/s 3.7 midfade cuts 4 cpu 27.1 ms render 11.1 ms gpu 1.1 ms below 30 fps
+[Autoplay] shot-21-mail
+[Net] state Connected srtt 160 jitter 52 outliers 0 frames/s in 24.4 out 27.4 bytes/s in 2283 out 523 maxDrain 23 maxAge 585 ms superseded 232 seqErrors 0 buffered 0 reconnects 3 interpDelay 200 underruns 56 maxFrozen 0 reconciles 0 horizonHolds 12 busyMuted 0
+[Autoplay] step close
+[Net] drain 6 frames superseded 0 in 0.4 ms
+[Net] state Connected srtt 186 jitter 102 outliers 0 frames/s in 21.7 out 27.5 bytes/s in 1950 out 530 maxDrain 6 maxAge 270 ms superseded 234 seqErrors 0 buffered 20 reconnects 3 interpDelay 200 underruns 61 maxFrozen 0 reconciles 0 horizonHolds 12 busyMuted 0
+[Net] snapshot starved True
+[Autoplay] shot-22-news
+[Net] drain 37 frames superseded 1 in 0.8 ms
+[Net] snapshot starved False
+[Net] drain 5 frames superseded 0 in 0.7 ms
+[Net] state Connected srtt 227 jitter 66 outliers 0 frames/s in 22.2 out 23.6 bytes/s in 2004 out 451 maxDrain 37 maxAge 885 ms superseded 246 seqErrors 0 buffered 20 reconnects 3 interpDelay 270 underruns 99 maxFrozen 0 reconciles 0 horizonHolds 15 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Quality] draws over budget zone nexus avg 376 budget 150
+[Quality] fps zone nexus avg 23.7 p95 66.6 ms worst 915.0 ms min 1.1 fps frames 713 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 376 max 475 setpass 52 batches 349 casters 0 anim posed 0.0 skipped 0.0 eval 3.37 ms anim changes/s 3.6 midfade cuts 9 cpu 25.4 ms render 11.7 ms gpu 4.4 ms below 30 fps
+[Net] state Connected srtt 262 jitter 154 outliers 0 frames/s in 22.1 out 26.6 bytes/s in 1973 out 508 maxDrain 9 maxAge 399 ms superseded 248 seqErrors 0 buffered 40 reconnects 3 interpDelay 300 underruns 119 maxFrozen 0 reconciles 0 horizonHolds 16 busyMuted 0
+[Net] drain 4 frames superseded 2 in 0.1 ms
+[Net] drain 5 frames superseded 0 in 0.1 ms
+[Net] state Connected srtt 211 jitter 53 outliers 0 frames/s in 22.5 out 31.3 bytes/s in 2017 out 604 maxDrain 6 maxAge 46 ms superseded 252 seqErrors 0 buffered 20 reconnects 3 interpDelay 200 underruns 122 maxFrozen 0 reconciles 0 horizonHolds 16 busyMuted 0
+ZoneView: key 0.137 ambient eq 0.252,0.163,0.197 env ambient eq.g 1.168 light scale 0.595 zone env 1.00 ambient weight 0.44 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Autoplay] step close
+[Net] drain 8 frames superseded 0 in 0.5 ms
+[Autoplay] shot-23-whatsnew
+[Net] drain 9 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 152 jitter 36 outliers 0 frames/s in 22.3 out 27.4 bytes/s in 2004 out 525 maxDrain 9 maxAge 405 ms superseded 255 seqErrors 0 buffered 20 reconnects 3 interpDelay 180 underruns 122 maxFrozen 0 reconciles 0 horizonHolds 16 busyMuted 0
+ZoneView: key 0.087 ambient eq 0.246,0.164,0.199 env ambient eq.g 1.169 light scale 0.595 zone env 1.00 ambient weight 0.44 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Autoplay] step close
+[Quality] draws over budget zone nexus avg 389 budget 150
+[Quality] fps zone nexus avg 26.4 p95 54.5 ms worst 465.2 ms min 2.1 fps frames 793 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 389 max 425 setpass 53 batches 365 casters 0 anim posed 0.0 skipped 0.0 eval 3.29 ms anim changes/s 4.2 midfade cuts 9 cpu 22.9 ms render 10.8 ms gpu 2.4 ms below 30 fps
+[Net] state Connected srtt 132 jitter 18 outliers 0 frames/s in 22.4 out 27.4 bytes/s in 1997 out 525 maxDrain 3 maxAge 139 ms superseded 257 seqErrors 0 buffered 20 reconnects 3 interpDelay 160 underruns 122 maxFrozen 0 reconciles 0 horizonHolds 16 busyMuted 0
+[Autoplay] step shop
+[Net] drain 7 frames superseded 0 in 0.7 ms
+[Autoplay] shot-24-shop
+[Net] drain 11 frames superseded 0 in 0.7 ms
+[Net] state Connected srtt 149 jitter 40 outliers 0 frames/s in 21.5 out 26.8 bytes/s in 1932 out 513 maxDrain 11 maxAge 570 ms superseded 258 seqErrors 0 buffered 60 reconnects 3 interpDelay 200 underruns 128 maxFrozen 0 reconciles 0 horizonHolds 17 busyMuted 0
+[Autoplay] step buy
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Autoplay] shot-25-confirm-dialog
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 150 jitter 37 outliers 0 frames/s in 22.8 out 23.8 bytes/s in 2051 out 453 maxDrain 11 maxAge 500 ms superseded 261 seqErrors 0 buffered 60 reconnects 3 interpDelay 190 underruns 133 maxFrozen 0 reconciles 0 horizonHolds 17 busyMuted 0
+[Autoplay] step close
+[Life] sleep system state InWorld idle 600 s
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] step power
+[Net] drain 8 frames superseded 0 in 44.9 ms
+ZoneView: key 0.052 ambient eq 0.250,0.178,0.222 env ambient eq.g 1.171 light scale 0.645 zone env 1.00 ambient weight 0.43 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Quality] draws over budget zone nexus avg 375 budget 150
+[Quality] fps zone nexus avg 23.1 p95 66.3 ms worst 815.1 ms min 1.2 fps frames 694 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 375 max 484 setpass 52 batches 352 casters 0 anim posed 0.0 skipped 0.0 eval 3.34 ms anim changes/s 3.7 midfade cuts 5 cpu 28.6 ms render 11.9 ms gpu 2.3 ms below 30 fps
+[Autoplay] shot-26-shop-power
+[Net] state Connected srtt 179 jitter 75 outliers 0 frames/s in 22.2 out 24.1 bytes/s in 1982 out 456 maxDrain 18 maxAge 790 ms superseded 264 seqErrors 0 buffered 121 reconnects 3 interpDelay 200 underruns 136 maxFrozen 0 reconciles 0 horizonHolds 18 busyMuted 0
+[Net] drain 6 frames superseded 0 in 0.1 ms
+[Autoplay] step spend
+[Net] state Connected srtt 153 jitter 30 outliers 0 frames/s in 22.4 out 31.9 bytes/s in 2015 out 618 maxDrain 6 maxAge 42 ms superseded 266 seqErrors 0 buffered 20 reconnects 3 interpDelay 190 underruns 138 maxFrozen 0 reconciles 0 horizonHolds 18 busyMuted 0
+ZoneView: key 0.056 ambient eq 0.260,0.191,0.242 env ambient eq.g 1.171 light scale 0.695 zone env 1.00 ambient weight 0.43 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Autoplay] shot-27-spend-dialog
+[Net] drain 9 frames superseded 0 in 0.1 ms
+[Autoplay] step close
+[Net] state Connected srtt 148 jitter 22 outliers 0 frames/s in 22.2 out 30.7 bytes/s in 1995 out 593 maxDrain 9 maxAge 358 ms superseded 268 seqErrors 0 buffered 20 reconnects 3 interpDelay 170 underruns 138 maxFrozen 0 reconciles 0 horizonHolds 18 busyMuted 0
+[Autoplay] shot-28-menu-pass-line
+[Net] drain 13 frames superseded 0 in 0.3 ms
+[Quality] draws over budget zone nexus avg 379 budget 150
+[Quality] fps zone nexus avg 28.0 p95 42.7 ms worst 598.8 ms min 1.7 fps frames 841 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 379 max 759 setpass 52 batches 359 casters 0 anim posed 0.0 skipped 0.0 eval 3.10 ms anim changes/s 3.5 midfade cuts 7 cpu 21.5 ms render 9.3 ms gpu 0.7 ms below 30 fps
+ZoneView: key 0.060 ambient eq 0.267,0.205,0.264 env ambient eq.g 1.172 light scale 0.745 zone env 1.00 ambient weight 0.43 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Net] state Connected srtt 134 jitter 13 outliers 0 frames/s in 22.7 out 29.3 bytes/s in 2001 out 559 maxDrain 13 maxAge 577 ms superseded 271 seqErrors 0 buffered 20 reconnects 3 interpDelay 150 underruns 138 maxFrozen 0 reconciles 0 horizonHolds 18 busyMuted 0
+[Net] drain 4 frames superseded 1 in 0.8 ms
+[Net] state Connected srtt 135 jitter 16 outliers 0 frames/s in 22.2 out 28.3 bytes/s in 1998 out 545 maxDrain 4 maxAge 168 ms superseded 273 seqErrors 0 buffered 20 reconnects 3 interpDelay 130 underruns 138 maxFrozen 0 reconciles 0 horizonHolds 18 busyMuted 0
+[Autoplay] step massacre
+[Autoplay] shot-29-massacre
+[Net] drain 16 frames superseded 0 in 0.6 ms
+ZoneView: key 0.064 ambient eq 0.273,0.219,0.287 env ambient eq.g 1.174 light scale 0.795 zone env 1.00 ambient weight 0.42 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Net] state Connected srtt 130 jitter 14 outliers 0 frames/s in 22.2 out 24.1 bytes/s in 1998 out 459 maxDrain 16 maxAge 728 ms superseded 276 seqErrors 0 buffered 20 reconnects 3 interpDelay 119 underruns 138 maxFrozen 0 reconciles 0 horizonHolds 18 busyMuted 0
+[Net] drain 6 frames superseded 0 in 0.4 ms
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] shot-30-auction
+[Net] drain 11 frames superseded 0 in 10.3 ms
+[Quality] draws over budget zone nexus avg 372 budget 150
+[Quality] fps zone nexus avg 22.9 p95 70.4 ms worst 728.0 ms min 1.4 fps frames 693 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 372 max 396 setpass 53 batches 354 casters 0 anim posed 0.0 skipped 0.0 eval 3.93 ms anim changes/s 4.9 midfade cuts 6 cpu 29.1 ms render 13.1 ms gpu 1.8 ms below 30 fps
+[Net] state Connected srtt 137 jitter 12 outliers 0 frames/s in 22.5 out 22.0 bytes/s in 2001 out 416 maxDrain 11 maxAge 560 ms superseded 280 seqErrors 0 buffered 20 reconnects 3 interpDelay 129 underruns 138 maxFrozen 0 reconciles 0 horizonHolds 18 busyMuted 0
+ZoneView: key 0.068 ambient eq 0.278,0.233,0.309 env ambient eq.g 1.174 light scale 0.845 zone env 1.00 ambient weight 0.42 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 145 jitter 31 outliers 0 frames/s in 22.3 out 26.8 bytes/s in 1997 out 514 maxDrain 4 maxAge 137 ms superseded 282 seqErrors 0 buffered 0 reconnects 3 interpDelay 149 underruns 140 maxFrozen 0 reconciles 0 horizonHolds 18 busyMuted 0
+[Autoplay] step close
+ZoneView: key 0.072 ambient eq 0.284,0.247,0.331 env ambient eq.g 1.175 light scale 0.895 zone env 1.00 ambient weight 0.42 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Net] snapshot starved True
+[Net] drain 17 frames superseded 9 in 23.3 ms
+[Net] snapshot starved False
+[Net] state Connected srtt 134 jitter 22 outliers 0 frames/s in 22.6 out 28.0 bytes/s in 2006 out 535 maxDrain 17 maxAge 620 ms superseded 293 seqErrors 0 buffered 20 reconnects 3 interpDelay 129 underruns 140 maxFrozen 0 reconciles 0 horizonHolds 18 busyMuted 0
+[Autoplay] shot-31-companion
+ZoneView: key 0.077 ambient eq 0.292,0.261,0.353 env ambient eq.g 1.176 light scale 0.945 zone env 1.00 ambient weight 0.42 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Autoplay] step close
+[Quality] draws over budget zone nexus avg 396 budget 150
+[Quality] fps zone nexus avg 26.0 p95 58.3 ms worst 638.2 ms min 1.6 fps frames 780 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 396 max 461 setpass 54 batches 371 casters 0 anim posed 0.0 skipped 0.0 eval 3.80 ms anim changes/s 5.2 midfade cuts 20 cpu 25.7 ms render 11.6 ms gpu 1.9 ms below 30 fps
+[Net] state Connected srtt 135 jitter 17 outliers 0 frames/s in 22.3 out 27.6 bytes/s in 1998 out 529 maxDrain 12 maxAge 496 ms superseded 295 seqErrors 0 buffered 20 reconnects 3 interpDelay 119 underruns 140 maxFrozen 0 reconciles 0 horizonHolds 18 busyMuted 0
+[Net] snapshot starved True
+[Net] drain 13 frames superseded 0 in 0.7 ms
+[Net] snapshot starved False
+ZoneView: key 0.081 ambient eq 0.301,0.275,0.374 env ambient eq.g 1.176 light scale 0.995 zone env 1.00 ambient weight 0.41 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Autoplay] shot-32-season
+[Net] state Connected srtt 156 jitter 51 outliers 0 frames/s in 24.4 out 27.1 bytes/s in 2044 out 517 maxDrain 22 maxAge 618 ms superseded 298 seqErrors 0 buffered 20 reconnects 3 interpDelay 164 underruns 143 maxFrozen 0 reconciles 0 horizonHolds 18 busyMuted 0
+[Net] drain 5 frames superseded 1 in 0.6 ms
+[Autoplay] step close
+[Net] snapshot starved True
+[Net] drain 20 frames superseded 0 in 77.6 ms
+[Net] snapshot starved False
+[Net] state Connected srtt 150 jitter 31 outliers 0 frames/s in 22.5 out 22.3 bytes/s in 2007 out 422 maxDrain 20 maxAge 837 ms superseded 301 seqErrors 0 buffered 20 reconnects 3 interpDelay 184 underruns 145 maxFrozen 0 reconciles 0 horizonHolds 19 busyMuted 0
+[Autoplay] shot-33-abyss
+ZoneView: key 0.131 ambient eq 0.285,0.277,0.382 env ambient eq.g 1.178 light scale 1.000 zone env 1.00 ambient weight 0.41 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Net] drain 8 frames superseded 0 in 1.0 ms
+[Autoplay] step close
+[Quality] draws over budget zone nexus avg 394 budget 150
+[Quality] fps zone nexus avg 22.2 p95 72.5 ms worst 880.5 ms min 1.1 fps frames 666 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 394 max 525 setpass 55 batches 370 casters 0 anim posed 0.0 skipped 0.0 eval 3.68 ms anim changes/s 4.9 midfade cuts 13 cpu 30.2 ms render 12.4 ms gpu 2.1 ms below 30 fps
+[Net] state Connected srtt 141 jitter 19 outliers 0 frames/s in 22.2 out 24.6 bytes/s in 1994 out 470 maxDrain 13 maxAge 558 ms superseded 303 seqErrors 0 buffered 20 reconnects 3 interpDelay 184 underruns 146 maxFrozen 0 reconciles 0 horizonHolds 19 busyMuted 0
+ZoneView: key 0.181 ambient eq 0.277,0.277,0.385 env ambient eq.g 1.178 light scale 1.000 zone env 1.00 ambient weight 0.41 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Autoplay] shot-34-bounty
+[Net] drain 13 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 130 jitter 21 outliers 0 frames/s in 22.5 out 25.6 bytes/s in 2027 out 488 maxDrain 13 maxAge 566 ms superseded 306 seqErrors 0 buffered 30 reconnects 3 interpDelay 184 underruns 147 maxFrozen 0 reconciles 0 horizonHolds 19 busyMuted 0
+[Autoplay] step close
+[Net] drain 5 frames superseded 0 in 0.9 ms
+ZoneView: key 0.231 ambient eq 0.268,0.277,0.388 env ambient eq.g 1.179 light scale 1.000 zone env 1.00 ambient weight 0.40 sun Sun
+Nyrathen.Game.ZoneView:ApplyAtmosphere(Atmosphere&)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+[Net] state Connected srtt 128 jitter 16 outliers 0 frames/s in 22.3 out 27.4 bytes/s in 1996 out 525 maxDrain 5 maxAge 255 ms superseded 308 seqErrors 0 buffered 30 reconnects 3 interpDelay 164 underruns 147 maxFrozen 0 reconciles 0 horizonHolds 19 busyMuted 0
+[Autoplay] shot-35-party-finder
+[Net] drain 7 frames superseded 0 in 0.3 ms
+[Quality] draws over budget zone nexus avg 436 budget 150
+[Quality] fps zone nexus avg 25.4 p95 56.9 ms worst 628.7 ms min 1.6 fps frames 763 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 436 max 543 setpass 60 batches 412 casters 0 anim posed 0.0 skipped 0.0 eval 3.71 ms anim changes/s 5.8 midfade cuts 17 cpu 27.4 ms render 11.8 ms gpu 0.7 ms below 30 fps
+[Net] state Connected srtt 130 jitter 10 outliers 0 frames/s in 22.5 out 28.7 bytes/s in 2001 out 550 maxDrain 12 maxAge 568 ms superseded 310 seqErrors 0 buffered 20 reconnects 3 interpDelay 144 underruns 147 maxFrozen 0 reconciles 0 horizonHolds 19 busyMuted 0
+[Autoplay] step close
+[Net] drain 13 frames superseded 0 in 0.5 ms
+[Autoplay] shot-36-language
+[Net] state Connected srtt 135 jitter 21 outliers 0 frames/s in 22.0 out 27.0 bytes/s in 1975 out 517 maxDrain 14 maxAge 664 ms superseded 312 seqErrors 0 buffered 20 reconnects 3 interpDelay 124 underruns 147 maxFrozen 0 reconciles 0 horizonHolds 19 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Net] state Connected srtt 143 jitter 25 outliers 0 frames/s in 21.9 out 31.4 bytes/s in 1977 out 606 maxDrain 4 maxAge 43 ms superseded 314 seqErrors 0 buffered 29 reconnects 3 interpDelay 137 underruns 148 maxFrozen 0 reconciles 0 horizonHolds 19 busyMuted 0
+[Autoplay] step close
+Nyrathen.Game.ZoneView:SetWind(Single)
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+ZoneView: 7 trail cells, 0 leaf litter cells, 108 wet bank cells (wet 1) in art set 'nexus'.
+Nyrathen.Game.ZoneView:SetSplat(ZoneLook, ZoneInfo)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+ZoneView: ground layers 264/3415/2192/467 cells, 190 crack and 0 soot decal cells in art set 'nexus'.
+Nyrathen.Game.ZoneView:SetSplat(ZoneLook, ZoneInfo)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+ZoneView: 0 flowing water cells in art set 'nexus'.
+Nyrathen.Game.ZoneView:SetShore(CellLook[], Int32, Int32)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+ZoneView: 30 scatter chunks cast shadows (tier High, Haenger-Plan H017)
+Nyrathen.Game.ZoneView:BakeScatter(Dictionary`2)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+ZoneView: light bake 192x160 in nexus: 14 torch pools, 0 camp fire pools, 3 glow prop pools, 1 scattered glow pools, 0 lava rim pools, glow colour #FF8A3A, torch light 1.53 glow light 0.77 (tier High).
+Nyrathen.Game.ZoneView:BakeLight(Int32, Int32, List`1, Int32, List`1, List`1, Int32, Int32, Color)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+ZoneView: 35 props, 541 scatter pieces in 30 chunk meshes, 120 chunk renderers; 45 materials off the zone shaders: Weather_1_0:Nyr/VFX, Weather_1_1:Nyr/VFX, Weather_1_2:Nyr/VFX, Weather_1_3:Nyr/VFX, Weather_1_4:Nyr/VFX, Weather_1_5:Nyr/VFX, Weather_1_6:Nyr/VFX, Weather_1_7:Nyr/VFX.
+Nyrathen.Game.ZoneView:AuditProps(Int32)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+[Load] zone view build nexus tier High: setup 10 ms artset 0 ms look 31 ms splat 63 ms shore 5 ms cells 25 ms cliffs 189 ms props 45 ms chunks 20 ms scatter 113 ms glints 35 ms light 6 ms finish 6 ms
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:SetTier(QualityTier, Boolean)
+[Net] snapshot starved True
+[Net] drain 21 frames superseded 11 in 0.7 ms
+[Net] snapshot starved False
+[Autoplay] shot-37-options
+[Quality] draws over budget zone nexus avg 491 budget 400
+[Quality] fps zone nexus avg 25.6 p95 51.2 ms worst 916.8 ms min 1.1 fps frames 777 cap 30 scale 1.00 shadows 2048 vfx 1.00 draws avg 491 max 1070 setpass 61 batches 458 casters 46 anim posed 0.0 skipped 0.0 eval 3.76 ms anim changes/s 5.2 midfade cuts 19 cpu 25.5 ms render 10.9 ms gpu 1.1 ms below 30 fps
+[Net] state Connected srtt 139 jitter 25 outliers 0 frames/s in 22.5 out 24.2 bytes/s in 2004 out 460 maxDrain 21 maxAge 936 ms superseded 333 seqErrors 0 buffered 20 reconnects 3 interpDelay 177 underruns 151 maxFrozen 0 reconciles 0 horizonHolds 20 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Autoplay] step close
+[Net] state Connected srtt 134 jitter 14 outliers 0 frames/s in 22.1 out 16.1 bytes/s in 1985 out 300 maxDrain 11 maxAge 556 ms superseded 337 seqErrors 0 buffered 0 reconnects 3 interpDelay 177 underruns 152 maxFrozen 0 reconciles 0 horizonHolds 20 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.3 ms
+[Autoplay] shot-38-options
+[Net] state Connected srtt 132 jitter 8 outliers 0 frames/s in 22.1 out 18.5 bytes/s in 1993 out 350 maxDrain 15 maxAge 667 ms superseded 340 seqErrors 0 buffered 20 reconnects 3 interpDelay 157 underruns 152 maxFrozen 0 reconciles 0 horizonHolds 20 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Net] drain 5 frames superseded 0 in 0.2 ms
+[Quality] draws over budget zone nexus avg 1061 budget 400
+[Quality] fps zone nexus avg 14.4 p95 116.7 ms worst 709.7 ms min 1.4 fps frames 433 cap 30 scale 1.00 shadows 2048 vfx 1.00 draws avg 1061 max 1151 setpass 97 batches 1023 casters 577 anim posed 0.0 skipped 0.0 eval 4.65 ms anim changes/s 5.3 midfade cuts 16 cpu 36.3 ms render 30.4 ms gpu 17.4 ms below 30 fps
+[Autoplay] shot-39-options-graphics
+[Net] snapshot starved True
+[Net] state Connected srtt 186 jitter 104 outliers 0 frames/s in 21.2 out 16.4 bytes/s in 1894 out 305 maxDrain 13 maxAge 499 ms superseded 342 seqErrors 0 buffered 0 reconnects 3 interpDelay 200 underruns 162 maxFrozen 0 reconciles 0 horizonHolds 21 busyMuted 0
+[Net] snapshot starved False
+[Net] drain 13 frames superseded 5 in 0.3 ms
+[Net] state Connected srtt 187 jitter 62 outliers 0 frames/s in 23.3 out 20.6 bytes/s in 2094 out 391 maxDrain 13 maxAge 480 ms superseded 352 seqErrors 0 buffered 20 reconnects 3 interpDelay 180 underruns 165 maxFrozen 0 reconciles 0 horizonHolds 21 busyMuted 0
+[Net] drain 6 frames superseded 0 in 0.4 ms
+[Net] drain 8 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 166 jitter 48 outliers 0 frames/s in 22.3 out 22.3 bytes/s in 2005 out 424 maxDrain 8 maxAge 345 ms superseded 354 seqErrors 0 buffered 80 reconnects 3 interpDelay 190 underruns 167 maxFrozen 0 reconciles 0 horizonHolds 21 busyMuted 0
+[Autoplay] shot-40-options-audio
+[Net] drain 4 frames superseded 0 in 0.4 ms
+[Quality] draws over budget zone nexus avg 1025 budget 400
+[Quality] fps zone nexus avg 17.9 p95 87.5 ms worst 732.2 ms min 1.4 fps frames 536 cap 30 scale 1.00 shadows 2048 vfx 1.00 draws avg 1025 max 1127 setpass 83 batches 984 casters 565 anim posed 0.0 skipped 0.0 eval 4.44 ms anim changes/s 4.3 midfade cuts 15 cpu 31.5 ms render 23.6 ms gpu 5.6 ms below 30 fps
+[Net] state Connected srtt 139 jitter 21 outliers 0 frames/s in 22.3 out 19.4 bytes/s in 1997 out 365 maxDrain 15 maxAge 714 ms superseded 357 seqErrors 0 buffered 20 reconnects 3 interpDelay 170 underruns 167 maxFrozen 0 reconciles 0 horizonHolds 21 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] drain 11 frames superseded 10 in 0.4 ms
+[Net] state Connected srtt 134 jitter 17 outliers 0 frames/s in 22.2 out 20.9 bytes/s in 1993 out 396 maxDrain 11 maxAge 432 ms superseded 370 seqErrors 0 buffered 20 reconnects 3 interpDelay 150 underruns 167 maxFrozen 0 reconciles 0 horizonHolds 21 busyMuted 0
+[Autoplay] shot-41-options-accessibility
+[Net] drain 17 frames superseded 13 in 10.7 ms
+[Net] drain 11 frames superseded 0 in 0.4 ms
+[Net] state Connected srtt 139 jitter 20 outliers 0 frames/s in 22.3 out 22.2 bytes/s in 1996 out 420 maxDrain 17 maxAge 606 ms superseded 385 seqErrors 0 buffered 72 reconnects 3 interpDelay 150 underruns 168 maxFrozen 0 reconciles 0 horizonHolds 21 busyMuted 0
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] shot-42-options-language
+[Net] drain 14 frames superseded 0 in 0.4 ms
+[Quality] draws over budget zone nexus avg 1092 budget 400
+[Quality] fps zone nexus avg 17.4 p95 83.2 ms worst 2066.7 ms min 0.5 fps frames 524 cap 30 scale 1.00 shadows 2048 vfx 1.00 draws avg 1092 max 1210 setpass 77 batches 1050 casters 609 anim posed 0.0 skipped 0.0 eval 4.19 ms anim changes/s 4.2 midfade cuts 12 cpu 33.0 ms render 22.9 ms gpu 6.7 ms below 30 fps
+[Net] state Connected srtt 159 jitter 49 outliers 0 frames/s in 22.0 out 16.9 bytes/s in 1974 out 317 maxDrain 44 maxAge 2018 ms superseded 429 seqErrors 0 buffered 20 reconnects 3 interpDelay 190 underruns 171 maxFrozen 0 reconciles 0 horizonHolds 22 busyMuted 0
+[Net] drain 5 frames superseded 3 in 0.1 ms
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 144 jitter 31 outliers 0 frames/s in 22.3 out 21.3 bytes/s in 2013 out 404 maxDrain 8 maxAge 102 ms superseded 433 seqErrors 0 buffered 20 reconnects 3 interpDelay 190 underruns 178 maxFrozen 0 reconciles 0 horizonHolds 22 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.2 ms
+[Autoplay] shot-43-options-game
+[Net] drain 4 frames superseded 1 in 0.3 ms
+[Net] state Connected srtt 132 jitter 11 outliers 0 frames/s in 22.3 out 17.1 bytes/s in 2002 out 321 maxDrain 16 maxAge 704 ms superseded 437 seqErrors 0 buffered 60 reconnects 3 interpDelay 170 underruns 178 maxFrozen 0 reconciles 0 horizonHolds 22 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Quality] draws over budget zone nexus avg 1123 budget 400
+[Quality] fps zone nexus avg 17.7 p95 100.0 ms worst 733.3 ms min 1.4 fps frames 530 cap 30 scale 1.00 shadows 2048 vfx 1.00 draws avg 1123 max 1216 setpass 76 batches 1077 casters 621 anim posed 0.0 skipped 0.0 eval 4.21 ms anim changes/s 4.5 midfade cuts 15 cpu 29.2 ms render 26.2 ms gpu 10.0 ms below 30 fps
+[Autoplay] shot-44-options-help
+[Net] drain 15 frames superseded 0 in 3.7 ms
+[Net] state Connected srtt 134 jitter 12 outliers 0 frames/s in 22.4 out 20.2 bytes/s in 1998 out 379 maxDrain 15 maxAge 603 ms superseded 440 seqErrors 0 buffered 20 reconnects 3 interpDelay 150 underruns 178 maxFrozen 0 reconciles 0 horizonHolds 22 busyMuted 0
+[Autoplay] step close
+[Autoplay] step map
+[Net] state Connected srtt 134 jitter 11 outliers 0 frames/s in 22.1 out 21.9 bytes/s in 1998 out 417 maxDrain 5 maxAge 96 ms superseded 442 seqErrors 0 buffered 20 reconnects 3 interpDelay 150 underruns 179 maxFrozen 0 reconciles 0 horizonHolds 22 busyMuted 0
+[Net] drain 6 frames superseded 0 in 0.3 ms
+[Autoplay] shot-45-map
+[Autoplay] step close
+[Net] state Connected srtt 128 jitter 15 outliers 0 frames/s in 22.3 out 25.4 bytes/s in 1993 out 486 maxDrain 15 maxAge 674 ms superseded 446 seqErrors 0 buffered 20 reconnects 3 interpDelay 130 underruns 179 maxFrozen 0 reconciles 0 horizonHolds 22 busyMuted 0
+[Net] drain 7 frames superseded 0 in 0.3 ms
+[Autoplay] step dismiss
+[Autoplay] step travel:wueste
+Waypoint: list for route zone=6 status=Error code=1
+GameLoop: quest walk zone 2 cell (80,47) -> (161.00, 95.00) ok=True
+Nyrathen.Game.GameLoop:WalkToQuest(Func`1)
+Waypoint: route walks to the shrine first (80,47) for zone 6
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Net] drain 16 frames superseded 0 in 0.4 ms
+[Quality] draws over budget zone nexus avg 1048 budget 400
+[Quality] fps zone nexus avg 20.0 p95 80.9 ms worst 709.1 ms min 1.4 fps frames 602 cap 30 scale 1.00 shadows 2048 vfx 1.00 draws avg 1048 max 1343 setpass 72 batches 1018 casters 585 anim posed 0.0 skipped 0.0 eval 3.97 ms anim changes/s 4.5 midfade cuts 17 cpu 30.7 ms render 18.5 ms gpu 3.2 ms below 30 fps
+[Net] state Connected srtt 123 jitter 17 outliers 0 frames/s in 22.3 out 21.2 bytes/s in 2000 out 401 maxDrain 16 maxAge 638 ms superseded 449 seqErrors 0 buffered 20 reconnects 3 interpDelay 153 underruns 181 maxFrozen 0 reconciles 0 horizonHolds 22 busyMuted 0
+Nyrathen.Game.GameLoop:Update()
+GameLoop: quest walk end reason=arrived
+Nyrathen.Game.GameLoop:Update()
+GameLoop: quest walk arrived at (161.00, 93.75)
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Autoplay] step wait
+Waypoint: list for route zone=6 status=Ok code=-1
+Quest: waypoint route zone=6 index=2
+[Load] ready nav wueste parse 0.2 ms
+[Load] ready nav faulmoor parse 0.0 ms
+Waypoint: travel refused status=Error code=5
+[Load] ready nav frostgrab parse 0.1 ms
+[Load] ready nav aschenschlund parse 0.1 ms
+[Load] ready nav kristallschlund parse 0.1 ms
+Nyrathen.Game.GameLoop:EnterZone(UInt16, UInt32)
+Nyrathen.Game.GameLoop:EnterZone(UInt16, UInt32)
+Nyrathen.Game.GameLoop:EnterZone(UInt16, UInt32)
+[Load] gear Ritter 12 items 55.2 ms
+[Load] gear Ritter 12 items 34.0 ms
+[Load] gear Ritter 12 items 10.6 ms
+[Load] gear Ritter 12 items 8.4 ms
+[Quality] cap restored 60 state InWorld
+[Net] snapshot starved True
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+[Net] drain 24 frames superseded 1 in 61.8 ms
+[Net] snapshot starved False
+[lift] template 15 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #AD8B55 gain 3.6 size 1.00 renderers 47 | hips model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000)
+[lift] template 13 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #C8B081 gain 2.2 size 1.00 renderers 41 | hips model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | torso model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000)
+[lift] template 12 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #9DB77A gain 2.4 size 0.98 renderers 26 | hips model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000)
+[lift] template 10 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #6C6E73 gain 6.4 size 0.98 renderers 22 | hips model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | torso model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000)
+[lift] template 6 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #D8442C gain 0.0 size 1.02 renderers 19 | spine model True accent False shader Shader Graphs/glTF-pbrMetallicRoughness emissiveFactor True _EmissionColor False kw [_EMISSIVE,_SURFACE_TYPE_TRANSPARENT,_DISABLE_SSR_TRANSPARENT,_ENABLE_FOG_ON_TRANSPARENT] block base RGBA(1.396, 1.396, 1.396, 1.000) emissive RGBA(0.180, 0.180, 0.180, 0.180) | head model True accent False shader Shader Graphs/glTF-pbrMetallicRoughness emissiveFactor True _EmissionColor False kw [_EMISSIVE,_SURFACE_TYPE_TRANSPARENT,_DISABLE_SSR_TRANSPARENT,_ENABLE_FOG_ON_TRANSPARENT] block base RGBA(1.396, 1.396, 1.396, 1.000) emissive RGBA(0.180, 0.180, 0.180, 0.180) | jaw model True accent False shader Shader Graphs/glTF-pbrMetallicRoughness emissiveFactor True _EmissionColor False kw [_EMISSIVE,_SURFACE_TYPE_TRANSPARENT,_DISABLE_SSR_TRANSPARENT,_ENABLE_FOG_ON_TRANSPARENT] block base RGBA(1.396, 1.396, 1.396, 1.000) emissive RGBA(0.180, 0.180, 0.180, 0.180)
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.ZoneView:Build()
+ZoneView: area mood none -> safe in wueste
+Nyrathen.Game.ZoneView:AreaLook(Atmosphere)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Build()
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+Nyrathen.Game.ZoneView:Atlas(Texture2D[], Boolean, Int32)
+Nyrathen.Game.ZoneView:EnsureArtSet(String)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+Nyrathen.Game.ZoneView:Atlas(Texture2D[], Boolean, Int32)
+Nyrathen.Game.ZoneView:EnsureArtSet(String)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 181 trail cells, 0 leaf litter cells, 0 wet bank cells (wet 0) in art set 'wueste'.
+Nyrathen.Game.ZoneView:SetSplat(ZoneLook, ZoneInfo)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: ground layers 2221/2267/623/0 cells, 0 crack and 23 soot decal cells in art set 'wueste'.
+Nyrathen.Game.ZoneView:SetSplat(ZoneLook, ZoneInfo)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 'Art/Models/Interactive/shrine_power.glb' has no legacy Animation (Animator: True); its clips are not played.
+Nyrathen.Game.ZoneView:Animated(GameObject, Part)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 'Art/Models/Interactive/shrine_protection.glb' has no legacy Animation (Animator: True); its clips are not played.
+Nyrathen.Game.ZoneView:Animated(GameObject, Part)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 'Art/Models/Interactive/shrine_gold.glb' has no legacy Animation (Animator: True); its clips are not played.
+Nyrathen.Game.ZoneView:Animated(GameObject, Part)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 'Art/Models/Interactive/buff_shrine.glb' has no legacy Animation (Animator: True); its clips are not played.
+Nyrathen.Game.ZoneView:Animated(GameObject, Part)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 'Art/Models/Interactive/shrine_swiftness.glb' has no legacy Animation (Animator: True); its clips are not played.
+Nyrathen.Game.ZoneView:Animated(GameObject, Part)
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 24 scatter chunks cast shadows (tier High, Haenger-Plan H017)
+Nyrathen.Game.ZoneView:BakeScatter(Dictionary`2)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+ZoneView: light bake 192x128 in wueste: 0 torch pools, 3 camp fire pools, 2 glow prop pools, 0 scattered glow pools, 0 lava rim pools, glow colour #998057, torch light 1.53 glow light 0.77 (tier High).
+Nyrathen.Game.ZoneView:BakeLight(Int32, Int32, List`1, Int32, List`1, List`1, Int32, Int32, Color)
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 'Art/Models/Interactive/chest.glb' has no legacy Animation (Animator: True); its clips are not played.
+Nyrathen.Game.ZoneView:Animated(GameObject, Part)
+Nyrathen.Game.ZoneView:ApplyChests()
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 'Art/Models/Interactive/gold_chest.glb' has no legacy Animation (Animator: True); its clips are not played.
+Nyrathen.Game.ZoneView:Animated(GameObject, Part)
+Nyrathen.Game.ZoneView:ApplyChests()
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 'Art/Models/Interactive/legendary_chest.glb' has no legacy Animation (Animator: True); its clips are not played.
+Nyrathen.Game.ZoneView:Animated(GameObject, Part)
+Nyrathen.Game.ZoneView:ApplyChests()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+ZoneView: 178 props, 957 scatter pieces in 24 chunk meshes, 136 chunk renderers; 51 materials off the zone shaders: Weather_1_0:Nyr/VFX, Weather_1_1:Nyr/VFX, Weather_1_2:Nyr/VFX, Weather_1_3:Nyr/VFX, Weather_1_4:Nyr/VFX, Weather_1_5:Nyr/VFX, Weather_1_6:Nyr/VFX, Weather_1_7:Nyr/VFX.
+Nyrathen.Game.ZoneView:AuditProps(Int32)
+Nyrathen.Game.ZoneView:Build()
+[Load] zone view build wueste tier High: setup 8 ms artset 469 ms look 39 ms splat 38 ms shore 0 ms cells 222 ms cliffs 1414 ms props 746 ms chunks 2 ms scatter 178 ms glints 24 ms light 3 ms finish 247 ms
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+Nyrathen.Game.ZoneView:Build()
+[Load] zone wueste handler ZoneView.Build 3531 ms over 50 ms
+[Net] snapshot starved True
+[Net] drain 54 frames superseded 41 in 10.1 ms
+[Load] gear Ritter 12 items 28.5 ms
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.ZoneView:StepSurface()
+Nyrathen.Game.ZoneView:Update()
+[Autoplay] step wait
+[Load] zone wueste handler TrapWarnings.Build 217 ms over 50 ms
+[lift] template 17 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #AA915A gain 3.4 size 0.97 renderers 47 | body model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | tail1 model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000)
+[Load] zone wueste handler AmbientLife.Build 137 ms over 50 ms
+[Net] snapshot starved False
+[Load] zone wueste handler TownCrowd.Build 136 ms over 50 ms
+[Net] state Connected srtt 192 jitter 84 outliers 0 frames/s in 24.6 out 9.0 bytes/s in 2929 out 155 maxDrain 54 maxAge 3976 ms superseded 507 seqErrors 0 buffered 60 reconnects 3 interpDelay 200 underruns 187 maxFrozen 44 reconciles 1 horizonHolds 23 busyMuted 0
+[Quality] zone load wueste 8140 ms (fetch 1823 ms, build 6317 ms) memory 297 MB reserved 750 MB managed 91 MB over 3000 ms
+Nyrathen.Game.GameLoop:LogLoad(String, Single, Single, QualityTier)
+[Load] zone build stages wueste: <>c__DisplayClass358_0.<Awake>b__694 3 ms ZoneView.Build 3531 ms TrapWarnings.Build 217 ms CityView.Build 1 ms AmbientLife.Build 137 ms TownCrowd.Build 136 ms FieldNpcView.Build 11 ms
+[Load] zone build frames wueste: 2270 ms in 5 frames between 19 handlers, longest 1080 ms after ZoneView.Build
+[Load] steps files 3/3 handlers 19/19 thrown 0 hero 1/1 share 1.00
+Nyrathen.Game.GameLoop:Update()
+[Load] ready nav ashen-wilds parse 0.2 ms
+[Load] ready nav sandgruft parse 0.1 ms
+[Load] ready nav burg-schwarzwacht parse 0.1 ms
+Nyrathen.Game.GameLoop:Update()
+[Autoplay] step wait
+[Autoplay] fight
+GameLoop: quest walk end reason=stick
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.ZoneView:StepSurface()
+Nyrathen.Game.ZoneView:Update()
+[Net] drain 4 frames superseded 0 in 0.1 ms
+Nyrathen.Game.GameLoop:Update()
+[lift] template 81 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #FFC83C gain 0.0 size 0.92 renderers 88 | hips model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000)
+ZoneView: area mood safe -> none in wueste
+Nyrathen.Game.ZoneView:AreaLook(Atmosphere)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Quality] first-fight hitch worst 266.5 ms over 5 frames zone wueste
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Net] state Connected srtt 137 jitter 34 outliers 0 frames/s in 26.1 out 19.6 bytes/s in 4442 out 390 maxDrain 9 maxAge 254 ms superseded 509 seqErrors 0 buffered 20 reconnects 3 interpDelay 180 underruns 187 maxFrozen 11 reconciles 21 horizonHolds 23 busyMuted 0
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+[Net] drain 8 frames superseded 0 in 28.7 ms
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+ZoneView: area mood none -> wueste/duenen in wueste
+Nyrathen.Game.ZoneView:AreaLook(Atmosphere)
+Nyrathen.Game.ZoneView:ApplyClock()
+Nyrathen.Game.ZoneView:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+[Net] drain 10 frames superseded 0 in 24.7 ms
+[Net] state Connected srtt 137 jitter 17 outliers 0 frames/s in 24.4 out 16.4 bytes/s in 3362 out 327 maxDrain 23 maxAge 1013 ms superseded 511 seqErrors 0 buffered 68 reconnects 3 interpDelay 180 underruns 188 maxFrozen 11 reconciles 64 horizonHolds 24 busyMuted 0
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+[lift] template 40 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #9A54A4 gain 6.3 size 1.20 renderers 25 | body model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | leg_FL_up model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | leg_FL_lo model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000)
+Nyrathen.Game.GameLoop:Update()
+[Quality] draws over budget zone wueste avg 1191 budget 400
+[Quality] fps zone wueste avg 10.8 p95 150.0 ms worst 3967.3 ms min 0.3 fps frames 323 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 1191 max 1624 setpass 70 batches 1152 casters 776 anim posed 19.5 skipped 14.8 eval 3.58 ms anim changes/s 18.8 midfade cuts 92 cpu 70.9 ms render 17.6 ms gpu 4.3 ms after load below 30 fps
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:OnSnapshot(Opcode, UInt16, Byte[], Int32)
+[Net] drain 4 frames superseded 0 in 13.4 ms
+Nyrathen.Game.GameLoop:Update()
+[lift] template 16 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #BF9F5E gain 2.7 size 1.00 renderers 52 | hips model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000)
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Net] state Connected srtt 128 jitter 13 outliers 0 frames/s in 25.3 out 18.3 bytes/s in 3997 out 366 maxDrain 6 maxAge 242 ms superseded 513 seqErrors 0 buffered 0 reconnects 3 interpDelay 160 underruns 188 maxFrozen 7 reconciles 101 horizonHolds 24 busyMuted 0
+Nyrathen.Game.GameLoop:Update()
+[Net] drain 5 frames superseded 0 in 0.4 ms
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[lift] template 20 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #8C6DA1 gain 5.2 size 0.97 renderers 40 | hips model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000)
+Nyrathen.Game.GameLoop:Update()
+[Net] state Connected srtt 119 jitter 10 outliers 0 frames/s in 23.2 out 22.3 bytes/s in 3444 out 429 maxDrain 5 maxAge 191 ms superseded 515 seqErrors 0 buffered 20 reconnects 3 interpDelay 160 underruns 189 maxFrozen 15 reconciles 105 horizonHolds 24 busyMuted 0
+Nyrathen.Game.GameLoop:Update()
+[Autoplay] shot-46-fight-1
+[Net] drain 19 frames superseded 0 in 0.8 ms
+Nyrathen.Game.GameLoop:Update()
+[Net] state Connected srtt 128 jitter 17 outliers 0 frames/s in 22.1 out 21.5 bytes/s in 3950 out 409 maxDrain 19 maxAge 811 ms superseded 517 seqErrors 0 buffered 20 reconnects 3 interpDelay 140 underruns 189 maxFrozen 0 reconciles 105 horizonHolds 24 busyMuted 0
+[Quality] draws over budget zone wueste avg 917 budget 400
+[Quality] fps zone wueste avg 18.3 p95 83.3 ms worst 816.7 ms min 1.2 fps frames 551 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 917 max 1689 setpass 61 batches 875 casters 546 anim posed 18.8 skipped 16.7 eval 2.81 ms anim changes/s 16.1 midfade cuts 53 cpu 34.1 ms render 14.6 ms gpu 3.0 ms below 30 fps
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Net] state Connected srtt 130 jitter 11 outliers 0 frames/s in 22.4 out 23.1 bytes/s in 3276 out 458 maxDrain 4 maxAge 127 ms superseded 520 seqErrors 0 buffered 20 reconnects 3 interpDelay 144 underruns 190 maxFrozen 1 reconciles 105 horizonHolds 24 busyMuted 0
+[Net] drain 5 frames superseded 0 in 1.9 ms
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Net] state Connected srtt 126 jitter 18 outliers 0 frames/s in 22.1 out 23.7 bytes/s in 3384 out 456 maxDrain 5 maxAge 103 ms superseded 523 seqErrors 0 buffered 20 reconnects 3 interpDelay 144 underruns 191 maxFrozen 0 reconciles 105 horizonHolds 24 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.4 ms
+[Autoplay] shot-47-fight-2
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Net] state Connected srtt 129 jitter 15 outliers 0 frames/s in 22.3 out 23.8 bytes/s in 3820 out 454 maxDrain 14 maxAge 678 ms superseded 525 seqErrors 0 buffered 20 reconnects 3 interpDelay 124 underruns 191 maxFrozen 2 reconciles 105 horizonHolds 24 busyMuted 0
+[Quality] draws over budget zone wueste avg 769 budget 400
+[Quality] fps zone wueste avg 21.8 p95 66.7 ms worst 700.1 ms min 1.4 fps frames 654 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 769 max 790 setpass 55 batches 728 casters 455 anim posed 17.5 skipped 21.5 eval 2.79 ms anim changes/s 16.8 midfade cuts 17 cpu 27.7 ms render 13.3 ms gpu 1.4 ms below 30 fps
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Net] state Connected srtt 119 jitter 13 outliers 0 frames/s in 22.2 out 24.2 bytes/s in 3856 out 465 maxDrain 3 maxAge 83 ms superseded 528 seqErrors 0 buffered 29 reconnects 3 interpDelay 111 underruns 191 maxFrozen 2 reconciles 105 horizonHolds 24 busyMuted 0
+Nyrathen.Game.GameLoop:Update()
+[Autoplay] shot-48-fight-3
+[Net] drain 14 frames superseded 0 in 0.5 ms
+Nyrathen.Game.GameLoop:Update()
+[Net] state Connected srtt 122 jitter 15 outliers 0 frames/s in 22.2 out 23.7 bytes/s in 3806 out 454 maxDrain 14 maxAge 675 ms superseded 530 seqErrors 0 buffered 20 reconnects 3 interpDelay 131 underruns 193 maxFrozen 0 reconciles 105 horizonHolds 24 busyMuted 0
+Nyrathen.Game.GameLoop:Update()
+[Net] drain 6 frames superseded 0 in 0.3 ms
+Nyrathen.Game.GameLoop:Update()
+[Net] state Connected srtt 133 jitter 9 outliers 0 frames/s in 22.3 out 22.9 bytes/s in 3107 out 438 maxDrain 6 maxAge 243 ms superseded 532 seqErrors 0 buffered 20 reconnects 3 interpDelay 118 underruns 193 maxFrozen 2 reconciles 105 horizonHolds 24 busyMuted 0
+[Quality] draws over budget zone wueste avg 748 budget 400
+[Quality] fps zone wueste avg 21.2 p95 66.7 ms worst 683.5 ms min 1.5 fps frames 638 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 748 max 791 setpass 56 batches 707 casters 434 anim posed 19.3 skipped 23.0 eval 2.84 ms anim changes/s 18.6 midfade cuts 35 cpu 29.7 ms render 12.4 ms gpu 1.0 ms below 30 fps
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Net] state Connected srtt 133 jitter 16 outliers 0 frames/s in 22.0 out 19.7 bytes/s in 3746 out 374 maxDrain 3 maxAge 131 ms superseded 534 seqErrors 0 buffered 49 reconnects 3 interpDelay 118 underruns 194 maxFrozen 1 reconciles 105 horizonHolds 24 busyMuted 0
+[Net] drain 6 frames superseded 0 in 0.3 ms
+[Autoplay] shot-49-fight-4
+Nyrathen.Game.GameLoop:Update()
+[Net] drain 4 frames superseded 0 in 0.8 ms
+[Autoplay] shot-50-chat-age
+[Net] state Connected srtt 133 jitter 17 outliers 0 frames/s in 22.0 out 19.3 bytes/s in 4309 out 364 maxDrain 15 maxAge 716 ms superseded 540 seqErrors 0 buffered 20 reconnects 3 interpDelay 138 underruns 196 maxFrozen 1 reconciles 105 horizonHolds 24 busyMuted 0
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Autoplay] age OK
+[Net] state Connected srtt 147 jitter 26 outliers 0 frames/s in 22.4 out 24.5 bytes/s in 3725 out 468 maxDrain 4 maxAge 146 ms superseded 542 seqErrors 0 buffered 0 reconnects 3 interpDelay 129 underruns 196 maxFrozen 2 reconciles 105 horizonHolds 24 busyMuted 0
+[Autoplay] shot-51-chat-reminder
+[Net] drain 11 frames superseded 0 in 2.4 ms
+[Quality] draws over budget zone wueste avg 790 budget 400
+[Quality] fps zone wueste avg 18.6 p95 78.8 ms worst 733.5 ms min 1.4 fps frames 569 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 790 max 831 setpass 56 batches 735 casters 460 anim posed 22.9 skipped 31.0 eval 3.59 ms anim changes/s 24.6 midfade cuts 41 cpu 33.1 ms render 14.0 ms gpu 1.9 ms below 30 fps
+[Net] drain 5 frames superseded 0 in 0.3 ms
+Nyrathen.Game.GameLoop:Update()
+Nyrathen.Game.GameLoop:Update()
+[Autoplay] age no sheet
+[Net] state Connected srtt 133 jitter 18 outliers 0 frames/s in 22.2 out 23.2 bytes/s in 3744 out 442 maxDrain 11 maxAge 502 ms superseded 544 seqErrors 0 buffered 20 reconnects 3 interpDelay 133 underruns 197 maxFrozen 0 reconciles 105 horizonHolds 24 busyMuted 0
+[Autoplay] shot-52-chat
+[Net] drain 14 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 140 jitter 23 outliers 0 frames/s in 22.5 out 22.8 bytes/s in 4601 out 433 maxDrain 14 maxAge 613 ms superseded 551 seqErrors 0 buffered 0 reconnects 3 interpDelay 173 underruns 200 maxFrozen 55 reconciles 105 horizonHolds 24 busyMuted 0
+[Autoplay] done
+Nyrathen.Game.DevAutoplay:Quit(String)
