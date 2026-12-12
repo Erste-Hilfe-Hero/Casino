@@ -1,0 +1,12 @@
+[Api] server https://play.nyrathen.com/shardcrown
+[Autoplay] start
+[Autoplay] shot-intro
+[Autoplay] ack intro
+[Autoplay] shot-hook
+[Autoplay] ack hook
+[Autoplay] hook battle on screen True
+[Autoplay] shot-hook-battle
+[Autoplay] ack hook-battle
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00000] in <00000000000000000000000000000000>:0 
+[Api] state retry 1 in 0.4s (Request timeout)
