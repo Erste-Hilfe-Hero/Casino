@@ -1,0 +1,136 @@
+[Epochfall] boot 1.2.3 IPhonePlayer 2868x1320 gfx Metal
+[Boot] engine up at 0.1 s
+[Boot] start account 3 ms
+[Boot] start settings 5 ms
+[Boot] start net 17 ms
+[Boot] warm | Hidden/Internal-GUITextureClip find 1 ms, pass 1803 ms | Hidden/Internal-GUITexture find 1 ms, pass 92 ms | Hidden/Internal-GUITextureClipText find 0 ms, pass 90 ms | Hidden/Internal-GUIRoundedRect find 1 ms, pass 115 ms | font LegacyRuntime dynamic load 1 ms, plain glyphs 34 ms, title glyphs 9 ms
+[Boot] start warm 2148 ms
+[ui] ios panel screen 2868x1320
+[Epochfall] account loaded, tala 350, owned 0
+[Boot] first frame at 2.2 s
+[Boot] skin reset 0 ms
+[Boot] skin panel 7 ms
+[Boot] skin plates 4 ms
+[Boot] skin buttons 6 ms
+[Boot] skin tabs 4 ms
+[Boot] skin fields 5 ms
+[Boot] skin bars 1 ms
+[Boot] gui part backdrop+bar 1 ms (first frame, no text): GUI.color 0 ms, white texture 0 ms, first draw 1 ms, two more draws 0 ms
+[Boot] skin portraits 10 ms
+[Boot] skin badges 1 ms
+[Boot] skin orbs 9 ms
+[Boot] skin misc 4 ms
+[Boot] skin hud 2 ms
+[Boot] gui part frame 2: bar 0 ms, skin 0 ms, style 0 ms, first plain glyph 730 ms, title text 2 ms, small text 4 ms
+[Boot] slow frame 2: 1201 ms, steps skin portraits,skin badges,skin orbs,skin misc,skin hud 26 ms, outside them 1175 ms
+[Boot] slow frame 2 phases: update rest 0 ms, render+gui 737 ms (BootGui 737 ms in 2 calls), end of frame to this tick 419 ms, unscaled dt 3531 ms, frame 3
+[Boot] skin ready 0 ms
+[Boot] title sky 62 ms
+[Boot] title far 3 ms
+[Boot] title near 3 ms
+[Boot] title logo 113 ms
+[Boot] slow frame 4: 131 ms, steps title far,title near,title logo 119 ms, outside them 12 ms
+[Boot] slow frame 4 phases: update rest 0 ms, render+gui 3 ms (BootGui 3 ms in 2 calls), end of frame to this tick 8 ms, unscaled dt 131 ms, frame 5
+[Boot] title heroes 2 ms
+[Boot] 5 frames, slowest 1201 ms
+[Boot] ready at 3.8 s: generators 0.24 s over 1.5 s, texture cache 0 hits, 46 built
+[Autoplay] boot ready at 3.8 s
+[Epochfall] boot time 3.8 s (title ready)
+[Store] connecting, 8 products
+[Boot] store 99 ms, after the title
+[Store] products fetched
+[Autoplay] shot-01-title
+[Autoplay] shot-02-create
+[Epochfall] start slot 0 Malaya cls 0 zone z1
+[Story] open intro beats 3 return Play
+[Autoplay] shot-03-intro
+[Story] skip intro, 1 queued stay
+[Story] close intro
+[Story] open enter_z1 beats 1 return Play
+[Autoplay] tour dialog enter_z1 beat 0 keefe
+[Autoplay] shot-04-dialog
+[Story] skip enter_z1
+[Story] close enter_z1
+[Autoplay] shot-05-world
+[Story] open shrine_first beats 1 return Shrine
+[Story] skip shrine_first
+[Story] close shrine_first
+[Autoplay] shot-06-shrine
+[Autoplay] shot-07-forge
+[Autoplay] shot-08-hero
+[Autoplay] shot-09-summon
+[Autoplay] shot-10-shop
+[Autoplay] tour boss start
+[Story] open card_z1 beats 1 return Play
+[Story] skip card_z1, 1 queued stay
+[Story] close card_z1
+[Story] open boss_z1 beats 4 return Play
+[Story] skip boss_z1
+[Story] close boss_z1
+[Autoplay] tour boss Snare phase 2
+[Autoplay] tour 11-boss boss head at 151, bar bottom 48 (clear), view height 221
+[Autoplay] shot-11-boss
+[Autoplay] tour hero level 7 suit tier 1
+[Story] open enter_z2 beats 4 return Play
+[Story] skip enter_z2
+[Story] close enter_z2
+[Autoplay] tour landmark salakot at 31 zone z2
+[Autoplay] shot-12-zone2
+[Autoplay] tour map goal Gate
+[Autoplay] tour map rooms 13 zone z2
+[Autoplay] shot-13-map
+[Autoplay] shot-14-recap
+[Autoplay] shot-15-underground
+[Autoplay] tour combat start
+[Story] open card_z1 beats 1 return Play
+[Story] skip card_z1
+[Story] close card_z1
+[Autoplay] tour combat combo 4 numbers 1 crits 6 boss Slam phase 1
+[Autoplay] shot-16-combat
+[Autoplay] tour hero level 12 suit tier 2
+[Story] open enter_z3 beats 4 return Play
+[Story] skip enter_z3
+[Story] close enter_z3
+[Autoplay] tour landmark ribs at 26 zone z3
+[Autoplay] shot-17-zone3
+[Autoplay] tour 18-boss2 start
+[Story] open card_z2 beats 1 return Play
+[Story] skip card_z2, 1 queued stay
+[Story] close card_z2
+[Story] open boss_z2 beats 3 return Play
+[Story] skip boss_z2
+[Story] close boss_z2
+[Autoplay] tour 18-boss2 boss Manananggal Drone Queen Spout phase 2 wind 0.80 after 5 s
+[Autoplay] tour 18-boss2 boss head at 70, bar bottom 48 (clear), view height 221
+[Autoplay] shot-18-boss2
+[Autoplay] tour 19-boss3 start
+[Story] open card_z3 beats 1 return Play
+[Story] skip card_z3, 1 queued stay
+[Story] close card_z3
+[Story] open boss_z3 beats 3 return Play
+[Story] skip boss_z3
+[Story] close boss_z3
+[Autoplay] tour 19-boss3 boss Bakunawa of the Old Moon Volley phase 2 wind 0.80 after 5 s
+[Autoplay] tour 19-boss3 boss head at 69, bar bottom 48 (clear), view height 221
+[Autoplay] shot-19-boss3
+[Autoplay] tour enemies start, 3 foes
+[Autoplay] tour enemies alive 2 combo 3 after 1.2 s
+[Autoplay] shot-20-enemies
+[Autoplay] shot-21-settings
+[Autoplay] shot-22-buttons
+[Autoplay] tour blade start, 2 foes, class 0
+[Autoplay] tour blade step 2 combo 11 after 1.5 s
+[Autoplay] shot-23-blade
+[Autoplay] tour miniboss Sigbin-X Prime at 75, hero at 67, move POUNCE
+[Autoplay] shot-24-miniboss
+[Autoplay] tour counter kapre cue True hero at 48
+[Autoplay] shot-25-counter
+[Autoplay] tour branch room Sunken Grove
+[Autoplay] shot-26-branch
+[Autoplay] tour shaft at x 128 rows 30..46, hero feet row 38
+[Autoplay] shot-27-shaft
+[Autoplay] tour hall z1 room Old Station Yard hero x 94 feet row 76 ground row 76 suit tier 3
+[Autoplay] shot-28-hall
+[Autoplay] tour hall z3 room Scale Flats hero x 82 feet row 50 ground row 50 suit tier 3
+[Autoplay] shot-29-hall3
+[Autoplay] done
