@@ -1,0 +1,240 @@
+[Quality] detect ram 7168 gpu 'Apple iOS simulator GPU' api Metal shader 45 screen 2752x2064 score 110 -> Low
+[Quality] tier start chosen 2 detected 0 effective High
+[Quality] thermal source ios
+[ui] CJK fallback fonts 5 for en, first KR
+[ui] ios panel by height 560 dp model iPad17,4 dpi 264 screen 2752x2064
+[render] CharacterPreview target msaa 4 pipeline Nyrathen-URP tier lowDetail False
+[matdump] stage root mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage slot_glow_1 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage slot_glow_2 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage slot_glow_3 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage slot_glow_4 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage torch_flame_0 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage torch_flame_1 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage torch_flame_2 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage torch_flame_3 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[Boot] awake 15440 ms, since start 39541 ms
+[Life] Boot -> Login session Idle
+[Boot] first frame 16521 ms after awake, since start 40622 ms
+[Load] music mu_pk_menu_theme long clips loaded 0
+[Quality] menu cap 30
+[ui] safe area l 0 t 0 r 0 b 50 px cutouts 0 dpi 264 orientation LandscapeLeft
+[Autoplay] login
+[Life] sleep system state Login idle 40 s
+[ui] inset lean orb 0 column 0 top-right 0 map 0 cutouts 0
+HudArc: w 747 h 560 n 6 scale 1.00 pivot 641,473 R 363 button 84 passed True touch True attack 123 (22.0%) skill 84 (15.0%) ult 95 (17.0%) dodge 73 (13.0%) potion 73 (13.0%) reach 406 row shift 0 potion at 648,275 under map
+HudArc cover 24.0%
+[Autoplay] no button a11y-continue
+[Autoplay] shot-01-login
+[Autoplay] new guest login
+[Life] Login -> CharacterCreate session Idle
+CharacterPreview: key light on
+[Load] gear Ritter 0 items 62.5 ms
+[preview] look sun Sun on True i 1.00 c RGBA(1.000, 1.000, 1.000, 1.000) toward-cam -0.39 key i 1.10 toward-cam 0.65 fill 0.35 rim 0.60 directional on 4 ambient Skybox sky RGBA(0.212, 0.227, 0.259, 1.000) x 1.00 nyrAmbSky RGBA(0.000, 0.000, 0.000, 0.000) cam (-1.84, -498.05, 1.32) fov 30 target 512x1024
+[preview] facing yaw 42 toward-cam 0.91 turn 0
+[preview] mat hips palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.54, 0.43, 0.53)
+[preview] mat spine palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.46, 0.21, 0.46)
+[preview] mat chest palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.77, 1.09, 0.77)
+[preview] mat neck skin shader Nyr/Hero tex none base RGBA(0.886, 0.725, 0.604, 1.000) albedo 1.30 low - layer 0 bounds (0.14, 0.11, 0.14)
+[preview] mat head skin shader Nyr/Hero tex none base RGBA(0.886, 0.725, 0.604, 1.000) albedo 1.30 low - layer 0 bounds (0.32, 0.24, 0.33)
+[preview] mat Head:head_01 skin shader Nyr/Hero tex none base RGBA(0.886, 0.725, 0.604, 1.000) albedo 1.30 low - layer 0 bounds (0.39, 0.24, 0.39)
+[preview] mat warrior_head_01_mesh_1 palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.04, 0.01, 0.04)
+[preview] mat upperarm_L palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.40, 0.48, 0.40)
+[preview] mat forearm_L palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.16, 0.30, 0.16)
+[preview] mat hand_L palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.10, 0.11, 0.10)
+[preview] mat potion palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.00, 0.00, 0.00)
+[preview] mat Offhand palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.39, 0.61, 0.41)
+[Load] music mu_pk_char_select long clips loaded 1
+[Autoplay] create
+[preview] studio CharacterPreview: main light Key i 1.10, sun Sun dimmed True, ambient sky RGBA(0.300, 0.310, 0.360, 1.000)
+[Life] CharacterCreate -> Loading session Idle
+CharacterPreview: key light off
+[Net] state Connecting srtt 0 jitter 0 outliers 0 frames/s in 0.0 out 0.0 bytes/s in 0 out 0 maxDrain 0 maxAge 0 ms superseded 0 seqErrors 0 buffered 0 reconnects 0 interpDelay 100 underruns 0 maxFrozen 0 reconciles 0 horizonHolds 0 busyMuted 0
+[Quality] cap restored 60 state Loading
+[Autoplay] cover a11y-continue
+[Life] sleep never state Loading idle 95 s
+[Net] socket closed code 1000  phase AwaitSeed state Connecting
+[Quality] texture formats astc False etc2 True dxt False
+[Net] bound Connected gap 0 ms resync
+[Load] zone nexus files cached in 0 frames, 11 ms
+HudArc cover 27.0%
+[Net] connect open 1418 seed 1732 reply 2215 keyframe 2215 ms type NEW
+[Net] drain 40 frames superseded 1 in 3256.8 ms
+[Net] state Connected srtt 0 jitter 0 outliers 0 frames/s in 3.5 out 3.4 bytes/s in 94 out 53 maxDrain 40 maxAge 99 ms superseded 1 seqErrors 0 buffered 0 reconnects 0 interpDelay 100 underruns 0 maxFrozen 0 reconciles 0 horizonHolds 0 busyMuted 0
+[Load] music mu_pk_event_theme long clips loaded 1
+[Load] world entry 37 rpcs, last answer 4205 ms
+[Load] slow nexus: missing zoneBuilt
+[Autoplay] cover story-skip
+ZoneView: key 0.150 ambient eq 0.267,0.163,0.191 env ambient eq.g 1.167 actor ambient eq.g 0.420 fog 0.130,0.102,0.137 light scale 0.595 zone env 1.00 ambient weight 0.45 sun Sun elev 8.0 az 260 shadow 0.72
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+[Load] ready nav ashen-wilds parse 0.1 ms
+[Net] snapshot starved True
+[Load] zone ashen-wilds files cached in 0 frames, 0 ms
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+ZoneView: grass season Winter in art set 'ashen_wilds'.
+[Net] drain 117 frames superseded 24 in 1537.7 ms
+ZoneView: area mood none -> ashen-wilds/strand in ashen-wilds
+[lift] template 2 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #3FD1D6 gain 0.0 size 0.98 renderers 24 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness] dead slots 0
+[lift] template 1 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #3FD1D6 gain 0.0 size 1.02 renderers 30 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness] dead slots 0
+[Net] drain 87 frames superseded 24 in 119.2 ms
+[Net] state Connected srtt 3033 jitter 1719 outliers 0 frames/s in 26.3 out 3.2 bytes/s in 1754 out 42 maxDrain 117 maxAge 6036 ms superseded 49 seqErrors 0 buffered 111 reconnects 0 interpDelay 120 underruns 3 maxFrozen 60 reconciles 0 horizonHolds 3 busyMuted 0
+[Load] stuck ashen-wilds: missing zoneBuilt
+ZoneView: 231 trail cells, 793 leaf litter cells, 180 wet bank cells (wet 1) in art set 'ashen_wilds'.
+ZoneView: ground layers 3760/0/650/492 cells, 91 crack and 13 soot decal cells in art set 'ashen_wilds'.
+ZoneView: 0 flowing water cells in art set 'ashen_wilds'.
+[Net] snapshot starved False
+[Net] snapshot starved True
+[Net] high latency srtt=2701 ms jitter=1870 ms
+[Net] snapshot starved False
+[Quality] first-fight hitch worst 1566.7 ms over 5 frames zone ashen-wilds
+ZoneView: 'Art/Models/Interactive/shrine_power.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/shrine_protection.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/shrine_gold.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/buff_shrine.glb' plays 3 Mecanim clips through PropClips.
+[Net] drain 8 frames superseded 0 in 3.6 ms
+ZoneView: banner cloth of 'Art/Models/Props/banner_pole.obj' sways (Optik D16).
+ZoneView: 24 scatter chunks cast shadows (tier High, Haenger-Plan H017)
+ZoneView: light bake 192x128 in ashen-wilds: 0 torch pools, 3 camp fire pools, 5 glow prop pools, 0 scattered glow pools, 0 lava rim pools, glow colour #CCAB74, torch light 1.53 glow light 0.77 (tier High), 3 day fire pools of 6 m.
+ZoneView: 'Art/Models/Interactive/chest.glb' plays 2 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/gold_chest.glb' plays 2 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/legendary_chest.glb' plays 2 Mecanim clips through PropClips.
+ZoneView: 53 props, 1359 scatter pieces in 24 chunk meshes, 130 chunk renderers; 60 materials off the zone shaders: Weather_1_0:Nyr/VFX, Weather_1_1:Nyr/VFX, Weather_1_2:Nyr/VFX, Weather_1_3:Nyr/VFX, Weather_1_4:Nyr/VFX, Weather_1_5:Nyr/VFX, Weather_1_6:Nyr/VFX, Weather_1_7:Nyr/VFX.
+[Load] zone view build ashen-wilds tier High: setup 2 ms artset 1085 ms look 265 ms splat 92 ms shore 9 ms cells 152 ms cliffs 803 ms props 730 ms chunks 18 ms scatter 257 ms glints 33 ms light 36 ms finish 112 ms; prefetch 0/100 done after 53 ms; cliffs 2083 pieces 2019494 verts in 44 meshes
+[Load] zone ashen-wilds handler ZoneView.Build 3610 ms over 50 ms
+[Load] zone ashen-wilds handler AmbientLife.Build 700 ms over 50 ms
+[Net] snapshot starved True
+[Load] zone ashen-wilds handler TownCrowd.Build 125 ms over 50 ms
+[Net] snapshot starved False
+[Quality] zone load ashen-wilds 15167 ms (fetch 15 ms, build 15151 ms) memory 246 MB reserved 414 MB managed 70 MB over 3000 ms
+[Load] zone build stages ashen-wilds: WorldView.HeroArrive 11 ms <>c__DisplayClass365_0.<Awake>b__699 4 ms ZoneView.Build 3610 ms ZoneBanner.OnZone 27 ms CityView.Build 2 ms AmbientLife.Build 700 ms WorldMomentsView.<Start>b__47_0 4 ms TownCrowd.Build 125 ms LifeCount.<Start>b__16_1 2 ms FieldNpcView.Build 6 ms
+[Load] zone build frames ashen-wilds: 10640 ms in 21 frames between 19 handlers, longest 861 ms after TownCrowd.Build
+[Load] steps files 3/3 handlers 19/19 thrown 0 hero 1/1 share 1.00
+[Load] unload skipped reserved 414 MB under 60% of 2200 MB (High)
+[Load] world ready ashen-wilds: zone built 0 ms before, ms=131069
+[Life] Loading -> InWorld session Connected
+[Autoplay] world
+[Load] ready nav gezeitenhoehle parse 0.1 ms
+[Net] state Connected srtt 1274 jitter 1325 outliers 0 frames/s in 24.8 out 9.3 bytes/s in 5607 out 153 maxDrain 33 maxAge 1468 ms superseded 75 seqErrors 0 buffered 106 reconnects 0 interpDelay 300 underruns 16 maxFrozen 72 reconciles 1 horizonHolds 8 busyMuted 0
+[Load] ready nav versunkene-kanaele parse 0.1 ms
+[Net] drain 16 frames superseded 0 in 11.5 ms
+[Load] ready nav gruft parse 0.1 ms
+[Load] ready nav wueste parse 0.0 ms
+[Load] ready nav faulmoor parse 0.0 ms
+[Load] ready nav frostgrab parse 0.0 ms
+[Load] ready nav kristallschlund parse 0.0 ms
+[Net] drain 4 frames superseded 0 in 12.1 ms
+[Autoplay] new world
+[Autoplay] new hooks loot True
+[Autoplay] new zone 1 ashen-wilds after 0 s
+[Autoplay] new level 1
+[Autoplay] foe found True d 1.5 monsters 63 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 0%
+[Autoplay] shot-02-new-world
+ZoneView: key 0.213 ambient eq 0.258,0.181,0.163 env ambient eq.g 1.296 actor ambient eq.g 0.467 fog 0.198,0.131,0.136 light scale 0.595 zone env 1.00 ambient weight 0.47 sun Sun elev 19.1 az 225 shadow 0.69
+ZoneView: key 0.264 ambient eq 0.262,0.192,0.161 env ambient eq.g 1.376 actor ambient eq.g 0.495 fog 0.225,0.156,0.160 light scale 0.595 zone env 1.00 ambient weight 0.49 sun Sun elev 29.5 az 190 shadow 0.77
+[Net] state Connected srtt 596 jitter 558 outliers 0 frames/s in 25.7 out 13.3 bytes/s in 7380 out 256 maxDrain 35 maxAge 1245 ms superseded 85 seqErrors 0 buffered 49 reconnects 0 interpDelay 300 underruns 32 maxFrozen 73 reconciles 1 horizonHolds 10 busyMuted 0
+[Net] drain 5 frames superseded 0 in 12.8 ms
+[Net] drain 4 frames superseded 0 in 2.1 ms
+[Net] state Connected srtt 301 jitter 179 outliers 0 frames/s in 23.3 out 15.2 bytes/s in 6509 out 300 maxDrain 7 maxAge 239 ms superseded 89 seqErrors 0 buffered 40 reconnects 0 interpDelay 200 underruns 118 maxFrozen 71 reconciles 1 horizonHolds 10 busyMuted 0
+[Net] drain 5 frames superseded 0 in 1.8 ms
+[Autoplay] foe found True d 1.4 monsters 64 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 40%
+[Autoplay] potion hp 39%
+[Autoplay] new first hit foe 1 hp 6% d 1.8 m hit<400ms True own True
+[Autoplay] shot-03-new-first-fight
+[Net] drain 30 frames superseded 0 in 135.2 ms
+[Autoplay] new gold drop 3 d 1.5 m
+HudArc: w 747 h 560 n 7 scale 1.00 pivot 641,473 R 363 button 84 passed True touch True attack 123 (22.0%) skill 84 (15.0%) ult 95 (17.0%) dodge 73 (13.0%) potion 73 (13.0%) reach 406 row shift 0 potion at 648,275 under map
+[Quality] draws over budget zone ashen-wilds avg 873 budget 400
+[Quality] fps zone ashen-wilds avg 7.4 p95 250.0 ms worst 1199.6 ms min 0.8 fps frames 221 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 873 max 1067 setpass 80 batches 830 casters 359 anim posed 24.8 skipped 41.6 eval 6.57 ms anim changes/s 35.9 midfade cuts 232 cpu 81.2 ms render 42.4 ms gpu 55.7 ms after load below 30 fps
+[Perf] slow device fps 7 worst 1200 ms gpu 'Apple iOS simulator GPU' api Metal screen 2752x2064 dpi 264 cores 3 cpu 'i486' testlab ''
+[Net] state Connected srtt 228 jitter 84 outliers 0 frames/s in 28.5 out 15.4 bytes/s in 7411 out 291 maxDrain 30 maxAge 981 ms superseded 91 seqErrors 0 buffered 20 reconnects 0 interpDelay 200 underruns 203 maxFrozen 71 reconciles 1 horizonHolds 11 busyMuted 0
+[Net] drain 13 frames superseded 9 in 3.4 ms
+[Autoplay] new level-up 1 -> 2 after 29 s
+[Autoplay] foe found True d 26.1 monsters 58 hero 17.0,47.0 move (0.00, 0.00) route False lv 2 hp 22%
+[Autoplay] potion hp 22%
+[Autoplay] fight
+[Autoplay] shot-04-new-level-up
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Quality] T3 measured demotion to Mid
+[Net] state Connected srtt 212 jitter 38 outliers 0 frames/s in 21.9 out 14.2 bytes/s in 6341 out 261 maxDrain 22 maxAge 914 ms superseded 107 seqErrors 0 buffered 20 reconnects 0 interpDelay 300 underruns 264 maxFrozen 67 reconciles 1 horizonHolds 13 busyMuted 0
+[Autoplay] foe found True d 25.9 monsters 58 hero 20.0,46.9 move (0.00, 0.00) route False lv 2 hp 35%
+[Autoplay] potion hp 35%
+[Net] drain 12 frames superseded 0 in 1.1 ms
+[lift] template 3 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #B37181 gain 4.4 size 0.80 renderers 36 | pelvis model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | chest model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[lift] template 4 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #3FD1D6 gain 0.0 size 1.10 renderers 40 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | torso model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness, Nyr/VFX] dead slots 0
+[Autoplay] foe found True d 0.9 monsters 62 hero 43.4,47.3 move (0.00, 0.00) route False lv 2 hp 67%
+[Net] drain 10 frames superseded 0 in 76.5 ms
+[Net] state Connected srtt 200 jitter 23 outliers 0 frames/s in 25.9 out 14.9 bytes/s in 7470 out 284 maxDrain 24 maxAge 801 ms superseded 119 seqErrors 0 buffered 40 reconnects 0 interpDelay 200 underruns 345 maxFrozen 121 reconciles 12 horizonHolds 13 busyMuted 0
+[Autoplay] foe found True d 0.4 monsters 67 hero 43.6,43.2 move (0.00, 0.00) route False lv 2 hp 43%
+[Autoplay] potion hp 39%
+[Net] drain 4 frames superseded 0 in 0.6 ms
+[lift] template 40 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #9A54A4 gain 6.3 size 1.13 renderers 25 | body model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | leg_FL_up model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | leg_FL_lo model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[Autoplay] foe found True d 1.0 monsters 64 hero 46.5,37.3 move (0.00, 0.00) route False lv 2 hp 40%
+[Quality] draws over budget zone ashen-wilds avg 804 budget 250
+[Quality] fps zone ashen-wilds avg 10.1 p95 216.6 ms worst 983.3 ms min 1.0 fps frames 304 cap 60 scale 0.85 shadows 1024 vfx 0.60 draws avg 804 max 1177 setpass 84 batches 737 casters 361 anim posed 23.1 skipped 40.6 eval 5.29 ms anim changes/s 33.7 midfade cuts 126 cpu 59.3 ms render 26.4 ms gpu 22.8 ms below 30 fps
+[Autoplay] potion hp 37%
+[Net] drain 5 frames superseded 0 in 1.2 ms
+[Net] state Connected srtt 188 jitter 27 outliers 0 frames/s in 28.2 out 14.9 bytes/s in 8692 out 305 maxDrain 17 maxAge 447 ms superseded 122 seqErrors 0 buffered 0 reconnects 0 interpDelay 200 underruns 415 maxFrozen 124 reconciles 32 horizonHolds 13 busyMuted 0
+[Autoplay] foe found True d 0.8 monsters 65 hero 40.4,41.5 move (0.00, 0.00) route False lv 2 hp 6%
+[Autoplay] potion hp 3%
+[Net] drain 6 frames superseded 0 in 0.8 ms
+ZoneView: key 0.315 ambient eq 0.263,0.203,0.163 env ambient eq.g 1.449 actor ambient eq.g 0.522 fog 0.247,0.181,0.178 light scale 0.595 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.84
+ZoneView: area mood ashen-wilds/strand -> none in ashen-wilds
+[Autoplay] foe found True d 10.9 monsters 81 hero 21.8,50.4 move (0.00, 0.00) route False lv 2 hp 100%
+ZoneView: area mood none -> ashen-wilds/strand in ashen-wilds
+[Net] state Connected srtt 198 jitter 19 outliers 0 frames/s in 27.1 out 14.4 bytes/s in 7428 out 304 maxDrain 13 maxAge 326 ms superseded 128 seqErrors 0 buffered 20 reconnects 0 interpDelay 200 underruns 438 maxFrozen 90 reconciles 52 horizonHolds 13 busyMuted 0
+[Net] drain 10 frames superseded 0 in 2.0 ms
+[Autoplay] foe found True d 1.5 monsters 81 hero 23.3,42.2 move (0.00, 0.00) route False lv 2 hp 48%
+[Autoplay] new loot drop uid 4 rarity 1 d 0.0 m
+HudArc: w 747 h 560 n 8 scale 1.00 pivot 641,473 R 363 button 84 passed True touch True attack 123 (22.0%) skill 84 (15.0%) ult 95 (17.0%) dodge 73 (13.0%) potion 73 (13.0%) reach 406 row shift 0 potion at 648,275 under map
+[Autoplay] shot-05-new-loot
+[Net] drain 53 frames superseded 0 in 33.1 ms
+[Autoplay] new loot picked uid 4 item.it_ritter_schild_g1.name rarity 1
+[Load] gear Ritter 1 items 82.9 ms
+[Quality] T3 measured demotion to Low
+[Net] state Connected srtt 216 jitter 59 outliers 0 frames/s in 42.0 out 13.9 bytes/s in 8096 out 269 maxDrain 53 maxAge 1331 ms superseded 137 seqErrors 0 buffered 121 reconnects 0 interpDelay 300 underruns 478 maxFrozen 90 reconciles 54 horizonHolds 14 busyMuted 0
+[Net] drain 15 frames superseded 0 in 1.5 ms
+[Load] gear Ritter 2 items 87.0 ms
+[Net] drain 5 frames superseded 0 in 0.4 ms
+[Quality] draws over budget zone ashen-wilds avg 798 budget 150
+[Quality] fps zone ashen-wilds avg 7.0 p95 283.5 ms worst 1333.5 ms min 0.7 fps frames 210 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 798 max 1256 setpass 92 batches 724 casters 280 anim posed 27.2 skipped 43.7 eval 7.33 ms anim changes/s 40.0 midfade cuts 225 cpu 80.4 ms render 41.3 ms gpu 59.7 ms below 30 fps
+[Net] state Connected srtt 194 jitter 36 outliers 0 frames/s in 25.1 out 14.5 bytes/s in 6461 out 269 maxDrain 15 maxAge 370 ms superseded 146 seqErrors 0 buffered 49 reconnects 0 interpDelay 290 underruns 488 maxFrozen 75 reconciles 57 horizonHolds 14 busyMuted 0
+[Net] drain 7 frames superseded 0 in 0.6 ms
+[Net] drain 5 frames superseded 0 in 0.2 ms
+[Autoplay] foe found True d 27.4 monsters 55 hero 17.5,45.7 move (0.00, 0.00) route False lv 4 hp 50%
+[Autoplay] shot-06-new-loot-pickup
+[Net] state Connected srtt 231 jitter 45 outliers 0 frames/s in 21.1 out 13.2 bytes/s in 5893 out 241 maxDrain 34 maxAge 1517 ms superseded 152 seqErrors 0 buffered 101 reconnects 0 interpDelay 200 underruns 544 maxFrozen 61 reconciles 57 horizonHolds 15 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Autoplay] foe found True d 26.0 monsters 53 hero 17.5,45.7 move (0.00, 0.00) route False lv 4 hp 68%
+[Autoplay] step quests
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] shot-07-new-quests
+[Net] state Connected srtt 205 jitter 27 outliers 0 frames/s in 22.4 out 14.5 bytes/s in 5344 out 269 maxDrain 19 maxAge 865 ms superseded 157 seqErrors 0 buffered 91 reconnects 0 interpDelay 200 underruns 628 maxFrozen 58 reconciles 57 horizonHolds 15 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.4 ms
+[Autoplay] foe found True d 8.5 monsters 77 hero 17.5,45.7 move (0.00, 0.00) route False lv 4 hp 90%
+[Autoplay] step close
+[Autoplay] new done after 113 s world True first-fight True loot True pickup True level-up True level 4
+[Life] InWorld -> Login session Connected
+[Life] sleep system state Login idle 251 s
+[Load] music mu_pk_menu_theme long clips loaded 9
+[Autoplay] login
+[Net] snapshot starved True
+[Autoplay] shot-08-sign-in
+[Autoplay] demo sign-in
+ZoneView: key 0.337 ambient eq 0.288,0.219,0.175 env ambient eq.g 1.444 actor ambient eq.g 0.520 fog 0.241,0.173,0.175 light scale 0.645 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.84
+ZoneView: key 0.363 ambient eq 0.311,0.236,0.188 env ambient eq.g 1.444 actor ambient eq.g 0.520 fog 0.232,0.167,0.169 light scale 0.695 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.84
+[Http] GET v1/characters 80690 ms code=0 result=ui.account.error.network error=watchdog
+ZoneView: key 0.389 ambient eq 0.333,0.253,0.202 env ambient eq.g 1.444 actor ambient eq.g 0.520 fog 0.223,0.160,0.162 light scale 0.745 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.84
+ZoneView: key 0.393 ambient eq 0.355,0.270,0.215 env ambient eq.g 1.444 actor ambient eq.g 0.520 fog 0.211,0.154,0.159 light scale 0.795 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.84
+ZoneView: key 0.361 ambient eq 0.378,0.287,0.229 env ambient eq.g 1.444 actor ambient eq.g 0.520 fog 0.197,0.149,0.161 light scale 0.845 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.84
+[Http] GET v1/characters 55139 ms code=0 result=ui.account.error.network error=watchdog retry
+ZoneView: key 0.374 ambient eq 0.400,0.304,0.242 env ambient eq.g 1.444 actor ambient eq.g 0.520 fog 0.188,0.142,0.155 light scale 0.895 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.84
+ZoneView: key 0.395 ambient eq 0.423,0.321,0.256 env ambient eq.g 1.444 actor ambient eq.g 0.520 fog 0.179,0.136,0.148 light scale 0.945 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.84
+ZoneView: key 0.416 ambient eq 0.445,0.338,0.270 env ambient eq.g 1.444 actor ambient eq.g 0.520 fog 0.171,0.129,0.141 light scale 0.996 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.84
+[Net] reachability ReachableViaLocalAreaNetwork -> NotReachable state Idle
+[Net] reachability NotReachable -> ReachableViaLocalAreaNetwork state Idle
+ZoneView: key 0.466 ambient eq 0.447,0.340,0.271 env ambient eq.g 1.444 actor ambient eq.g 0.520 fog 0.173,0.128,0.135 light scale 1.000 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.84
+ZoneView: key 0.516 ambient eq 0.447,0.340,0.271 env ambient eq.g 1.444 actor ambient eq.g 0.520 fog 0.177,0.128,0.130 light scale 1.000 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.84

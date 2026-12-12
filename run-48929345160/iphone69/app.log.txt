@@ -1,0 +1,1012 @@
+[Quality] detect ram 7168 gpu 'Apple iOS simulator GPU' api Metal shader 45 screen 2868x1320 score 164 -> Low
+[Quality] tier start chosen 2 detected 0 effective High
+[Quality] thermal source ios
+[ui] CJK fallback fonts 5 for en, first KR
+[ui] ios panel by height 412 dp model iPhone18,2 dpi 460 screen 2868x1320
+[render] CharacterPreview target msaa 4 pipeline Nyrathen-URP tier lowDetail False
+[matdump] stage root mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage slot_glow_1 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage slot_glow_2 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage slot_glow_3 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage slot_glow_4 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage torch_flame_0 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage torch_flame_1 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage torch_flame_2 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[matdump] stage torch_flame_3 mat palette shader Shader Graphs/glTF-pbrMetallicRoughness supported True tex palette_basecolor color RGBA(0.000, 0.000, 0.000, 0.000)
+[Boot] awake 16055 ms, since start 38261 ms
+[Life] Boot -> Login session Idle
+[Boot] first frame 16961 ms after awake, since start 39167 ms
+[Load] music mu_pk_menu_theme long clips loaded 0
+[Quality] menu cap 30
+[ui] safe area l 186 t 0 r 186 b 60 px cutouts 1 dpi 460 orientation LandscapeLeft
+[Autoplay] login
+[Life] sleep system state Login idle 39 s
+[ui] inset lean orb 43 column 23 top-right 46 map 38 cutouts 1
+HudArc: w 895 h 412 n 6 scale 1.00 pivot 768,336 R 281 button 62 passed True touch True attack 91 (22.0%) skill 62 (15.0%) ult 70 (17.0%) dodge 54 (13.0%) potion 54 (13.0%) reach 344 row shift 37 potion at 810,268 under map
+HudArc cover 18.4%
+[Autoplay] no button a11y-continue
+[Autoplay] shot-01-login
+[Autoplay] new guest login
+[Life] Login -> CharacterCreate session Idle
+CharacterPreview: key light on
+[Load] gear Ritter 0 items 53.5 ms
+[preview] look sun Sun on True i 1.00 c RGBA(1.000, 1.000, 1.000, 1.000) toward-cam -0.39 key i 1.10 toward-cam 0.65 fill 0.35 rim 0.60 directional on 4 ambient Skybox sky RGBA(0.212, 0.227, 0.259, 1.000) x 1.00 nyrAmbSky RGBA(0.000, 0.000, 0.000, 0.000) cam (-1.84, -498.05, 1.32) fov 30 target 512x1024
+[preview] facing yaw 42 toward-cam 0.91 turn 0
+[preview] mat hips palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.54, 0.43, 0.53)
+[preview] mat spine palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.46, 0.21, 0.46)
+[preview] mat chest palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.77, 1.09, 0.77)
+[preview] mat neck skin shader Nyr/Hero tex none base RGBA(0.886, 0.725, 0.604, 1.000) albedo 1.30 low - layer 0 bounds (0.14, 0.11, 0.14)
+[preview] mat head skin shader Nyr/Hero tex none base RGBA(0.886, 0.725, 0.604, 1.000) albedo 1.30 low - layer 0 bounds (0.32, 0.24, 0.33)
+[preview] mat Head:head_01 skin shader Nyr/Hero tex none base RGBA(0.886, 0.725, 0.604, 1.000) albedo 1.30 low - layer 0 bounds (0.39, 0.24, 0.39)
+[preview] mat warrior_head_01_mesh_1 palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.04, 0.01, 0.04)
+[preview] mat upperarm_L palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.40, 0.48, 0.40)
+[preview] mat forearm_L palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.16, 0.30, 0.16)
+[preview] mat hand_L palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.10, 0.11, 0.10)
+[preview] mat potion palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.00, 0.00, 0.00)
+[preview] mat Offhand palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.39, 0.61, 0.41)
+[Load] music mu_pk_char_select long clips loaded 1
+[Autoplay] create
+[preview] studio CharacterPreview: main light Key i 1.10, sun Sun dimmed True, ambient sky RGBA(0.300, 0.310, 0.360, 1.000)
+[Life] CharacterCreate -> Loading session Idle
+CharacterPreview: key light off
+[Net] state Connecting srtt 0 jitter 0 outliers 0 frames/s in 0.0 out 0.0 bytes/s in 0 out 1 maxDrain 0 maxAge 0 ms superseded 0 seqErrors 0 buffered 54 reconnects 0 interpDelay 100 underruns 0 maxFrozen 0 reconciles 0 horizonHolds 0 busyMuted 0
+[Quality] cap restored 60 state Loading
+[Autoplay] cover a11y-continue
+[Life] sleep never state Loading idle 92 s
+[Quality] texture formats astc False etc2 True dxt False
+[Net] bound Connected gap 0 ms resync
+[Load] zone nexus files cached in 0 frames, 24 ms
+ZoneView: key 0.318 ambient eq 0.146,0.135,0.117 env ambient eq.g 1.624 actor ambient eq.g 0.546 fog 0.185,0.159,0.132 light scale 0.354 zone env 1.00 ambient weight 0.55 sun Sun elev 43.6 az 193 shadow 1.00
+HudArc cover 13.9%
+[Net] connect open 3984 seed 7045 reply 7424 keyframe 7424 ms type NEW
+[Net] drain 40 frames superseded 1 in 1554.1 ms
+[Load] music mu_pk_event_theme long clips loaded 1
+[Load] world entry 37 rpcs, last answer 2469 ms
+[Autoplay] cover story-skip
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+[Load] ready nav ashen-wilds parse 0.2 ms
+[Net] snapshot starved True
+[Load] zone ashen-wilds files cached in 0 frames, 0 ms
+ZoneView: key 0.223 ambient eq 0.153,0.133,0.113 env ambient eq.g 1.603 actor ambient eq.g 0.539 fog 0.273,0.220,0.173 light scale 0.354 zone env 1.00 ambient weight 0.55 sun Sun elev 43.5 az 193 shadow 0.85
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+ZoneView: grass season Winter in art set 'ashen_wilds'.
+[Net] drain 113 frames superseded 41 in 1723.0 ms
+[Net] state Connected srtt 1635 jitter 982 outliers 0 frames/s in 22.9 out 5.1 bytes/s in 1178 out 71 maxDrain 114 maxAge 3740 ms superseded 42 seqErrors 0 buffered 91 reconnects 0 interpDelay 100 underruns 2 maxFrozen 0 reconciles 0 horizonHolds 2 busyMuted 0
+ZoneView: area mood none -> ashen-wilds/strand in ashen-wilds
+[lift] template 2 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #3FD1D6 gain 0.0 size 0.98 renderers 24 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness] dead slots 0
+[lift] template 1 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #3FD1D6 gain 0.0 size 1.02 renderers 30 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness] dead slots 0
+[Load] slow ashen-wilds: missing zoneBuilt
+[Autoplay] cover story-skip
+[Net] snapshot starved False
+[Net] drain 10 frames superseded 2 in 3.1 ms
+ZoneView: 231 trail cells, 793 leaf litter cells, 180 wet bank cells (wet 1) in art set 'ashen_wilds'.
+ZoneView: ground layers 3760/0/650/492 cells, 91 crack and 13 soot decal cells in art set 'ashen_wilds'.
+ZoneView: 0 flowing water cells in art set 'ashen_wilds'.
+[Net] snapshot starved True
+[Net] snapshot starved False
+ZoneView: 'Art/Models/Interactive/shrine_power.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/shrine_protection.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/shrine_gold.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/buff_shrine.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: banner cloth of 'Art/Models/Props/banner_pole.obj' sways (Optik D16).
+ZoneView: 24 scatter chunks cast shadows (tier High, Haenger-Plan H017)
+ZoneView: light bake 192x128 in ashen-wilds: 0 torch pools, 3 camp fire pools, 5 glow prop pools, 0 scattered glow pools, 0 lava rim pools, glow colour #CCAB74, torch light 1.53 glow light 0.77 (tier High), 3 day fire pools of 6 m.
+ZoneView: 'Art/Models/Interactive/chest.glb' plays 2 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/gold_chest.glb' plays 2 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/legendary_chest.glb' plays 2 Mecanim clips through PropClips.
+ZoneView: 53 props, 1359 scatter pieces in 24 chunk meshes, 130 chunk renderers; 46 materials off the zone shaders: ChampionAura0:Nyr/VFX, Ambient_Ripple:Nyr/VFX, Ambient_Ripple:Nyr/VFX, Ambient_Ripple:Nyr/VFX, Ambient_Ripple:Nyr/VFX, Ambient_Ripple:Nyr/VFX, Ambient_Ripple:Nyr/VFX, Ambient_Ripple:Nyr/VFX.
+[Load] zone view build ashen-wilds tier High: setup 9 ms artset 915 ms look 179 ms splat 87 ms shore 9 ms cells 210 ms cliffs 641 ms props 905 ms chunks 33 ms scatter 215 ms glints 46 ms light 34 ms finish 104 ms; prefetch 0/100 done after 208 ms; cliffs 2083 pieces 2019494 verts in 44 meshes
+[Load] zone ashen-wilds handler ZoneView.Build 3403 ms over 50 ms
+[Load] zone ashen-wilds handler AmbientLife.Build 227 ms over 50 ms
+[Load] zone ashen-wilds handler TownCrowd.Build 165 ms over 50 ms
+[Net] high latency srtt=1171 ms jitter=977 ms
+[Quality] zone load ashen-wilds 9944 ms (fetch 12 ms, build 9932 ms) memory 241 MB reserved 430 MB managed 66 MB over 3000 ms
+[Load] zone build stages ashen-wilds: WorldView.HeroArrive 5 ms <>c__DisplayClass365_0.<Awake>b__699 3 ms ZoneView.Build 3403 ms ZoneBanner.OnZone 3 ms CityView.Build 5 ms AmbientLife.Build 227 ms WorldMomentsView.<Start>b__47_0 9 ms TownCrowd.Build 165 ms FieldNpcView.Build 5 ms
+[Load] zone build frames ashen-wilds: 6084 ms in 22 frames between 19 handlers, longest 778 ms after AmbientLife.Build
+[Load] steps files 3/3 handlers 19/19 thrown 0 hero 1/1 share 1.00
+[Load] unload skipped reserved 430 MB under 60% of 2200 MB (High)
+[Load] world ready ashen-wilds: zone built 0 ms before, ms=116781
+[Life] Loading -> InWorld session Connected
+[Net] drain 24 frames superseded 0 in 3.4 ms
+[Autoplay] world
+[Load] ready nav gezeitenhoehle parse 0.1 ms
+[Load] ready nav versunkene-kanaele parse 0.1 ms
+[Load] ready nav gruft parse 0.1 ms
+[Net] state Connected srtt 938 jitter 901 outliers 0 frames/s in 22.5 out 10.1 bytes/s in 5144 out 167 maxDrain 60 maxAge 4503 ms superseded 87 seqErrors 0 buffered 20 reconnects 0 interpDelay 200 underruns 19 maxFrozen 64 reconciles 1 horizonHolds 4 busyMuted 0
+[Load] ready nav wueste parse 0.1 ms
+[Load] ready nav faulmoor parse 0.1 ms
+[Load] ready nav frostgrab parse 0.1 ms
+[Load] ready nav kristallschlund parse 0.2 ms
+[Http] GET v1/catalog?from=123 20022 ms code=0 result=ui.account.error.network error=watchdog
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] snapshot starved True
+[Net] drain 78 frames superseded 56 in 181.1 ms
+[Autoplay] new world
+[Autoplay] new hooks loot True
+[Autoplay] new zone 1 ashen-wilds after 0 s
+[Autoplay] new level 1
+[Autoplay] foe found True d 8.3 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 81%
+[Autoplay] shot-02-new-world
+[Net] snapshot starved False
+[Net] state Connected srtt 970 jitter 594 outliers 0 frames/s in 20.2 out 9.6 bytes/s in 4340 out 171 maxDrain 78 maxAge 2194 ms superseded 166 seqErrors 0 buffered 81 reconnects 0 interpDelay 256 underruns 52 maxFrozen 76 reconciles 1 horizonHolds 5 busyMuted 0
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] drain 15 frames superseded 7 in 10.4 ms
+[Quality] first-fight hitch worst 200.2 ms over 5 frames zone ashen-wilds
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 610 jitter 490 outliers 0 frames/s in 27.2 out 14.7 bytes/s in 6805 out 285 maxDrain 33 maxAge 1557 ms superseded 211 seqErrors 0 buffered 40 reconnects 0 interpDelay 290 underruns 53 maxFrozen 76 reconciles 7 horizonHolds 15 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.2 ms
+[Quality] draws over budget zone ashen-wilds avg 985 budget 400
+[Quality] fps zone ashen-wilds avg 7.6 p95 333.1 ms worst 2283.6 ms min 0.4 fps frames 229 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 985 max 1243 setpass 72 batches 935 casters 444 anim posed 28.4 skipped 43.1 eval 6.55 ms anim changes/s 32.3 midfade cuts 151 cpu 101.3 ms render 29.4 ms gpu 14.9 ms after load below 30 fps
+[Perf] slow device fps 8 worst 2284 ms gpu 'Apple iOS simulator GPU' api Metal screen 2868x1320 dpi 460 cores 3 cpu 'i486' testlab ''
+[Net] drain 13 frames superseded 0 in 2.3 ms
+[Net] state Connected srtt 356 jitter 204 outliers 0 frames/s in 27.7 out 14.3 bytes/s in 8261 out 280 maxDrain 36 maxAge 1686 ms superseded 246 seqErrors 0 buffered 20 reconnects 0 interpDelay 270 underruns 53 maxFrozen 9 reconciles 7 horizonHolds 17 busyMuted 0
+[Net] drain 7 frames superseded 0 in 1.3 ms
+[Quality] T3 measured demotion to Mid
+[Net] drain 29 frames superseded 8 in 13.1 ms
+[Load] gear Nekromant 0 items 28.7 ms
+[Net] state Connected srtt 324 jitter 120 outliers 0 frames/s in 24.9 out 15.9 bytes/s in 7486 out 333 maxDrain 29 maxAge 1018 ms superseded 255 seqErrors 0 buffered 30 reconnects 0 interpDelay 200 underruns 65 maxFrozen 75 reconciles 7 horizonHolds 19 busyMuted 0
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] snapshot starved True
+[Net] state Connected srtt 357 jitter 165 outliers 0 frames/s in 9.5 out 14.8 bytes/s in 2417 out 278 maxDrain 18 maxAge 461 ms superseded 260 seqErrors 0 buffered 489 reconnects 0 interpDelay 300 underruns 87 maxFrozen 75 reconciles 7 horizonHolds 33 busyMuted 0
+[Net] silent 2119 ms, probe ping
+[Net] snapshot starved False
+[Net] snapshot starved True
+[Net] socket closed - phase Opening state Reconnecting
+[Quality] draws over budget zone ashen-wilds avg 1020 budget 250
+[Quality] fps zone ashen-wilds avg 10.6 p95 216.7 ms worst 1033.3 ms min 1.0 fps frames 319 cap 60 scale 0.85 shadows 1024 vfx 0.60 draws avg 1020 max 1088 setpass 75 batches 959 casters 414 anim posed 29.5 skipped 43.5 eval 5.46 ms anim changes/s 27.7 midfade cuts 126 cpu 46.6 ms render 33.9 ms gpu 16.0 ms below 30 fps
+[Net] unsent WorldOnline
+[Net] socket closed - phase Opening state Reconnecting
+[Net] state Reconnecting srtt 357 jitter 165 outliers 0 frames/s in 0.1 out 3.1 bytes/s in 18 out 59 maxDrain 1 maxAge 2 ms superseded 260 seqErrors 0 buffered 0 reconnects 1 interpDelay 300 underruns 88 maxFrozen 75 reconciles 7 horizonHolds 34 busyMuted 0
+[Net] socket closed - phase Opening state Reconnecting
+[Net] socket closed - phase Opening state Reconnecting
+[Autoplay] no ack ack-shot-02-new-world
+[Autoplay] foe found True d 1.4 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 95%
+[Autoplay] fight
+[Net] socket closed - phase Opening state Reconnecting
+[Net] state Reconnecting srtt 357 jitter 165 outliers 0 frames/s in 0.0 out 0.0 bytes/s in 0 out 0 maxDrain 0 maxAge 0 ms superseded 260 seqErrors 0 buffered 0 reconnects 1 interpDelay 300 underruns 88 maxFrozen 75 reconciles 7 horizonHolds 34 busyMuted 0
+[Net] socket closed - phase Opening state Reconnecting
+[Autoplay] foe found True d 1.4 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 95%
+[Net] socket closed - phase Opening state Reconnecting
+[Autoplay] foe found True d 1.4 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 95%
+[Net] socket closed - phase Opening state Reconnecting
+[Quality] T3 measured demotion to Low
+[Net] socket closed - phase Opening state Reconnecting
+[Net] state Reconnecting srtt 357 jitter 165 outliers 0 frames/s in 0.0 out 0.0 bytes/s in 0 out 0 maxDrain 0 maxAge 0 ms superseded 260 seqErrors 0 buffered 0 reconnects 1 interpDelay 300 underruns 88 maxFrozen 75 reconciles 7 horizonHolds 34 busyMuted 0
+[Autoplay] foe found True d 1.4 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 95%
+[Net] socket closed - phase AwaitSeed state Reconnecting
+[Http] GET v1/catalog?from=123 84519 ms code=0 result=ui.account.error.network error=watchdog retry
+[Catalog] failed ui.account.error.network from=123
+[ClientError] queued (0)
+[Autoplay] foe found True d 1.4 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 95%
+[Quality] draws over budget zone ashen-wilds avg 913 budget 150
+[Quality] fps zone ashen-wilds avg 9.4 p95 283.3 ms worst 1266.7 ms min 0.8 fps frames 285 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 913 max 1091 setpass 68 batches 852 casters 300 anim posed 29.5 skipped 43.5 eval 4.87 ms anim changes/s 10.2 midfade cuts 23 cpu 55.3 ms render 30.5 ms gpu 14.6 ms below 30 fps
+[Net] unsent WorldOnline
+[Net] socket closed - phase Opening state Reconnecting
+[Net] state Reconnecting srtt 357 jitter 165 outliers 0 frames/s in 0.0 out 0.1 bytes/s in 0 out 5 maxDrain 0 maxAge 0 ms superseded 260 seqErrors 0 buffered 0 reconnects 1 interpDelay 300 underruns 88 maxFrozen 75 reconciles 7 horizonHolds 34 busyMuted 0
+[Autoplay] foe found True d 1.4 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 95%
+[Net] socket closed - phase Opening state Reconnecting
+[Autoplay] foe found True d 1.4 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 95%
+[Net] socket closed - phase Opening state Reconnecting
+[Net] state Reconnecting srtt 357 jitter 165 outliers 0 frames/s in 0.0 out 0.0 bytes/s in 0 out 0 maxDrain 0 maxAge 0 ms superseded 260 seqErrors 0 buffered 0 reconnects 1 interpDelay 300 underruns 88 maxFrozen 75 reconciles 7 horizonHolds 34 busyMuted 0
+[Net] unsent MapFogSync
+[Autoplay] foe found True d 1.4 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 95%
+[Net] socket closed - phase Opening state Reconnecting
+[Autoplay] foe found True d 1.4 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 95%
+[Net] socket closed - phase Opening state Reconnecting
+[Net] state Reconnecting srtt 357 jitter 165 outliers 0 frames/s in 0.0 out 0.0 bytes/s in 0 out 0 maxDrain 0 maxAge 0 ms superseded 260 seqErrors 0 buffered 0 reconnects 1 interpDelay 300 underruns 88 maxFrozen 75 reconciles 7 horizonHolds 34 busyMuted 0
+[Autoplay] foe found True d 1.4 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 95%
+[Net] socket closed - phase Opening state Reconnecting
+[Quality] draws over budget zone ashen-wilds avg 608 budget 150
+[Quality] fps zone ashen-wilds avg 12.8 p95 198.5 ms worst 2283.4 ms min 0.4 fps frames 384 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 608 max 639 setpass 56 batches 548 casters 0 anim posed 29.5 skipped 43.5 eval 4.60 ms anim changes/s 11.0 midfade cuts 41 cpu 49.1 ms render 19.1 ms gpu 8.2 ms below 30 fps
+[Net] unsent WorldOnline
+[Autoplay] foe found True d 1.4 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 95%
+[Net] socket closed - phase Opening state Reconnecting
+[Net] state Reconnecting srtt 357 jitter 165 outliers 0 frames/s in 0.0 out 0.0 bytes/s in 0 out 0 maxDrain 0 maxAge 0 ms superseded 260 seqErrors 0 buffered 0 reconnects 1 interpDelay 300 underruns 88 maxFrozen 75 reconciles 7 horizonHolds 34 busyMuted 0
+[Autoplay] foe found True d 1.4 monsters 70 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 95%
+[Net] socket closed - phase AwaitSeed state Reconnecting
+[ClientError] sending 1 queued
+[Net] reconnect tries 19 ok 1 gap 78270 ms
+[Net] bound ReconnectSucceeded gap 78270 ms resync
+[Net] drain 5 frames superseded 0 in 231.4 ms
+[Net] connect open 2111 seed 2301 reply 2614 keyframe 2881 ms type RE
+[Net] snapshot starved False
+[Net] state Connected srtt 357 jitter 165 outliers 0 frames/s in 4.2 out 2.4 bytes/s in 196 out 56 maxDrain 36 maxAge 250 ms superseded 261 seqErrors 0 buffered 364 reconnects 1 interpDelay 120 underruns 89 maxFrozen 75 reconciles 7 horizonHolds 35 busyMuted 0
+[Autoplay] foe found True d 1.5 monsters 79 hero 17.0,47.0 move (0.00, 0.00) route False lv 1 hp 100%
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Load] world entry 12 rpcs, last answer 1044 ms
+[Autoplay] new first hit foe 1 hp 10% d 1.5 m hit<400ms True own True
+[Autoplay] shot-03-new-first-fight
+[Net] drain 72 frames superseded 41 in 158.7 ms
+[Autoplay] new gold drop 4 d 1.5 m
+[Net] state Connected srtt 492 jitter 207 outliers 0 frames/s in 24.2 out 9.1 bytes/s in 3311 out 171 maxDrain 72 maxAge 4122 ms superseded 307 seqErrors 0 buffered 28 reconnects 1 interpDelay 285 underruns 95 maxFrozen 70 reconciles 11 horizonHolds 41 busyMuted 0
+[Net] drain 9 frames superseded 0 in 2.2 ms
+HudArc: w 895 h 412 n 7 scale 1.00 pivot 768,336 R 281 button 62 passed True touch True attack 91 (22.0%) skill 62 (15.0%) ult 70 (17.0%) dodge 54 (13.0%) potion 54 (13.0%) reach 344 row shift 37 potion at 810,268 under map
+HudArc cover 19.8%
+[Net] drain 9 frames superseded 0 in 0.1 ms
+[Quality] draws over budget zone ashen-wilds avg 532 budget 150
+[Quality] fps zone ashen-wilds avg 10.7 p95 236.7 ms worst 4116.8 ms min 0.2 fps frames 321 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 532 max 850 setpass 67 batches 467 casters 0 anim posed 25.2 skipped 43.5 eval 4.64 ms anim changes/s 20.3 midfade cuts 117 cpu 66.6 ms render 20.4 ms gpu 6.9 ms below 30 fps
+[Net] state Connected srtt 248 jitter 130 outliers 0 frames/s in 27.3 out 24.7 bytes/s in 7030 out 510 maxDrain 10 maxAge 457 ms superseded 312 seqErrors 0 buffered 20 reconnects 1 interpDelay 279 underruns 95 maxFrozen 5 reconciles 11 horizonHolds 41 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 220 jitter 45 outliers 0 frames/s in 22.7 out 29.1 bytes/s in 6585 out 578 maxDrain 4 maxAge 78 ms superseded 314 seqErrors 0 buffered 20 reconnects 1 interpDelay 259 underruns 95 maxFrozen 0 reconciles 11 horizonHolds 41 busyMuted 0
+[Net] drain 11 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 192 jitter 35 outliers 0 frames/s in 22.3 out 23.9 bytes/s in 6633 out 456 maxDrain 11 maxAge 417 ms superseded 318 seqErrors 0 buffered 20 reconnects 1 interpDelay 200 underruns 108 maxFrozen 65 reconciles 11 horizonHolds 41 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Quality] draws over budget zone ashen-wilds avg 308 budget 150
+[Quality] fps zone ashen-wilds avg 24.6 p95 70.8 ms worst 516.4 ms min 1.9 fps frames 738 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 308 max 370 setpass 49 batches 259 casters 0 anim posed 17.6 skipped 43.6 eval 4.09 ms anim changes/s 27.9 midfade cuts 21 cpu 25.9 ms render 12.5 ms gpu 2.7 ms below 30 fps
+[Net] state Connected srtt 181 jitter 24 outliers 0 frames/s in 23.7 out 27.4 bytes/s in 6164 out 526 maxDrain 9 maxAge 236 ms superseded 320 seqErrors 0 buffered 20 reconnects 1 interpDelay 190 underruns 118 maxFrozen 65 reconciles 11 horizonHolds 41 busyMuted 0
+[Net] drain 6 frames superseded 0 in 2.0 ms
+[Autoplay] new loot drop uid 1118 rarity 1 d 0.0 m
+HudArc: w 895 h 412 n 8 scale 1.00 pivot 768,336 R 281 button 62 passed True touch True attack 91 (22.0%) skill 62 (15.0%) ult 70 (17.0%) dodge 54 (13.0%) potion 54 (13.0%) reach 344 row shift 37 potion at 810,268 under map
+[Net] drain 9 frames superseded 0 in 1.5 ms
+[Autoplay] new loot picked uid 1118 item.it_sash_linen_g1.name rarity 1
+[Load] gear Ritter 1 items 58.9 ms
+[Http] GET v1/catalog?from=123 59647 ms code=0 result=ui.account.error.network error=watchdog
+[ClientError] queued (0)
+[Net] state Connected srtt 184 jitter 17 outliers 0 frames/s in 45.3 out 20.9 bytes/s in 8692 out 444 maxDrain 22 maxAge 361 ms superseded 324 seqErrors 0 buffered 20 reconnects 1 interpDelay 170 underruns 118 maxFrozen 15 reconciles 13 horizonHolds 41 busyMuted 0
+[Net] drain 10 frames superseded 0 in 1.6 ms
+[Autoplay] no ack ack-shot-03-new-first-fight
+[Autoplay] new level-up 1 -> 3 after 185 s
+[Autoplay] foe found True d 25.2 monsters 60 hero 18.6,46.8 move (0.00, 0.00) route False lv 3 hp 4%
+[Autoplay] shot-04-new-loot-pickup
+[lift] template 40 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #9A54A4 gain 6.3 size 1.26 renderers 25 | body model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | leg_FL_up model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | leg_FL_lo model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[Net] drain 8 frames superseded 0 in 0.4 ms
+[lift] template 4 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #3FD1D6 gain 0.0 size 1.10 renderers 40 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | torso model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness, Nyr/VFX] dead slots 0
+[Net] state Connected srtt 185 jitter 42 outliers 0 frames/s in 23.4 out 16.4 bytes/s in 6728 out 305 maxDrain 20 maxAge 776 ms superseded 328 seqErrors 0 buffered 0 reconnects 1 interpDelay 190 underruns 120 maxFrozen 69 reconciles 13 horizonHolds 42 busyMuted 0
+[Net] snapshot starved True
+[Net] drain 20 frames superseded 0 in 0.8 ms
+[Net] snapshot starved False
+[Quality] draws over budget zone ashen-wilds avg 553 budget 150
+[Quality] fps zone ashen-wilds avg 16.5 p95 98.5 ms worst 799.7 ms min 1.3 fps frames 494 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 553 max 1108 setpass 73 batches 491 casters 0 anim posed 25.7 skipped 46.4 eval 5.24 ms anim changes/s 35.9 midfade cuts 102 cpu 40.9 ms render 19.0 ms gpu 1.8 ms below 30 fps
+[Net] state Connected srtt 204 jitter 46 outliers 0 frames/s in 22.7 out 21.7 bytes/s in 6279 out 410 maxDrain 20 maxAge 733 ms superseded 331 seqErrors 0 buffered 20 reconnects 1 interpDelay 190 underruns 121 maxFrozen 69 reconciles 13 horizonHolds 42 busyMuted 0
+[Http] GET v1/catalog?from=123 19983 ms code=0 result=ui.account.error.network error=watchdog retry
+[Catalog] failed ui.account.error.network from=123
+[Net] drain 5 frames superseded 0 in 0.2 ms
+[Autoplay] foe found True d 24.5 monsters 62 hero 18.6,46.8 move (0.00, 0.00) route False lv 3 hp 43%
+[Autoplay] shot-05-new-level-up
+[Net] drain 4 frames superseded 1 in 0.4 ms
+[Net] state Connected srtt 194 jitter 21 outliers 0 frames/s in 22.9 out 21.9 bytes/s in 6690 out 432 maxDrain 18 maxAge 742 ms superseded 344 seqErrors 0 buffered 20 reconnects 1 interpDelay 170 underruns 121 maxFrozen 6 reconciles 13 horizonHolds 42 busyMuted 0
+[Net] drain 8 frames superseded 4 in 0.8 ms
+[Autoplay] foe found True d 24.4 monsters 62 hero 18.6,46.8 move (0.00, 0.00) route False lv 3 hp 54%
+[Autoplay] shot-06-new-loot
+[Net] drain 22 frames superseded 0 in 21.9 ms
+[Autoplay] foe found True d 1.5 monsters 86 hero 20.0,44.5 move (0.00, 0.00) route False lv 4 hp 47%
+[Autoplay] step quests
+[Net] state Connected srtt 200 jitter 44 outliers 0 frames/s in 38.1 out 21.3 bytes/s in 8332 out 423 maxDrain 26 maxAge 784 ms superseded 350 seqErrors 0 buffered 72 reconnects 1 interpDelay 170 underruns 122 maxFrozen 9 reconciles 13 horizonHolds 43 busyMuted 0
+[Load] gear Ritter 2 items 63.4 ms
+[Autoplay] shot-07-new-quests
+[Net] drain 31 frames superseded 0 in 26.3 ms
+[Quality] draws over budget zone ashen-wilds avg 487 budget 150
+[Quality] fps zone ashen-wilds avg 16.6 p95 116.6 ms worst 787.7 ms min 1.3 fps frames 499 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 487 max 1075 setpass 66 batches 433 casters 0 anim posed 25.0 skipped 47.9 eval 5.15 ms anim changes/s 35.9 midfade cuts 109 cpu 41.2 ms render 16.1 ms gpu 3.3 ms below 30 fps
+[Autoplay] foe found True d 27.5 monsters 61 hero 18.2,46.6 move (0.00, 0.00) route False lv 4 hp 10%
+[Autoplay] step close
+[Autoplay] new done after 233 s world True first-fight True loot True pickup True level-up True level 4
+[Life] InWorld -> Login session Connected
+[Life] sleep system state Login idle 358 s
+[Net] snapshot starved True
+[Load] music mu_pk_menu_theme long clips loaded 9
+[Autoplay] login
+[Autoplay] shot-08-sign-in
+[Autoplay] demo sign-in
+[Life] Login -> CharacterList session Idle
+[Load] music mu_pk_char_select long clips loaded 9
+[Autoplay] list
+[Autoplay] shot-09-character-list
+[Quality] settings applied on measured tier Low (chosen High, look Low, vfx Low)
+[Life] CharacterList -> Loading session Idle
+[Life] sleep never state Loading idle 413 s
+[Load] music mu_pk_event_theme long clips loaded 9
+[ClientError] sending 1 queued
+[Net] bound Connected gap 0 ms resync
+[Load] zone nexus files cached in 0 frames, 0 ms
+ZoneView: key 0.293 ambient eq 0.136,0.125,0.109 env ambient eq.g 1.508 actor ambient eq.g 0.543 fog 0.238,0.203,0.168 light scale 0.354 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.99
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+[Load] gear Ritter 3 items 133.3 ms
+[Load] gear Ritter 4 items 26.2 ms
+[Load] gear Ritter 5 items 21.8 ms
+[Load] gear Ritter 6 items 82.3 ms
+[Load] gear Ritter 7 items 11.6 ms
+[Load] gear Ritter 8 items 39.4 ms
+[Load] gear Ritter 8 items 16.4 ms
+[Load] gear Ritter 9 items 14.4 ms
+[Load] gear Ritter 11 items 18.4 ms
+[Load] gear Ritter 12 items 20.0 ms
+[Net] drain 28 frames superseded 0 in 1318.3 ms
+[Load] gear Ritter 12 items 9.1 ms
+[Net] connect open 938 seed 1116 reply 1315 keyframe 3299 ms type NEW
+[ui] hud.layout from the account: leftHand=False scale=80 opacity=80 keys=123456r
+HudArc: w 895 h 412 n 8 scale 0.80 pivot 777,345 R 236 button 49 passed True touch True attack 73 (17.6%) skill 49 (12.0%) ult 56 (13.6%) dodge 48 (11.7%) potion 48 (11.7%) reach 344 row shift 30 potion at 798,263 under map
+HudArc cover 12.6%
+[Quality] settings applied on measured tier Low (chosen High, look Low, vfx Low)
+[Load] world entry 28 rpcs, last answer 1984 ms
+ZoneView: 7 trail cells, 0 leaf litter cells, 108 wet bank cells (wet 1) in art set 'nexus'.
+ZoneView: ground layers 264/3415/2192/467 cells, 0 crack and 0 soot decal cells in art set 'nexus'.
+[Load] ready nav ashen-wilds parse 0.2 ms
+[Net] snapshot starved False
+ZoneView: 0 flowing water cells in art set 'nexus'.
+[Load] ready nav gruft parse 0.1 ms
+[Load] ready nav gezeitenhoehle parse 0.1 ms
+[Load] ready nav versunkene-kanaele parse 0.0 ms
+[Load] ready nav sandgruft parse 0.1 ms
+[Load] ready nav burg-schwarzwacht parse 0.0 ms
+[Load] ready nav eisgruft parse 0.0 ms
+ZoneView: 29 scatter chunks cast no shadows (tier Low, Haenger-Plan H017)
+[Load] ready nav glutgruft parse 0.0 ms
+ZoneView: light bake 192x160 in nexus: 14 torch pools, 0 camp fire pools, 3 glow prop pools, 1 scattered glow pools, 0 lava rim pools, glow colour #FF8A3A, torch light 2.55 glow light 1.28 (tier Low), 0 day fire pools of 6 m.
+ZoneView: 35 props, 163 scatter pieces in 29 chunk meshes, 119 chunk renderers; 52 materials off the zone shaders: ChampionAura0:Nyr/VFX, Ambient_Lantern:Nyr/VFX, Ambient_RuneCircle:Nyr/VFX, Ambient_Dust:Nyr/VFX, Ambient_Fountain:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX.
+[Load] zone view build nexus tier Low: setup 3 ms artset 8 ms look 59 ms splat 70 ms shore 8 ms cells 44 ms cliffs 175 ms props 262 ms chunks 5 ms scatter 39 ms glints 2 ms light 3 ms finish 10 ms; prefetch 0/53 done after 64 ms; cliffs 688 pieces 446214 verts in 23 meshes
+[Load] zone nexus handler ZoneView.Build 703 ms over 50 ms
+[Load] ready nav quiekgruft parse 0.2 ms
+[Load] zone nexus handler CityView.Build 524 ms over 50 ms
+[Net] snapshot starved True
+[Life] horse at cell 77,43 (node 84,46, 4 hero seats kept 4 cells clear)
+[Load] zone nexus handler AmbientLife.Build 113 ms over 50 ms
+[Load] zone nexus handler TownCrowd.Build 226 ms over 50 ms
+[Net] snapshot starved False
+[Net] drain 8 frames superseded 4 in 2.6 ms
+[Quality] zone load nexus 5232 ms (fetch 26 ms, build 5206 ms) memory 279 MB reserved 469 MB managed 85 MB over 3000 ms
+[Load] zone build stages nexus: ZoneView.Build 703 ms CityView.Build 524 ms AmbientLife.Build 113 ms TownCrowd.Build 226 ms
+[Load] zone build frames nexus: 3636 ms in 14 frames between 19 handlers, longest 370 ms after CityView.Build
+[Load] steps files 3/3 handlers 19/19 thrown 0 hero 1/1 share 1.00
+[Load] unload skipped reserved 469 MB under 60% of 2200 MB (High)
+[Load] world ready nexus: zone built 0 ms before, ms=420188
+[Life] Loading -> InWorld session Connected
+[Autoplay] demo world
+[Load] ready nav ashen-wilds parse 0.1 ms
+[Load] ready nav gruft parse 0.1 ms
+[Load] ready nav gezeitenhoehle parse 0.1 ms
+[Load] ready nav versunkene-kanaele parse 0.1 ms
+[Load] ready nav sandgruft parse 0.0 ms
+[Load] ready nav burg-schwarzwacht parse 0.0 ms
+[Load] ready nav eisgruft parse 0.0 ms
+[Net] snapshot starved True
+[Load] ready nav glutgruft parse 0.0 ms
+[Net] snapshot starved False
+[Load] ready nav quiekgruft parse 0.1 ms
+[Net] state Connected srtt 328 jitter 243 outliers 0 frames/s in 33.1 out 13.6 bytes/s in 2302 out 225 maxDrain 144 maxAge 1790 ms superseded 362 seqErrors 0 buffered 20 reconnects 1 interpDelay 211 underruns 126 maxFrozen 67 reconciles 20 horizonHolds 46 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.7 ms
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] high latency srtt=633 ms jitter=684 ms
+[Net] drain 47 frames superseded 28 in 1.0 ms
+[Net] state Connected srtt 1089 jitter 892 outliers 0 frames/s in 22.5 out 24.9 bytes/s in 1892 out 475 maxDrain 47 maxAge 559 ms superseded 399 seqErrors 0 buffered 20 reconnects 1 interpDelay 290 underruns 145 maxFrozen 0 reconciles 32 horizonHolds 78 busyMuted 0
+[Autoplay] shot-10-world-start
+[Net] drain 4 frames superseded 0 in 0.4 ms
+[Net] state Connected srtt 459 jitter 379 outliers 0 frames/s in 22.1 out 23.2 bytes/s in 1860 out 443 maxDrain 19 maxAge 612 ms superseded 403 seqErrors 0 buffered 20 reconnects 1 interpDelay 290 underruns 155 maxFrozen 0 reconciles 32 horizonHolds 78 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Quality] draws over budget zone nexus avg 374 budget 150
+[Quality] fps zone nexus avg 20.7 p95 98.3 ms worst 730.0 ms min 1.4 fps frames 621 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 374 max 415 setpass 54 batches 328 casters 0 anim posed 0.0 skipped 0.0 eval 2.99 ms anim changes/s 3.0 midfade cuts 8 cpu 28.0 ms render 17.0 ms gpu 5.3 ms after load below 30 fps
+[Net] state Connected srtt 309 jitter 130 outliers 0 frames/s in 20.6 out 23.6 bytes/s in 1709 out 448 maxDrain 6 maxAge 195 ms superseded 405 seqErrors 0 buffered 20 reconnects 1 interpDelay 300 underruns 164 maxFrozen 0 reconciles 32 horizonHolds 78 busyMuted 0
+[Net] drain 10 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 212 jitter 61 outliers 0 frames/s in 22.1 out 24.9 bytes/s in 1853 out 475 maxDrain 10 maxAge 404 ms superseded 409 seqErrors 0 buffered 29 reconnects 1 interpDelay 280 underruns 177 maxFrozen 0 reconciles 32 horizonHolds 78 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Autoplay] step dismiss
+[Net] snapshot starved True
+[Net] drain 13 frames superseded 0 in 0.5 ms
+[Net] snapshot starved False
+[Autoplay] step dismiss
+[Net] state Connected srtt 186 jitter 25 outliers 0 frames/s in 21.7 out 19.5 bytes/s in 1833 out 369 maxDrain 13 maxAge 588 ms superseded 411 seqErrors 0 buffered 20 reconnects 1 interpDelay 200 underruns 195 maxFrozen 0 reconciles 32 horizonHolds 78 busyMuted 0
+[Autoplay] step dismiss
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Autoplay] shot-11-town
+[Quality] draws over budget zone nexus avg 390 budget 150
+[Quality] fps zone nexus avg 19.9 p95 98.5 ms worst 816.6 ms min 1.2 fps frames 598 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 390 max 415 setpass 54 batches 350 casters 0 anim posed 0.0 skipped 0.0 eval 3.03 ms anim changes/s 3.1 midfade cuts 12 cpu 30.4 ms render 15.8 ms gpu 4.9 ms below 30 fps
+[Net] state Connected srtt 184 jitter 19 outliers 0 frames/s in 22.5 out 24.0 bytes/s in 1892 out 457 maxDrain 19 maxAge 802 ms superseded 424 seqErrors 0 buffered 20 reconnects 1 interpDelay 180 underruns 208 maxFrozen 0 reconciles 32 horizonHolds 79 busyMuted 0
+[Net] drain 8 frames superseded 0 in 0.3 ms
+[Autoplay] shot-12-menu
+[Net] drain 12 frames superseded 0 in 0.4 ms
+[Net] state Connected srtt 174 jitter 22 outliers 0 frames/s in 22.2 out 25.9 bytes/s in 1860 out 493 maxDrain 12 maxAge 521 ms superseded 427 seqErrors 0 buffered 40 reconnects 1 interpDelay 160 underruns 208 maxFrozen 0 reconciles 32 horizonHolds 79 busyMuted 0
+[Net] drain 6 frames superseded 0 in 0.3 ms
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] state Connected srtt 201 jitter 30 outliers 0 frames/s in 22.5 out 25.6 bytes/s in 1898 out 491 maxDrain 12 maxAge 497 ms superseded 432 seqErrors 0 buffered 20 reconnects 1 interpDelay 201 underruns 211 maxFrozen 0 reconciles 32 horizonHolds 79 busyMuted 0
+[Quality] draws over budget zone nexus avg 407 budget 150
+[Quality] fps zone nexus avg 23.6 p95 70.4 ms worst 570.9 ms min 1.8 fps frames 708 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 407 max 443 setpass 56 batches 352 casters 0 anim posed 0.0 skipped 0.0 eval 3.00 ms anim changes/s 3.2 midfade cuts 10 cpu 25.2 ms render 14.2 ms gpu 2.9 ms below 30 fps
+[Net] state Connected srtt 177 jitter 29 outliers 0 frames/s in 22.3 out 26.9 bytes/s in 1879 out 516 maxDrain 3 maxAge 132 ms superseded 435 seqErrors 0 buffered 20 reconnects 1 interpDelay 181 underruns 211 maxFrozen 0 reconciles 32 horizonHolds 79 busyMuted 0
+[Autoplay] shot-13-menu-tab-1
+[Net] drain 16 frames superseded 0 in 0.4 ms
+[Net] state Connected srtt 173 jitter 15 outliers 0 frames/s in 22.0 out 27.7 bytes/s in 1852 out 532 maxDrain 16 maxAge 702 ms superseded 437 seqErrors 0 buffered 49 reconnects 1 interpDelay 161 underruns 211 maxFrozen 0 reconciles 32 horizonHolds 79 busyMuted 0
+[Net] drain 11 frames superseded 0 in 0.9 ms
+[Autoplay] shot-14-menu-tab-2
+[Net] drain 13 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 199 jitter 38 outliers 0 frames/s in 21.5 out 22.2 bytes/s in 1808 out 423 maxDrain 17 maxAge 732 ms superseded 441 seqErrors 0 buffered 72 reconnects 1 interpDelay 200 underruns 235 maxFrozen 0 reconciles 32 horizonHolds 79 busyMuted 0
+[Quality] draws over budget zone nexus avg 395 budget 150
+[Quality] fps zone nexus avg 23.9 p95 66.7 ms worst 738.4 ms min 1.4 fps frames 718 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 395 max 426 setpass 54 batches 338 casters 0 anim posed 0.0 skipped 0.0 eval 2.95 ms anim changes/s 2.3 midfade cuts 4 cpu 26.0 ms render 13.4 ms gpu 2.3 ms below 30 fps
+[Autoplay] shot-15-menu-tab-3
+[Net] drain 14 frames superseded 7 in 0.4 ms
+[Net] state Connected srtt 176 jitter 21 outliers 0 frames/s in 22.4 out 26.8 bytes/s in 1886 out 513 maxDrain 14 maxAge 603 ms superseded 450 seqErrors 0 buffered 91 reconnects 1 interpDelay 180 underruns 236 maxFrozen 0 reconciles 32 horizonHolds 79 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.4 ms
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] state Connected srtt 186 jitter 14 outliers 0 frames/s in 21.6 out 25.9 bytes/s in 1813 out 496 maxDrain 13 maxAge 561 ms superseded 453 seqErrors 0 buffered 20 reconnects 1 interpDelay 190 underruns 321 maxFrozen 0 reconciles 32 horizonHolds 79 busyMuted 0
+[Net] drain 4 frames superseded 0 in 1.1 ms
+[Autoplay] step bag
+[Net] drain 6 frames superseded 0 in 0.2 ms
+[Autoplay] shot-16-bag
+[Net] state Connected srtt 177 jitter 17 outliers 0 frames/s in 21.9 out 21.7 bytes/s in 1854 out 412 maxDrain 17 maxAge 772 ms superseded 455 seqErrors 0 buffered 81 reconnects 1 interpDelay 170 underruns 321 maxFrozen 0 reconciles 32 horizonHolds 79 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.3 ms
+[Quality] draws over budget zone nexus avg 406 budget 150
+[Quality] fps zone nexus avg 21.0 p95 83.3 ms worst 755.1 ms min 1.3 fps frames 629 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 406 max 449 setpass 55 batches 336 casters 0 anim posed 0.0 skipped 0.0 eval 3.04 ms anim changes/s 3.0 midfade cuts 13 cpu 30.4 ms render 14.1 ms gpu 3.5 ms below 30 fps
+[Autoplay] step close
+[Net] state Connected srtt 186 jitter 31 outliers 0 frames/s in 22.1 out 24.4 bytes/s in 1854 out 468 maxDrain 8 maxAge 318 ms superseded 457 seqErrors 0 buffered 20 reconnects 1 interpDelay 150 underruns 321 maxFrozen 0 reconciles 32 horizonHolds 80 busyMuted 0
+[Autoplay] step bagitem
+[Net] drain 8 frames superseded 0 in 10.8 ms
+[Autoplay] shot-17-bag-item
+[Net] state Connected srtt 174 jitter 33 outliers 0 frames/s in 22.5 out 25.8 bytes/s in 1881 out 492 maxDrain 14 maxAge 624 ms superseded 460 seqErrors 0 buffered 20 reconnects 1 interpDelay 150 underruns 322 maxFrozen 0 reconciles 32 horizonHolds 80 busyMuted 0
+ZoneView: key 0.243 ambient eq 0.136,0.125,0.109 env ambient eq.g 1.508 actor ambient eq.g 0.543 fog 0.224,0.205,0.190 light scale 0.354 zone env 1.00 ambient weight 0.51 sun Sun elev 38.9 az 160 shadow 0.99
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Autoplay] step close
+[Autoplay] step quests
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 191 jitter 37 outliers 0 frames/s in 20.9 out 25.3 bytes/s in 1752 out 485 maxDrain 6 maxAge 135 ms superseded 462 seqErrors 0 buffered 20 reconnects 1 interpDelay 300 underruns 385 maxFrozen 0 reconciles 32 horizonHolds 80 busyMuted 0
+[Autoplay] shot-18-quests
+[Life] sleep system state InWorld idle 600 s
+[Quality] draws over budget zone nexus avg 423 budget 150
+[Quality] fps zone nexus avg 22.9 p95 81.6 ms worst 638.0 ms min 1.6 fps frames 686 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 423 max 471 setpass 60 batches 351 casters 0 anim posed 0.0 skipped 0.0 eval 2.58 ms anim changes/s 2.7 midfade cuts 11 cpu 27.3 ms render 13.9 ms gpu 2.9 ms below 30 fps
+[Net] drain 4 frames superseded 0 in 1.5 ms
+[Net] state Connected srtt 201 jitter 36 outliers 0 frames/s in 20.6 out 27.0 bytes/s in 1720 out 517 maxDrain 12 maxAge 495 ms superseded 467 seqErrors 0 buffered 0 reconnects 1 interpDelay 290 underruns 448 maxFrozen 0 reconciles 32 horizonHolds 80 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] step close
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Net] state Connected srtt 207 jitter 54 outliers 0 frames/s in 21.5 out 28.5 bytes/s in 1815 out 549 maxDrain 11 maxAge 495 ms superseded 470 seqErrors 0 buffered 20 reconnects 1 interpDelay 270 underruns 448 maxFrozen 0 reconciles 32 horizonHolds 80 busyMuted 0
+[Autoplay] step skills
+CharacterPreview: key light on
+[Load] gear Ritter 12 items 17.7 ms
+[preview] look sun Sun on True i 0.23 c RGBA(1.000, 0.895, 0.798, 1.000) toward-cam -0.58 key i 1.10 toward-cam 0.65 fill 0.35 rim 0.60 directional on 4 ambient Trilight sky RGBA(0.522, 0.515, 0.500, 0.870) x 1.00 nyrAmbSky RGBA(2.830, 2.744, 2.576, 10.463) cam (-1.84, -498.05, 1.32) fov 30 target 512x1024
+[preview] facing yaw 42 toward-cam 0.91 turn 0
+[preview] mat hips palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.52, 0.43, 0.54)
+[preview] mat spine palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.46, 0.23, 0.47)
+[preview] mat chest palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.82, 1.12, 0.79)
+[preview] mat neck skin shader Nyr/Hero tex none base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.30 low - layer 0 bounds (0.14, 0.11, 0.14)
+[preview] mat head skin shader Nyr/Hero tex none base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.30 low - layer 0 bounds (0.34, 0.25, 0.33)
+[preview] mat Gear:Art/Models/ArmorMatched/helm/chain_coif palette Cell shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.51, 0.38, 0.50)
+[preview] mat chain_coif_black chain_coif_blackMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.16, 0.18, 0.17)
+[preview] mat chain_coif_bronze chain_coif_bronzeMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.49, 0.04, 0.49)
+[preview] mat chain_coif_chain chain_coif_chainMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.48, 0.38, 0.47)
+[preview] mat chain_coif_black chain_coif_blackMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.16, 0.18, 0.16)
+[preview] mat chain_coif_bronze chain_coif_bronzeMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.49, 0.04, 0.49)
+[preview] mat chain_coif_chain chain_coif_chainMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.47, 0.38, 0.46)
+CharacterPreview: loop skill_whirlwind|skill_warrior_ground_slam|cast_aoe len 0.80
+[Net] drain 4 frames superseded 3 in 0.0 ms
+[Autoplay] shot-19-skills
+[Net] state Connected srtt 246 jitter 91 outliers 0 frames/s in 21.6 out 21.2 bytes/s in 1781 out 397 maxDrain 50 maxAge 2055 ms superseded 492 seqErrors 0 buffered 20 reconnects 1 interpDelay 273 underruns 454 maxFrozen 0 reconciles 32 horizonHolds 81 busyMuted 0
+[Net] drain 5 frames superseded 3 in 0.2 ms
+[Autoplay] step close
+CharacterPreview: key light off
+[Net] snapshot starved True
+[Net] drain 21 frames superseded 0 in 10.7 ms
+[Quality] draws over budget zone nexus avg 423 budget 150
+[Quality] fps zone nexus avg 22.0 p95 80.9 ms worst 2032.5 ms min 0.5 fps frames 666 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 423 max 487 setpass 64 batches 370 casters 0 anim posed 0.0 skipped 0.0 eval 2.56 ms anim changes/s 2.6 midfade cuts 6 cpu 27.4 ms render 13.2 ms gpu 3.0 ms below 30 fps
+[Net] snapshot starved False
+[Net] state Connected srtt 193 jitter 34 outliers 0 frames/s in 22.5 out 22.5 bytes/s in 1893 out 426 maxDrain 21 maxAge 921 ms superseded 497 seqErrors 0 buffered 29 reconnects 1 interpDelay 190 underruns 455 maxFrozen 0 reconciles 32 horizonHolds 82 busyMuted 0
+[Autoplay] shot-20-mastery
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] drain 9 frames superseded 0 in 0.6 ms
+[Net] state Connected srtt 178 jitter 16 outliers 0 frames/s in 22.2 out 21.4 bytes/s in 1867 out 406 maxDrain 19 maxAge 812 ms superseded 499 seqErrors 0 buffered 20 reconnects 1 interpDelay 170 underruns 455 maxFrozen 0 reconciles 32 horizonHolds 83 busyMuted 0
+[Autoplay] step close
+[Net] snapshot starved True
+[Net] drain 66 frames superseded 37 in 423.0 ms
+[Net] state Connected srtt 173 jitter 18 outliers 0 frames/s in 12.9 out 8.0 bytes/s in 1132 out 143 maxDrain 66 maxAge 7523 ms superseded 538 seqErrors 0 buffered 91 reconnects 1 interpDelay 170 underruns 456 maxFrozen 0 reconciles 32 horizonHolds 84 busyMuted 0
+[Autoplay] shot-21-achievements
+[Net] snapshot starved False
+[Quality] draws over budget zone nexus avg 403 budget 150
+[Quality] fps zone nexus avg 13.8 p95 98.2 ms worst 7548.0 ms min 0.1 fps frames 413 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 403 max 623 setpass 59 batches 354 casters 0 anim posed 0.0 skipped 0.0 eval 2.88 ms anim changes/s 1.7 midfade cuts 3 cpu 52.8 ms render 16.8 ms gpu 6.5 ms below 30 fps
+[Net] state Connected srtt 213 jitter 44 outliers 0 frames/s in 21.9 out 25.1 bytes/s in 1826 out 478 maxDrain 22 maxAge 1362 ms superseded 544 seqErrors 0 buffered 20 reconnects 1 interpDelay 200 underruns 460 maxFrozen 0 reconciles 35 horizonHolds 87 busyMuted 0
+[Net] drain 6 frames superseded 0 in 0.4 ms
+[Net] state Connected srtt 186 jitter 37 outliers 0 frames/s in 21.8 out 28.2 bytes/s in 1836 out 542 maxDrain 6 maxAge 268 ms superseded 546 seqErrors 0 buffered 20 reconnects 1 interpDelay 190 underruns 461 maxFrozen 0 reconciles 35 horizonHolds 87 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 168 jitter 19 outliers 0 frames/s in 22.0 out 25.6 bytes/s in 1858 out 491 maxDrain 10 maxAge 468 ms superseded 551 seqErrors 0 buffered 20 reconnects 1 interpDelay 190 underruns 462 maxFrozen 0 reconciles 35 horizonHolds 87 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Quality] draws over budget zone nexus avg 425 budget 150
+[Quality] fps zone nexus avg 24.4 p95 69.6 ms worst 489.8 ms min 2.0 fps frames 731 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 425 max 447 setpass 60 batches 393 casters 0 anim posed 0.0 skipped 0.0 eval 2.88 ms anim changes/s 2.6 midfade cuts 5 cpu 23.5 ms render 15.5 ms gpu 3.3 ms below 30 fps
+[Net] state Connected srtt 166 jitter 17 outliers 0 frames/s in 21.6 out 26.0 bytes/s in 1818 out 498 maxDrain 4 maxAge 300 ms superseded 553 seqErrors 0 buffered 20 reconnects 1 interpDelay 190 underruns 495 maxFrozen 0 reconciles 35 horizonHolds 87 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 171 jitter 20 outliers 0 frames/s in 22.0 out 28.2 bytes/s in 1845 out 543 maxDrain 5 maxAge 85 ms superseded 555 seqErrors 0 buffered 20 reconnects 1 interpDelay 180 underruns 496 maxFrozen 0 reconciles 35 horizonHolds 87 busyMuted 0
+[Autoplay] step close
+[Net] snapshot starved True
+[Net] drain 15 frames superseded 0 in 0.3 ms
+[Net] snapshot starved False
+[preview] studio MountPreview: main light Key i 1.10, sun Sun dimmed True, ambient sky RGBA(0.300, 0.310, 0.360, 1.000)
+[Net] drain 7 frames superseded 0 in 0.2 ms
+[Autoplay] shot-22-mount
+[Net] state Connected srtt 186 jitter 42 outliers 0 frames/s in 20.6 out 23.6 bytes/s in 1728 out 448 maxDrain 15 maxAge 658 ms superseded 559 seqErrors 0 buffered 20 reconnects 1 interpDelay 200 underruns 557 maxFrozen 0 reconciles 35 horizonHolds 88 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Quality] draws over budget zone nexus avg 411 budget 150
+[Quality] fps zone nexus avg 23.4 p95 82.5 ms worst 665.8 ms min 1.5 fps frames 701 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 411 max 1982 setpass 60 batches 376 casters 0 anim posed 0.0 skipped 0.0 eval 2.71 ms anim changes/s 2.5 midfade cuts 7 cpu 25.6 ms render 14.4 ms gpu 4.3 ms below 30 fps
+[Net] state Connected srtt 186 jitter 30 outliers 0 frames/s in 21.8 out 28.2 bytes/s in 1829 out 541 maxDrain 6 maxAge 159 ms superseded 561 seqErrors 0 buffered 20 reconnects 1 interpDelay 180 underruns 559 maxFrozen 0 reconciles 35 horizonHolds 88 busyMuted 0
+[Net] snapshot starved True
+[Net] drain 13 frames superseded 0 in 0.2 ms
+[Net] snapshot starved False
+[Net] state Connected srtt 174 jitter 19 outliers 0 frames/s in 21.5 out 27.7 bytes/s in 1817 out 531 maxDrain 13 maxAge 509 ms superseded 564 seqErrors 0 buffered 20 reconnects 1 interpDelay 190 underruns 561 maxFrozen 0 reconciles 35 horizonHolds 88 busyMuted 0
+[Autoplay] step close
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Net] state Connected srtt 186 jitter 25 outliers 0 frames/s in 20.0 out 26.5 bytes/s in 1706 out 510 maxDrain 4 maxAge 99 ms superseded 567 seqErrors 0 buffered 20 reconnects 1 interpDelay 190 underruns 563 maxFrozen 0 reconciles 35 horizonHolds 88 busyMuted 0
+[Autoplay] shot-23-codex
+[Quality] draws over budget zone nexus avg 406 budget 150
+[Quality] fps zone nexus avg 24.7 p95 60.8 ms worst 1166.9 ms min 0.9 fps frames 741 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 406 max 433 setpass 61 batches 368 casters 0 anim posed 0.0 skipped 0.0 eval 2.71 ms anim changes/s 2.5 midfade cuts 8 cpu 25.3 ms render 13.2 ms gpu 2.5 ms below 30 fps
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 189 jitter 22 outliers 0 frames/s in 24.0 out 25.6 bytes/s in 2023 out 487 maxDrain 24 maxAge 1145 ms superseded 571 seqErrors 0 buffered 20 reconnects 1 interpDelay 200 underruns 567 maxFrozen 0 reconciles 35 horizonHolds 89 busyMuted 0
+[Net] socket closed code 1001  phase Bound state Connected
+[Net] snapshot starved True
+[Net] reconnect tries 1 ok 1 gap 1681 ms
+[Net] bound ReconnectSucceeded gap 1681 ms keeps interpolation and prediction
+[Load] gear Ritter 12 items 23.2 ms
+[Load] gear Ritter 12 items 12.9 ms
+[Load] gear Ritter 12 items 22.1 ms
+[Load] gear Ritter 12 items 21.1 ms
+[Load] gear Ritter 12 items 11.3 ms
+[Load] gear Ritter 12 items 20.9 ms
+[Net] drain 19 frames superseded 0 in 358.3 ms
+[Net] connect open 1286 seed 1452 reply 1613 keyframe 2243 ms type RE
+[Net] snapshot starved False
+[Load] world entry 24 rpcs, last answer 630 ms
+[Autoplay] step close
+[Net] state Connected srtt 195 jitter 25 outliers 0 frames/s in 24.0 out 23.5 bytes/s in 1669 out 450 maxDrain 40 maxAge 522 ms superseded 581 seqErrors 0 buffered 20 reconnects 2 interpDelay 190 underruns 573 maxFrozen 0 reconciles 35 horizonHolds 90 busyMuted 0
+CharacterPreview: key light on
+[Load] gear Ritter 12 items 9.9 ms
+[preview] look sun Sun on True i 0.23 c RGBA(1.000, 0.895, 0.798, 1.000) toward-cam -0.58 key i 1.10 toward-cam 0.65 fill 0.35 rim 0.60 directional on 4 ambient Trilight sky RGBA(0.522, 0.515, 0.500, 0.870) x 1.00 nyrAmbSky RGBA(2.830, 2.744, 2.576, 10.463) cam (-1.84, -498.05, 1.32) fov 30 target 512x1024
+[preview] facing yaw 42 toward-cam 0.91 turn 0
+[preview] mat hips palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.56, 0.46, 0.55)
+[preview] mat spine palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.48, 0.24, 0.47)
+[preview] mat chest palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.86, 1.14, 0.79)
+[preview] mat neck skin shader Nyr/Hero tex none base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.30 low - layer 0 bounds (0.15, 0.12, 0.14)
+[preview] mat head skin shader Nyr/Hero tex none base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.30 low - layer 0 bounds (0.35, 0.28, 0.33)
+[preview] mat Gear:Art/Models/ArmorMatched/helm/chain_coif palette Cell shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.30 low - layer 0 bounds (0.53, 0.42, 0.50)
+[preview] mat chain_coif_black chain_coif_blackMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.18, 0.19, 0.16)
+[preview] mat chain_coif_bronze chain_coif_bronzeMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.49, 0.08, 0.49)
+[preview] mat chain_coif_chain chain_coif_chainMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.51, 0.42, 0.48)
+[preview] mat chain_coif_black chain_coif_blackMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.18, 0.19, 0.16)
+[preview] mat chain_coif_bronze chain_coif_bronzeMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.49, 0.08, 0.49)
+[preview] mat chain_coif_chain chain_coif_chainMat Cell shader Nyr/Hero tex none base RGBA(0.787, 0.759, 0.696, 1.000) albedo 1.30 low - layer 0 bounds (0.49, 0.41, 0.46)
+[Net] drain 7 frames superseded 0 in 0.6 ms
+[Autoplay] shot-24-profile
+[Net] state Connected srtt 192 jitter 42 outliers 0 frames/s in 22.2 out 24.8 bytes/s in 1816 out 468 maxDrain 14 maxAge 672 ms superseded 585 seqErrors 0 buffered 20 reconnects 2 interpDelay 180 underruns 576 maxFrozen 0 reconciles 35 horizonHolds 90 busyMuted 0
+[Net] drain 6 frames superseded 1 in 0.3 ms
+[Quality] draws over budget zone nexus avg 415 budget 150
+[Quality] fps zone nexus avg 23.2 p95 81.5 ms worst 698.4 ms min 1.4 fps frames 695 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 415 max 685 setpass 61 batches 367 casters 0 anim posed 0.0 skipped 0.0 eval 2.77 ms anim changes/s 2.8 midfade cuts 10 cpu 26.7 ms render 13.7 ms gpu 3.5 ms below 30 fps
+[Autoplay] step close
+CharacterPreview: key light off
+[Net] state Connected srtt 202 jitter 30 outliers 0 frames/s in 21.7 out 27.7 bytes/s in 1833 out 532 maxDrain 6 maxAge 125 ms superseded 587 seqErrors 0 buffered 20 reconnects 2 interpDelay 180 underruns 582 maxFrozen 0 reconciles 35 horizonHolds 90 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.1 ms
+[Autoplay] shot-25-friends
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 178 jitter 23 outliers 0 frames/s in 21.7 out 26.5 bytes/s in 1829 out 509 maxDrain 11 maxAge 516 ms superseded 589 seqErrors 0 buffered 20 reconnects 2 interpDelay 180 underruns 583 maxFrozen 0 reconciles 35 horizonHolds 90 busyMuted 0
+[Autoplay] step close
+[Net] state Connected srtt 174 jitter 12 outliers 0 frames/s in 22.2 out 29.3 bytes/s in 1871 out 565 maxDrain 3 maxAge 53 ms superseded 591 seqErrors 0 buffered 20 reconnects 2 interpDelay 160 underruns 583 maxFrozen 0 reconciles 35 horizonHolds 90 busyMuted 0
+[Net] snapshot starved True
+[Net] drain 19 frames superseded 5 in 10.7 ms
+[Net] snapshot starved False
+[Quality] draws over budget zone nexus avg 401 budget 150
+[Quality] fps zone nexus avg 24.8 p95 62.3 ms worst 921.8 ms min 1.1 fps frames 745 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 401 max 464 setpass 60 batches 356 casters 0 anim posed 0.0 skipped 0.0 eval 2.52 ms anim changes/s 2.5 midfade cuts 7 cpu 25.1 ms render 12.5 ms gpu 2.5 ms below 30 fps
+[Autoplay] shot-26-guild
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Net] state Connected srtt 181 jitter 41 outliers 0 frames/s in 22.5 out 24.8 bytes/s in 1864 out 469 maxDrain 19 maxAge 812 ms superseded 599 seqErrors 0 buffered 20 reconnects 2 interpDelay 160 underruns 584 maxFrozen 0 reconciles 35 horizonHolds 91 busyMuted 0
+[Autoplay] step close
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 193 jitter 40 outliers 0 frames/s in 24.4 out 22.5 bytes/s in 2199 out 427 maxDrain 19 maxAge 408 ms superseded 602 seqErrors 0 buffered 20 reconnects 2 interpDelay 162 underruns 585 maxFrozen 0 reconciles 35 horizonHolds 91 busyMuted 0
+[Autoplay] shot-27-mail
+[Net] drain 13 frames superseded 0 in 11.1 ms
+[Autoplay] step close
+[Net] state Connected srtt 190 jitter 34 outliers 0 frames/s in 21.0 out 24.8 bytes/s in 1773 out 476 maxDrain 13 maxAge 597 ms superseded 605 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 700 maxFrozen 0 reconciles 35 horizonHolds 91 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Quality] draws over budget zone nexus avg 383 budget 150
+[Quality] fps zone nexus avg 22.0 p95 81.3 ms worst 649.5 ms min 1.5 fps frames 662 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 383 max 462 setpass 60 batches 346 casters 0 anim posed 0.0 skipped 0.0 eval 2.76 ms anim changes/s 2.5 midfade cuts 6 cpu 28.3 ms render 14.6 ms gpu 2.9 ms below 30 fps
+[Autoplay] shot-28-news
+[Net] state Connected srtt 178 jitter 25 outliers 0 frames/s in 22.4 out 24.7 bytes/s in 1882 out 470 maxDrain 14 maxAge 639 ms superseded 607 seqErrors 0 buffered 20 reconnects 2 interpDelay 180 underruns 706 maxFrozen 0 reconciles 35 horizonHolds 91 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.2 ms
+[Autoplay] step close
+[Net] drain 6 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 179 jitter 27 outliers 0 frames/s in 22.2 out 23.8 bytes/s in 1875 out 454 maxDrain 8 maxAge 314 ms superseded 609 seqErrors 0 buffered 72 reconnects 2 interpDelay 160 underruns 706 maxFrozen 0 reconciles 35 horizonHolds 91 busyMuted 0
+[Autoplay] shot-29-whatsnew
+[Net] drain 5 frames superseded 0 in 0.2 ms
+[Net] drain 4 frames superseded 2 in 0.2 ms
+[Net] state Connected srtt 214 jitter 58 outliers 0 frames/s in 22.4 out 21.7 bytes/s in 1891 out 412 maxDrain 22 maxAge 988 ms superseded 617 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 715 maxFrozen 0 reconciles 35 horizonHolds 92 busyMuted 0
+[Quality] draws over budget zone nexus avg 385 budget 150
+[Quality] fps zone nexus avg 20.2 p95 83.2 ms worst 1021.3 ms min 1.0 fps frames 606 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 385 max 409 setpass 59 batches 344 casters 0 anim posed 0.0 skipped 0.0 eval 2.92 ms anim changes/s 2.7 midfade cuts 8 cpu 30.0 ms render 16.1 ms gpu 5.2 ms below 30 fps
+[Net] drain 6 frames superseded 0 in 0.2 ms
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] state Connected srtt 317 jitter 180 outliers 0 frames/s in 22.3 out 27.3 bytes/s in 1880 out 522 maxDrain 17 maxAge 538 ms superseded 619 seqErrors 0 buffered 80 reconnects 2 interpDelay 193 underruns 720 maxFrozen 0 reconciles 35 horizonHolds 92 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.1 ms
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Net] state Connected srtt 285 jitter 132 outliers 0 frames/s in 22.3 out 28.5 bytes/s in 1872 out 549 maxDrain 11 maxAge 113 ms superseded 622 seqErrors 0 buffered 20 reconnects 2 interpDelay 190 underruns 732 maxFrozen 0 reconciles 35 horizonHolds 92 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Net] state Connected srtt 242 jitter 84 outliers 0 frames/s in 21.4 out 28.5 bytes/s in 1802 out 549 maxDrain 4 maxAge 90 ms superseded 626 seqErrors 0 buffered 20 reconnects 2 interpDelay 270 underruns 737 maxFrozen 0 reconciles 35 horizonHolds 92 busyMuted 0
+[Quality] draws over budget zone nexus avg 390 budget 150
+[Quality] fps zone nexus avg 26.4 p95 61.3 ms worst 531.8 ms min 1.9 fps frames 793 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 390 max 403 setpass 60 batches 348 casters 0 anim posed 0.0 skipped 0.0 eval 2.62 ms anim changes/s 2.4 midfade cuts 4 cpu 19.6 ms render 13.8 ms gpu 3.3 ms below 30 fps
+[Autoplay] step close
+[Autoplay] step shop
+[Net] drain 11 frames superseded 0 in 0.4 ms
+[Net] state Connected srtt 181 jitter 31 outliers 0 frames/s in 22.3 out 26.0 bytes/s in 1874 out 496 maxDrain 11 maxAge 438 ms superseded 628 seqErrors 0 buffered 20 reconnects 2 interpDelay 250 underruns 737 maxFrozen 0 reconciles 35 horizonHolds 92 busyMuted 0
+[Autoplay] shot-30-shop
+[Net] state Connected srtt 177 jitter 37 outliers 0 frames/s in 22.2 out 27.6 bytes/s in 1880 out 530 maxDrain 15 maxAge 622 ms superseded 630 seqErrors 0 buffered 20 reconnects 2 interpDelay 230 underruns 737 maxFrozen 0 reconciles 35 horizonHolds 92 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Autoplay] step buy
+[Autoplay] shot-31-confirm-dialog
+[Net] drain 15 frames superseded 4 in 11.1 ms
+[Net] state Connected srtt 183 jitter 41 outliers 0 frames/s in 21.8 out 25.5 bytes/s in 1839 out 488 maxDrain 15 maxAge 697 ms superseded 636 seqErrors 0 buffered 20 reconnects 2 interpDelay 190 underruns 740 maxFrozen 0 reconciles 35 horizonHolds 92 busyMuted 0
+[Net] drain 10 frames superseded 0 in 0.2 ms
+[Quality] draws over budget zone nexus avg 398 budget 150
+[Quality] fps zone nexus avg 23.7 p95 66.7 ms worst 720.2 ms min 1.4 fps frames 712 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 398 max 417 setpass 61 batches 351 casters 0 anim posed 0.0 skipped 0.0 eval 2.63 ms anim changes/s 2.7 midfade cuts 9 cpu 25.6 ms render 13.8 ms gpu 2.6 ms below 30 fps
+[Autoplay] step close
+[Net] state Connected srtt 192 jitter 22 outliers 0 frames/s in 22.0 out 26.3 bytes/s in 1843 out 502 maxDrain 10 maxAge 431 ms superseded 641 seqErrors 0 buffered 20 reconnects 2 interpDelay 180 underruns 741 maxFrozen 0 reconciles 35 horizonHolds 92 busyMuted 0
+[Autoplay] step power
+[Net] drain 7 frames superseded 0 in 1.2 ms
+[Autoplay] shot-32-shop-power
+[Net] drain 5 frames superseded 0 in 0.1 ms
+[Net] state Connected srtt 196 jitter 47 outliers 0 frames/s in 22.4 out 24.8 bytes/s in 1885 out 472 maxDrain 14 maxAge 673 ms superseded 642 seqErrors 0 buffered 20 reconnects 2 interpDelay 190 underruns 743 maxFrozen 0 reconciles 35 horizonHolds 92 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.4 ms
+[Net] drain 14 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 296 jitter 111 outliers 0 frames/s in 22.3 out 24.1 bytes/s in 1877 out 460 maxDrain 18 maxAge 406 ms superseded 653 seqErrors 0 buffered 20 reconnects 2 interpDelay 190 underruns 757 maxFrozen 0 reconciles 35 horizonHolds 94 busyMuted 0
+[Autoplay] step spend
+[Quality] draws over budget zone nexus avg 386 budget 150
+[Quality] fps zone nexus avg 22.6 p95 83.1 ms worst 676.8 ms min 1.5 fps frames 679 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 386 max 750 setpass 60 batches 348 casters 0 anim posed 0.0 skipped 0.0 eval 2.67 ms anim changes/s 2.1 midfade cuts 3 cpu 26.3 ms render 14.5 ms gpu 5.1 ms below 30 fps
+[Autoplay] shot-33-spend-dialog
+[Net] drain 16 frames superseded 0 in 0.9 ms
+[Net] state Connected srtt 208 jitter 54 outliers 0 frames/s in 21.8 out 24.9 bytes/s in 1835 out 475 maxDrain 16 maxAge 601 ms superseded 655 seqErrors 0 buffered 20 reconnects 2 interpDelay 190 underruns 763 maxFrozen 0 reconciles 35 horizonHolds 94 busyMuted 0
+[Net] drain 10 frames superseded 0 in 11.4 ms
+[Autoplay] step close
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] state Connected srtt 185 jitter 38 outliers 0 frames/s in 22.3 out 25.8 bytes/s in 1876 out 493 maxDrain 12 maxAge 520 ms superseded 658 seqErrors 0 buffered 20 reconnects 2 interpDelay 170 underruns 763 maxFrozen 0 reconciles 35 horizonHolds 94 busyMuted 0
+[Net] drain 8 frames superseded 0 in 0.5 ms
+[Autoplay] shot-34-menu-pass-line
+[Net] drain 9 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 168 jitter 21 outliers 0 frames/s in 22.3 out 25.2 bytes/s in 1882 out 479 maxDrain 16 maxAge 718 ms superseded 663 seqErrors 0 buffered 20 reconnects 2 interpDelay 150 underruns 763 maxFrozen 0 reconciles 35 horizonHolds 94 busyMuted 0
+[Quality] draws over budget zone nexus avg 383 budget 150
+[Quality] fps zone nexus avg 22.0 p95 77.7 ms worst 748.6 ms min 1.3 fps frames 661 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 383 max 405 setpass 61 batches 351 casters 0 anim posed 0.0 skipped 0.0 eval 2.66 ms anim changes/s 2.7 midfade cuts 8 cpu 29.3 ms render 13.5 ms gpu 2.9 ms below 30 fps
+[Autoplay] step massacre
+[Autoplay] shot-35-massacre
+[Net] drain 20 frames superseded 11 in 0.8 ms
+[Net] state Connected srtt 175 jitter 25 outliers 0 frames/s in 22.4 out 22.1 bytes/s in 1878 out 419 maxDrain 20 maxAge 856 ms superseded 676 seqErrors 0 buffered 20 reconnects 2 interpDelay 130 underruns 763 maxFrozen 0 reconciles 35 horizonHolds 95 busyMuted 0
+[Net] drain 5 frames superseded 1 in 0.1 ms
+[Net] state Connected srtt 194 jitter 33 outliers 0 frames/s in 22.2 out 27.5 bytes/s in 1865 out 528 maxDrain 5 maxAge 165 ms superseded 678 seqErrors 0 buffered 20 reconnects 2 interpDelay 135 underruns 763 maxFrozen 0 reconciles 35 horizonHolds 95 busyMuted 0
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Autoplay] shot-36-auction
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 181 jitter 13 outliers 0 frames/s in 21.2 out 22.5 bytes/s in 1783 out 427 maxDrain 16 maxAge 696 ms superseded 680 seqErrors 0 buffered 20 reconnects 2 interpDelay 180 underruns 781 maxFrozen 0 reconciles 35 horizonHolds 95 busyMuted 0
+[Quality] draws over budget zone nexus avg 385 budget 150
+[Quality] fps zone nexus avg 22.3 p95 81.8 ms worst 865.8 ms min 1.2 fps frames 672 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 385 max 404 setpass 60 batches 350 casters 0 anim posed 0.0 skipped 0.0 eval 2.67 ms anim changes/s 2.1 midfade cuts 4 cpu 26.7 ms render 14.7 ms gpu 4.2 ms below 30 fps
+[Autoplay] step close
+[Net] snapshot starved True
+[preview] studio CompanionPreview: main light Key i 1.10, sun Sun dimmed True, ambient sky RGBA(0.300, 0.310, 0.360, 1.000)
+[Net] drain 18 frames superseded 0 in 0.6 ms
+[Net] snapshot starved False
+[Net] state Connected srtt 171 jitter 20 outliers 0 frames/s in 22.3 out 27.6 bytes/s in 1854 out 526 maxDrain 18 maxAge 777 ms superseded 683 seqErrors 0 buffered 0 reconnects 2 interpDelay 180 underruns 782 maxFrozen 0 reconciles 35 horizonHolds 96 busyMuted 0
+[Autoplay] shot-37-companion
+[Net] state Connected srtt 185 jitter 36 outliers 0 frames/s in 21.9 out 25.7 bytes/s in 1850 out 492 maxDrain 15 maxAge 668 ms superseded 685 seqErrors 0 buffered 0 reconnects 2 interpDelay 190 underruns 785 maxFrozen 0 reconciles 35 horizonHolds 96 busyMuted 0
+[Autoplay] step close
+[Net] snapshot starved True
+[Net] drain 17 frames superseded 0 in 0.3 ms
+[Net] snapshot starved False
+[Autoplay] shot-38-season
+[Net] state Connected srtt 187 jitter 31 outliers 0 frames/s in 23.3 out 22.7 bytes/s in 1827 out 430 maxDrain 21 maxAge 758 ms superseded 688 seqErrors 0 buffered 82 reconnects 2 interpDelay 200 underruns 807 maxFrozen 0 reconciles 35 horizonHolds 97 busyMuted 0
+[Quality] draws over budget zone nexus avg 398 budget 150
+[Quality] fps zone nexus avg 22.7 p95 69.9 ms worst 817.2 ms min 1.2 fps frames 681 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 398 max 452 setpass 60 batches 362 casters 0 anim posed 0.0 skipped 0.0 eval 2.67 ms anim changes/s 2.5 midfade cuts 5 cpu 29.6 ms render 13.1 ms gpu 2.7 ms below 30 fps
+[Net] drain 8 frames superseded 0 in 0.5 ms
+[Autoplay] step close
+[Net] state Connected srtt 185 jitter 21 outliers 0 frames/s in 22.3 out 26.2 bytes/s in 1874 out 501 maxDrain 8 maxAge 306 ms superseded 690 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 863 maxFrozen 0 reconciles 35 horizonHolds 97 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.3 ms
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Autoplay] shot-39-abyss
+[Net] state Connected srtt 205 jitter 52 outliers 0 frames/s in 21.2 out 23.9 bytes/s in 1760 out 453 maxDrain 14 maxAge 694 ms superseded 694 seqErrors 0 buffered 30 reconnects 2 interpDelay 200 underruns 877 maxFrozen 0 reconciles 35 horizonHolds 97 busyMuted 0
+[Net] drain 6 frames superseded 0 in 0.4 ms
+[Autoplay] step close
+[Net] drain 10 frames superseded 0 in 0.9 ms
+[Net] state Connected srtt 176 jitter 29 outliers 0 frames/s in 21.5 out 23.5 bytes/s in 1823 out 449 maxDrain 10 maxAge 464 ms superseded 697 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 969 maxFrozen 0 reconciles 35 horizonHolds 97 busyMuted 0
+[Autoplay] shot-40-bounty
+[Quality] draws over budget zone nexus avg 390 budget 150
+[Quality] fps zone nexus avg 20.8 p95 88.2 ms worst 706.8 ms min 1.4 fps frames 636 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 390 max 484 setpass 61 batches 353 casters 0 anim posed 0.0 skipped 0.0 eval 2.76 ms anim changes/s 2.6 midfade cuts 8 cpu 29.6 ms render 14.6 ms gpu 4.4 ms below 30 fps
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 173 jitter 20 outliers 0 frames/s in 21.6 out 26.1 bytes/s in 1816 out 498 maxDrain 13 maxAge 668 ms superseded 699 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 975 maxFrozen 0 reconciles 35 horizonHolds 97 busyMuted 0
+[Autoplay] step close
+[Net] drain 6 frames superseded 0 in 0.3 ms
+[Autoplay] shot-41-party-finder
+[Net] state Connected srtt 179 jitter 38 outliers 0 frames/s in 21.9 out 25.0 bytes/s in 1847 out 478 maxDrain 12 maxAge 643 ms superseded 701 seqErrors 0 buffered 91 reconnects 2 interpDelay 180 underruns 975 maxFrozen 0 reconciles 35 horizonHolds 97 busyMuted 0
+[Net] state Connected srtt 174 jitter 18 outliers 0 frames/s in 22.1 out 28.0 bytes/s in 1853 out 538 maxDrain 3 maxAge 94 ms superseded 703 seqErrors 0 buffered 0 reconnects 2 interpDelay 190 underruns 983 maxFrozen 0 reconciles 35 horizonHolds 97 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Autoplay] step close
+[Quality] draws over budget zone nexus avg 383 budget 150
+[Quality] fps zone nexus avg 24.6 p95 74.1 ms worst 650.1 ms min 1.5 fps frames 737 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 383 max 457 setpass 60 batches 345 casters 0 anim posed 0.0 skipped 0.0 eval 2.62 ms anim changes/s 2.5 midfade cuts 6 cpu 25.1 ms render 13.3 ms gpu 3.0 ms below 30 fps
+[Net] drain 19 frames superseded 0 in 1.2 ms
+[Net] state Connected srtt 206 jitter 48 outliers 0 frames/s in 21.7 out 24.6 bytes/s in 1807 out 468 maxDrain 19 maxAge 862 ms superseded 707 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 1009 maxFrozen 0 reconciles 35 horizonHolds 98 busyMuted 0
+[Autoplay] shot-42-language
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Net] state Connected srtt 188 jitter 34 outliers 0 frames/s in 21.0 out 28.1 bytes/s in 1763 out 539 maxDrain 15 maxAge 619 ms superseded 709 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 1015 maxFrozen 0 reconciles 35 horizonHolds 98 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Autoplay] step close
+[Quality] settings applied on measured tier Low (chosen High, look Low, vfx Low)
+[Net] drain 6 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 234 jitter 58 outliers 0 frames/s in 18.2 out 24.8 bytes/s in 1504 out 474 maxDrain 10 maxAge 343 ms superseded 715 seqErrors 0 buffered 20 reconnects 2 interpDelay 300 underruns 1106 maxFrozen 0 reconciles 35 horizonHolds 100 busyMuted 0
+[Autoplay] shot-43-options
+[Quality] draws over budget zone nexus avg 397 budget 150
+[Quality] fps zone nexus avg 23.2 p95 72.7 ms worst 915.1 ms min 1.1 fps frames 695 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 397 max 426 setpass 60 batches 349 casters 0 anim posed 0.0 skipped 0.0 eval 2.61 ms anim changes/s 2.3 midfade cuts 1 cpu 28.4 ms render 13.7 ms gpu 2.4 ms below 30 fps
+[Autoplay] step close
+[Net] state Connected srtt 188 jitter 35 outliers 0 frames/s in 22.3 out 26.2 bytes/s in 1880 out 501 maxDrain 11 maxAge 582 ms superseded 717 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 1201 maxFrozen 0 reconciles 35 horizonHolds 100 busyMuted 0
+[Net] drain 5 frames superseded 0 in 0.2 ms
+[Autoplay] shot-44-options
+[Net] state Connected srtt 185 jitter 19 outliers 0 frames/s in 21.9 out 23.3 bytes/s in 1852 out 445 maxDrain 17 maxAge 714 ms superseded 724 seqErrors 0 buffered 20 reconnects 2 interpDelay 180 underruns 1201 maxFrozen 0 reconciles 35 horizonHolds 100 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Net] state Connected srtt 196 jitter 33 outliers 0 frames/s in 22.2 out 24.4 bytes/s in 1880 out 467 maxDrain 4 maxAge 178 ms superseded 727 seqErrors 0 buffered 20 reconnects 2 interpDelay 160 underruns 1201 maxFrozen 0 reconciles 35 horizonHolds 100 busyMuted 0
+[Autoplay] shot-45-options-graphics
+[Quality] draws over budget zone nexus avg 385 budget 150
+[Quality] fps zone nexus avg 22.0 p95 76.1 ms worst 733.4 ms min 1.4 fps frames 662 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 385 max 417 setpass 60 batches 341 casters 0 anim posed 0.0 skipped 0.0 eval 2.69 ms anim changes/s 2.4 midfade cuts 6 cpu 27.5 ms render 15.0 ms gpu 3.9 ms below 30 fps
+[Net] drain 5 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 174 jitter 24 outliers 0 frames/s in 22.3 out 24.5 bytes/s in 1877 out 467 maxDrain 14 maxAge 635 ms superseded 729 seqErrors 0 buffered 0 reconnects 2 interpDelay 160 underruns 1202 maxFrozen 0 reconciles 35 horizonHolds 100 busyMuted 0
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] shot-46-options-audio
+[Net] drain 14 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 217 jitter 61 outliers 0 frames/s in 22.0 out 24.7 bytes/s in 1851 out 470 maxDrain 14 maxAge 610 ms superseded 745 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 1209 maxFrozen 0 reconciles 35 horizonHolds 101 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Autoplay] shot-47-options-accessibility
+[Net] drain 14 frames superseded 0 in 0.4 ms
+[Net] state Connected srtt 185 jitter 50 outliers 0 frames/s in 22.0 out 24.4 bytes/s in 1850 out 466 maxDrain 14 maxAge 593 ms superseded 748 seqErrors 0 buffered 0 reconnects 2 interpDelay 190 underruns 1236 maxFrozen 0 reconciles 35 horizonHolds 101 busyMuted 0
+[Quality] draws over budget zone nexus avg 387 budget 150
+[Quality] fps zone nexus avg 22.5 p95 81.2 ms worst 665.2 ms min 1.5 fps frames 676 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 387 max 415 setpass 60 batches 343 casters 0 anim posed 0.0 skipped 0.0 eval 2.56 ms anim changes/s 2.0 midfade cuts 2 cpu 25.9 ms render 15.3 ms gpu 4.8 ms below 30 fps
+[Net] snapshot starved True
+[Net] drain 38 frames superseded 0 in 0.7 ms
+[Net] state Connected srtt 180 jitter 22 outliers 0 frames/s in 22.1 out 25.1 bytes/s in 1871 out 479 maxDrain 38 maxAge 1793 ms superseded 750 seqErrors 0 buffered 101 reconnects 2 interpDelay 180 underruns 1237 maxFrozen 0 reconciles 35 horizonHolds 102 busyMuted 0
+[Net] snapshot starved False
+[Autoplay] shot-48-options-language
+[Net] drain 5 frames superseded 0 in 0.1 ms
+[Net] state Connected srtt 159 jitter 27 outliers 0 frames/s in 21.6 out 25.3 bytes/s in 1820 out 485 maxDrain 17 maxAge 705 ms superseded 753 seqErrors 0 buffered 0 reconnects 2 interpDelay 190 underruns 1295 maxFrozen 0 reconciles 35 horizonHolds 102 busyMuted 0
+[Autoplay] shot-49-options-game
+[Net] drain 14 frames superseded 6 in 0.2 ms
+[Net] state Connected srtt 160 jitter 14 outliers 0 frames/s in 21.7 out 26.8 bytes/s in 1830 out 514 maxDrain 14 maxAge 619 ms superseded 761 seqErrors 0 buffered 20 reconnects 2 interpDelay 190 underruns 1328 maxFrozen 0 reconciles 35 horizonHolds 102 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Quality] draws over budget zone nexus avg 404 budget 150
+[Quality] fps zone nexus avg 23.0 p95 71.0 ms worst 1833.4 ms min 0.5 fps frames 691 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 404 max 447 setpass 59 batches 342 casters 0 anim posed 0.0 skipped 0.0 eval 2.61 ms anim changes/s 2.4 midfade cuts 8 cpu 27.2 ms render 13.1 ms gpu 2.8 ms below 30 fps
+[Autoplay] shot-50-options-help
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Net] state Connected srtt 179 jitter 35 outliers 0 frames/s in 21.6 out 26.2 bytes/s in 1810 out 501 maxDrain 14 maxAge 604 ms superseded 763 seqErrors 0 buffered 60 reconnects 2 interpDelay 190 underruns 1336 maxFrozen 0 reconciles 35 horizonHolds 102 busyMuted 0
+[Autoplay] step close
+[Net] drain 5 frames superseded 3 in 0.3 ms
+[Autoplay] step map
+[Net] state Connected srtt 221 jitter 129 outliers 0 frames/s in 20.8 out 26.1 bytes/s in 1744 out 500 maxDrain 5 maxAge 104 ms superseded 767 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 1348 maxFrozen 0 reconciles 35 horizonHolds 102 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Autoplay] shot-51-map
+[Net] state Connected srtt 177 jitter 32 outliers 0 frames/s in 21.6 out 23.6 bytes/s in 1828 out 450 maxDrain 14 maxAge 710 ms superseded 771 seqErrors 0 buffered 20 reconnects 2 interpDelay 200 underruns 1357 maxFrozen 0 reconciles 35 horizonHolds 102 busyMuted 0
+[Quality] draws over budget zone nexus avg 384 budget 150
+[Quality] fps zone nexus avg 23.1 p95 74.5 ms worst 749.6 ms min 1.3 fps frames 694 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 384 max 422 setpass 60 batches 339 casters 0 anim posed 0.0 skipped 0.0 eval 2.85 ms anim changes/s 2.8 midfade cuts 10 cpu 27.1 ms render 14.3 ms gpu 3.1 ms below 30 fps
+[Autoplay] step close
+[Autoplay] step dismiss
+[Net] state Connected srtt 172 jitter 20 outliers 0 frames/s in 22.3 out 25.7 bytes/s in 1875 out 492 maxDrain 3 maxAge 75 ms superseded 773 seqErrors 0 buffered 20 reconnects 2 interpDelay 180 underruns 1357 maxFrozen 0 reconciles 35 horizonHolds 102 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.9 ms
+[Autoplay] step travel:wueste
+Waypoint: list for route zone=6 status=Error code=1
+GameLoop: quest walk zone 2 cell (80,47) -> (161.00, 95.00) ok=True
+Waypoint: route walks to the shrine first (80,47) for zone 6
+GameLoop: quest walk end reason=arrived
+GameLoop: quest walk arrived at (161.00, 93.75)
+Waypoint: list for route zone=6 status=Ok code=-1
+Quest: waypoint route zone=6 index=2
+[Load] ready nav wueste parse 0.0 ms
+[Autoplay] step wait
+[Load] ready nav faulmoor parse 0.2 ms
+Waypoint: travel refused status=Error code=5 (zone still loading, route retries)
+[Load] ready nav frostgrab parse 0.1 ms
+[Load] ready nav aschenschlund parse 0.1 ms
+[Load] ready nav kristallschlund parse 0.1 ms
+[Net] drain 6 frames superseded 0 in 0.2 ms
+[Load] zone wueste files cached in 0 frames, 0 ms
+ZoneView: area mood none -> wueste/duenen in wueste
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+[Load] gear Ritter 12 items 22.3 ms
+[Load] gear Ritter 12 items 11.4 ms
+[Load] gear Ritter 12 items 18.5 ms
+[lift] template 17 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #AA915A gain 3.4 size 1.24 renderers 47 | body model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | tail1 model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[lift] template 13 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #C8B081 gain 2.2 size 0.97 renderers 23 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | torso model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[lift] template 6 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #D8442C gain 0.0 size 1.34 renderers 19 | spine model True accent False shader Shader Graphs/glTF-pbrMetallicRoughness supported True passes 6 emissiveFactor True _EmissionColor False kw [_EMISSIVE,_SURFACE_TYPE_TRANSPARENT,_DISABLE_SSR_TRANSPARENT,_ENABLE_FOG_ON_TRANSPARENT] block base RGBA(1.396, 1.396, 1.396, 1.000) emissive RGBA(0.180, 0.180, 0.180, 0.180) | head model True accent False shader Shader Graphs/glTF-pbrMetallicRoughness supported True passes 6 emissiveFactor True _EmissionColor False kw [_EMISSIVE,_SURFACE_TYPE_TRANSPARENT,_DISABLE_SSR_TRANSPARENT,_ENABLE_FOG_ON_TRANSPARENT] block base RGBA(1.396, 1.396, 1.396, 1.000) emissive RGBA(0.180, 0.180, 0.180, 0.180) | jaw model True accent False shader Shader Graphs/glTF-pbrMetallicRoughness supported True passes 6 emissiveFactor True _EmissionColor False kw [_EMISSIVE,_SURFACE_TYPE_TRANSPARENT,_DISABLE_SSR_TRANSPARENT,_ENABLE_FOG_ON_TRANSPARENT] block base RGBA(1.396, 1.396, 1.396, 1.000) emissive RGBA(0.180, 0.180, 0.180, 0.180) | shaders [Nyr/Lit, Shader Graphs/glTF-pbrMetallicRoughness, Nyr/Hero] dead slots 0
+[lift] template 10 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #6C6E73 gain 6.4 size 1.02 renderers 22 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | torso model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[lift] template 12 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #9DB77A gain 2.4 size 1.00 renderers 26 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[lift] template 15 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #AD8B55 gain 3.6 size 1.25 renderers 26 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness] dead slots 0
+[lift] template 75 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #AA915A gain 3.4 size 1.36 renderers 91 | body model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | Hull model True accent True shader Nyr/Lit supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Nyr/VFX] dead slots 0
+[Net] state Connected srtt 181 jitter 29 outliers 0 frames/s in 28.1 out 17.8 bytes/s in 2356 out 326 maxDrain 54 maxAge 2036 ms superseded 819 seqErrors 0 buffered 91 reconnects 2 interpDelay 120 underruns 1360 maxFrozen 0 reconciles 35 horizonHolds 103 busyMuted 0
+ZoneView: 181 trail cells, 0 leaf litter cells, 0 wet bank cells (wet 0) in art set 'wueste'.
+ZoneView: ground layers 3253/521/1337/0 cells, 0 crack and 0 soot decal cells in art set 'wueste'.
+[Net] snapshot starved True
+ZoneView: area mood wueste/duenen -> safe in wueste
+[Autoplay] step wait
+[Net] snapshot starved False
+ZoneView: 'Art/Models/Interactive/shrine_swiftness.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 24 scatter chunks cast no shadows (tier Low, Haenger-Plan H017)
+ZoneView: light bake 192x128 in wueste: 0 torch pools, 3 camp fire pools, 12 glow prop pools, 0 scattered glow pools, 0 lava rim pools, glow colour #CCAB74, torch light 2.55 glow light 1.28 (tier Low), 10 day fire pools of 6 m.
+ZoneView: 178 props, 417 scatter pieces in 24 chunk meshes, 128 chunk renderers; 70 materials off the zone shaders: ChampionAura0:Nyr/VFX, Ambient_HeatHaze:Nyr/VFX, Ambient_CampFlame:Nyr/VFX, Ambient_CampFlame:Nyr/VFX, Ambient_CampFlame:Nyr/VFX, Ambient_CampFlame:Nyr/VFX, Ambient_HeatHaze:Nyr/VFX, Ambient_CampFlame:Nyr/VFX.
+[Load] zone view build wueste tier Low: setup 6 ms artset 229 ms look 18 ms splat 30 ms shore 0 ms cells 15 ms cliffs 654 ms props 269 ms chunks 5 ms scatter 60 ms glints 2 ms light 4 ms finish 16 ms; prefetch 0/39 done after 63 ms; cliffs 1458 pieces 1655551 verts in 50 meshes
+[Load] zone wueste handler ZoneView.Build 1315 ms over 50 ms
+[Quality] zone load wueste 4061 ms (fetch 9 ms, build 4052 ms) memory 327 MB reserved 535 MB managed 110 MB over 3000 ms
+[Load] zone build stages wueste: <>c__DisplayClass365_0.<Awake>b__699 2 ms ZoneView.Build 1315 ms TrapWarnings.Build 2 ms AmbientLife.Build 41 ms TownCrowd.Build 19 ms FieldNpcView.Build 3 ms
+[Load] zone build frames wueste: 2664 ms in 13 frames between 19 handlers, longest 83 ms after ZoneView.Build
+[Load] steps files 3/3 handlers 19/19 thrown 0 hero 1/1 share 1.00
+[Load] ready nav ashen-wilds parse 0.1 ms
+[Load] ready nav sandgruft parse 0.1 ms
+[Load] ready nav burg-schwarzwacht parse 0.0 ms
+[Net] drain 7 frames superseded 0 in 0.4 ms
+[Autoplay] step wait
+[Autoplay] foe found True d 22.4 monsters 46 hero 13.0,63.0 move (0.00, 0.00) route False lv 30 hp 100%
+GameLoop: quest walk end reason=stick
+ZoneView: area mood safe -> none in wueste
+[Net] drain 4 frames superseded 0 in 1.3 ms
+[Autoplay] foe found True d 1.0 monsters 44 hero 10.5,89.3 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] state Connected srtt 166 jitter 23 outliers 0 frames/s in 25.3 out 17.3 bytes/s in 4419 out 339 maxDrain 19 maxAge 795 ms superseded 830 seqErrors 0 buffered 28 reconnects 2 interpDelay 120 underruns 1361 maxFrozen 46 reconciles 52 horizonHolds 104 busyMuted 0
+ZoneView: area mood none -> wueste/duenen in wueste
+[Net] drain 6 frames superseded 0 in 3.1 ms
+[Autoplay] foe found True d 1.5 monsters 35 hero 27.9,88.7 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] foe skipped at 40.5,102.1 (no way there)
+[Autoplay] foe found True d 14.1 monsters 36 hero 35.0,91.5 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] state Connected srtt 167 jitter 17 outliers 0 frames/s in 25.9 out 19.5 bytes/s in 3896 out 397 maxDrain 9 maxAge 136 ms superseded 832 seqErrors 0 buffered 20 reconnects 2 interpDelay 121 underruns 1362 maxFrozen 11 reconciles 71 horizonHolds 104 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.4 ms
+ZoneView: key 0.293 ambient eq 0.138,0.108,0.067 env ambient eq.g 1.298 actor ambient eq.g 0.467 fog 0.344,0.266,0.171 light scale 0.354 zone env 1.00 ambient weight 0.45 sun Sun elev 38.9 az 160 shadow 1.00
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] foe found True d 20.6 monsters 44 hero 48.8,106.7 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] drain 9 frames superseded 7 in 0.2 ms
+[Quality] draws over budget zone wueste avg 413 budget 150
+[Quality] fps zone wueste avg 15.2 p95 116.5 ms worst 2033.4 ms min 0.5 fps frames 456 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 413 max 673 setpass 45 batches 371 casters 0 anim posed 14.2 skipped 27.1 eval 3.58 ms anim changes/s 22.8 midfade cuts 88 cpu 47.1 ms render 15.7 ms gpu 3.7 ms after load below 30 fps
+[Net] state Connected srtt 185 jitter 40 outliers 0 frames/s in 24.0 out 22.3 bytes/s in 3801 out 452 maxDrain 11 maxAge 492 ms superseded 843 seqErrors 0 buffered 20 reconnects 2 interpDelay 190 underruns 1369 maxFrozen 40 reconciles 113 horizonHolds 104 busyMuted 0
+[Autoplay] foe found True d 1.9 monsters 36 hero 73.1,110.8 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] socket closed code 1001  phase Bound state Connected
+[Net] snapshot starved True
+[Net] reconnect tries 1 ok 1 gap 1466 ms
+[Net] bound ReconnectSucceeded gap 1466 ms keeps interpolation and prediction
+[Load] gear Ritter 12 items 14.5 ms
+[Load] gear Ritter 12 items 18.1 ms
+[Load] gear Ritter 12 items 21.4 ms
+[Load] gear Ritter 12 items 9.8 ms
+[Load] gear Ritter 12 items 8.6 ms
+[Load] gear Ritter 12 items 18.8 ms
+[Load] gear Ritter 12 items 8.7 ms
+[Load] gear Ritter 12 items 9.9 ms
+[Load] gear Ritter 12 items 8.8 ms
+[Net] connect open 1097 seed 1257 reply 1445 keyframe 1624 ms type RE
+[Net] snapshot starved False
+[Load] world entry 9 rpcs, last answer 639 ms
+[lift] template 20 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #8C6DA1 gain 5.2 size 1.03 renderers 40 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness, Nyr/VFX] dead slots 0
+[Net] drain 4 frames superseded 0 in 0.4 ms
+[lift] template 16 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #BF9F5E gain 2.7 size 0.96 renderers 52 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness, Nyr/VFX] dead slots 0
+[Autoplay] foe found True d 16.1 monsters 37 hero 89.3,94.2 move (0.00, 0.00) route False lv 30 hp 100%
+[lift] template 19 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #8B7F79 gain 4.5 size 1.00 renderers 33 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[Net] drain 4 frames superseded 0 in 0.4 ms
+[Net] state Connected srtt 240 jitter 80 outliers 0 frames/s in 21.8 out 20.4 bytes/s in 2649 out 419 maxDrain 35 maxAge 433 ms superseded 848 seqErrors 0 buffered 28 reconnects 3 interpDelay 300 underruns 1420 maxFrozen 48 reconciles 134 horizonHolds 107 busyMuted 0
+[Autoplay] foe found True d 1.9 monsters 48 hero 97.0,81.1 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] drain 4 frames superseded 2 in 0.5 ms
+ZoneView: camp fire sparks at 73,81 (hero passing)
+[Autoplay] foe found True d 2.2 monsters 49 hero 75.0,80.7 move (0.00, 0.00) route False lv 30 hp 100%
+ZoneView: camp fire at (73, 81) burns low, the camp is cleared
+[Autoplay] step dismiss
+[Net] state Connected srtt 204 jitter 30 outliers 0 frames/s in 23.3 out 22.5 bytes/s in 3475 out 457 maxDrain 8 maxAge 342 ms superseded 852 seqErrors 0 buffered 29 reconnects 3 interpDelay 280 underruns 1442 maxFrozen 50 reconciles 165 horizonHolds 107 busyMuted 0
+[Autoplay] foe found True d 8.0 monsters 30 hero 54.6,67.8 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[lift] template 68 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #8C6DA1 gain 5.2 size 1.00 renderers 23 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness] dead slots 0
+[Autoplay] foe found True d 8.2 monsters 42 hero 46.8,52.8 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] drain 4 frames superseded 0 in 2.2 ms
+[Quality] draws over budget zone wueste avg 352 budget 150
+[Quality] fps zone wueste avg 19.1 p95 83.4 ms worst 1638.4 ms min 0.6 fps frames 573 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 352 max 537 setpass 45 batches 308 casters 0 anim posed 13.8 skipped 25.6 eval 3.22 ms anim changes/s 20.3 midfade cuts 101 cpu 37.8 ms render 12.3 ms gpu 2.0 ms below 30 fps
+[Net] state Connected srtt 215 jitter 51 outliers 0 frames/s in 23.3 out 18.6 bytes/s in 3847 out 403 maxDrain 40 maxAge 1595 ms superseded 854 seqErrors 0 buffered 28 reconnects 3 interpDelay 200 underruns 1525 maxFrozen 48 reconciles 199 horizonHolds 108 busyMuted 0
+[Autoplay] foe found True d 16.7 monsters 53 hero 56.8,38.7 move (0.00, 0.00) route False lv 30 hp 100%
+[lift] template 21 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #715E3F gain 8.4 size 1.34 renderers 87 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Nyr/VFX] dead slots 0
+[Net] drain 4 frames superseded 0 in 0.4 ms
+[Autoplay] foe found True d 3.2 monsters 49 hero 43.1,15.2 move (0.00, 0.00) route False lv 30 hp 100%
+[Load] music mu_pk_explore_desert long clips loaded 13
+[Autoplay] fight-1 hit foe 68 hp 97% d 1.6 m hit<400ms True own True
+[Autoplay] shot-52-fight-1
+[Net] drain 21 frames superseded 0 in 3.0 ms
+[Net] state Connected srtt 220 jitter 64 outliers 0 frames/s in 21.9 out 16.8 bytes/s in 3844 out 328 maxDrain 21 maxAge 937 ms superseded 862 seqErrors 0 buffered 20 reconnects 3 interpDelay 200 underruns 1582 maxFrozen 52 reconciles 209 horizonHolds 109 busyMuted 0
+[Net] drain 4 frames superseded 0 in 1.1 ms
+[Load] music - long clips loaded 12
+[Net] state Connected srtt 184 jitter 19 outliers 0 frames/s in 24.3 out 23.3 bytes/s in 4319 out 511 maxDrain 5 maxAge 128 ms superseded 865 seqErrors 0 buffered 20 reconnects 3 interpDelay 180 underruns 1583 maxFrozen 6 reconciles 212 horizonHolds 109 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Autoplay] foe found True d 17.9 monsters 40 hero 37.1,14.3 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] foe skipped at 25.1,27.6 (no way there)
+[Load] music mu_pk_event_theme long clips loaded 10
+ZoneView: area mood wueste/duenen -> none in wueste
+[Autoplay] foe found True d 16.6 monsters 26 hero 19.2,27.7 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Quality] draws over budget zone wueste avg 335 budget 150
+[Quality] fps zone wueste avg 18.4 p95 100.2 ms worst 981.7 ms min 1.0 fps frames 552 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 335 max 520 setpass 48 batches 287 casters 0 anim posed 13.5 skipped 26.6 eval 3.25 ms anim changes/s 21.7 midfade cuts 73 cpu 35.6 ms render 14.3 ms gpu 5.5 ms below 30 fps
+[Net] state Connected srtt 205 jitter 74 outliers 0 frames/s in 23.0 out 24.4 bytes/s in 2864 out 516 maxDrain 4 maxAge 100 ms superseded 867 seqErrors 0 buffered 20 reconnects 3 interpDelay 200 underruns 1590 maxFrozen 14 reconciles 239 horizonHolds 109 busyMuted 0
+[Autoplay] foe found True d 2.9 monsters 14 hero 6.9,9.3 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] step dismiss
+[Net] snapshot starved True
+[Net] snapshot starved False
+ZoneView: area mood none -> wueste/duenen in wueste
+[Autoplay] foe found True d 42.7 monsters 3 hero 32.4,12.9 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] state Connected srtt 180 jitter 19 outliers 0 frames/s in 22.7 out 22.6 bytes/s in 2196 out 441 maxDrain 9 maxAge 127 ms superseded 870 seqErrors 0 buffered 20 reconnects 3 interpDelay 200 underruns 1737 maxFrozen 17 reconciles 255 horizonHolds 109 busyMuted 0
+[Autoplay] foe found True d 9.3 monsters 24 hero 66.9,10.7 move (0.00, 0.00) route False lv 30 hp 100%
+[lift] template 81 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #FFC83C gain 0.0 size 1.15 renderers 88 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness, Nyr/VFX] dead slots 0
+[Autoplay] foe found True d 3.2 monsters 34 hero 84.7,9.8 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] drain 4 frames superseded 0 in 0.4 ms
+ZoneView: fragment fl_frag_wu_1 burst at 87,21
+[Net] state Connected srtt 169 jitter 15 outliers 0 frames/s in 24.9 out 23.8 bytes/s in 3262 out 495 maxDrain 5 maxAge 78 ms superseded 872 seqErrors 0 buffered 20 reconnects 3 interpDelay 190 underruns 1814 maxFrozen 34 reconciles 300 horizonHolds 109 busyMuted 0
+[Autoplay] foe found True d 13.0 monsters 35 hero 85.9,27.1 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] drain 6 frames superseded 0 in 0.7 ms
+[Autoplay] foe found True d 8.4 monsters 60 hero 75.9,43.1 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] fight-2 hit foe 16 hp 25% d 1.7 m hit<400ms True own True
+[Autoplay] shot-53-fight-2
+[Quality] draws over budget zone wueste avg 337 budget 150
+[Quality] fps zone wueste avg 20.4 p95 82.4 ms worst 765.0 ms min 1.3 fps frames 612 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 337 max 808 setpass 47 batches 295 casters 0 anim posed 9.9 skipped 17.5 eval 2.71 ms anim changes/s 16.2 midfade cuts 98 cpu 34.3 ms render 12.7 ms gpu 2.4 ms below 30 fps
+[Net] state Connected srtt 167 jitter 16 outliers 0 frames/s in 23.5 out 23.1 bytes/s in 4152 out 457 maxDrain 21 maxAge 759 ms superseded 873 seqErrors 0 buffered 20 reconnects 3 interpDelay 170 underruns 1814 maxFrozen 4 reconciles 328 horizonHolds 109 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.2 ms
+[Autoplay] foe found True d 19.5 monsters 59 hero 76.1,48.1 move (0.00, 0.00) route False lv 30 hp 100%
+ZoneView: camp fire at (73, 81) flares up, the camp is back
+[Net] state Connected srtt 215 jitter 64 outliers 0 frames/s in 21.2 out 26.1 bytes/s in 4309 out 503 maxDrain 4 maxAge 100 ms superseded 875 seqErrors 0 buffered 20 reconnects 3 interpDelay 200 underruns 1829 maxFrozen 58 reconciles 331 horizonHolds 109 busyMuted 0
+[Autoplay] foe found True d 1.6 monsters 68 hero 74.5,77.5 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] drain 4 frames superseded 1 in 2.0 ms
+ZoneView: camp fire sparks at 73,81 (hero passing)
+ZoneView: camp fire at (73, 81) burns low, the camp is cleared
+[Autoplay] foe found True d 1.8 monsters 54 hero 93.8,79.8 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] snapshot starved True
+[Net] drain 11 frames superseded 0 in 0.5 ms
+[Autoplay] step dismiss
+[Net] snapshot starved False
+[Net] state Connected srtt 186 jitter 32 outliers 0 frames/s in 23.9 out 22.0 bytes/s in 4642 out 450 maxDrain 11 maxAge 469 ms superseded 877 seqErrors 0 buffered 0 reconnects 3 interpDelay 190 underruns 1894 maxFrozen 69 reconciles 374 horizonHolds 109 busyMuted 0
+[Load] music mu_pk_explore_desert long clips loaded 11
+[Autoplay] foe found True d 8.1 monsters 49 hero 98.5,61.1 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] fight-3 hit foe 19 hp 75% d 1.3 m hit<400ms True own True
+[Autoplay] shot-54-fight-3
+ZoneView: area mood wueste/duenen -> wueste/ruinen in wueste
+[Net] drain 4 frames superseded 0 in 0.4 ms
+[Load] music - long clips loaded 12
+[Quality] draws over budget zone wueste avg 338 budget 150
+[Quality] fps zone wueste avg 21.0 p95 87.7 ms worst 646.1 ms min 1.5 fps frames 632 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 338 max 536 setpass 40 batches 297 casters 0 anim posed 17.0 skipped 40.2 eval 3.55 ms anim changes/s 24.0 midfade cuts 87 cpu 32.1 ms render 12.2 ms gpu 3.3 ms below 30 fps
+[Net] state Connected srtt 176 jitter 14 outliers 0 frames/s in 23.7 out 21.9 bytes/s in 3451 out 454 maxDrain 14 maxAge 637 ms superseded 880 seqErrors 0 buffered 20 reconnects 3 interpDelay 200 underruns 1925 maxFrozen 47 reconciles 391 horizonHolds 109 busyMuted 0
+[Load] music mu_pk_event_theme long clips loaded 10
+[Autoplay] foe found True d 15.6 monsters 41 hero 101.3,57.2 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] drain 4 frames superseded 0 in 3.1 ms
+[Autoplay] foe found True d 15.9 monsters 51 hero 120.6,54.2 move (0.00, 0.00) route False lv 30 hp 100%
+[lift] template 76 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #AD8B55 gain 3.6 size 1.20 renderers 48 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness, Nyr/VFX] dead slots 0
+[lift] template 18 flash 0.18 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #D2B782 gain 2.0 size 1.00 renderers 25 | seg_1 model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | seg_2 model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | seg_3 model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[Net] drain 6 frames superseded 2 in 0.2 ms
+[Net] state Connected srtt 166 jitter 12 outliers 0 frames/s in 23.7 out 22.3 bytes/s in 4010 out 450 maxDrain 6 maxAge 181 ms superseded 884 seqErrors 0 buffered 28 reconnects 3 interpDelay 190 underruns 2007 maxFrozen 46 reconciles 407 horizonHolds 109 busyMuted 0
+ZoneView: area mood wueste/ruinen -> wueste/duenen in wueste
+[Autoplay] foe found True d 22.1 monsters 51 hero 136.3,57.9 move (0.00, 0.00) route False lv 30 hp 100%
+ZoneView: area mood wueste/duenen -> wueste/ruinen in wueste
+[Autoplay] step dismiss
+[Autoplay] foe found True d 3.2 monsters 43 hero 134.9,30.3 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] drain 6 frames superseded 0 in 24.8 ms
+[Autoplay] fight-4 hit foe 20 hp 2% d 1.6 m hit<400ms True own True
+[Autoplay] shot-55-fight-4
+[Net] state Connected srtt 178 jitter 24 outliers 0 frames/s in 24.5 out 22.1 bytes/s in 3143 out 477 maxDrain 17 maxAge 595 ms superseded 887 seqErrors 0 buffered 20 reconnects 3 interpDelay 180 underruns 2008 maxFrozen 17 reconciles 439 horizonHolds 109 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Autoplay] foe found True d 19.3 monsters 45 hero 135.0,27.8 move (0.00, 0.00) route False lv 30 hp 100%
+[Quality] draws over budget zone wueste avg 295 budget 150
+[Quality] fps zone wueste avg 21.4 p95 83.3 ms worst 622.5 ms min 1.6 fps frames 643 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 295 max 556 setpass 41 batches 257 casters 0 anim posed 13.5 skipped 32.3 eval 3.09 ms anim changes/s 19.0 midfade cuts 82 cpu 32.8 ms render 11.9 ms gpu 2.0 ms below 30 fps
+[Autoplay] shot-56-chat-age
+[Net] drain 12 frames superseded 0 in 0.3 ms
+[Net] state Connected srtt 171 jitter 26 outliers 0 frames/s in 21.2 out 25.7 bytes/s in 2803 out 492 maxDrain 12 maxAge 537 ms superseded 890 seqErrors 0 buffered 20 reconnects 3 interpDelay 190 underruns 2077 maxFrozen 45 reconciles 439 horizonHolds 109 busyMuted 0
+[Autoplay] foe found True d 19.3 monsters 45 hero 135.0,27.8 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] age OK
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Autoplay] shot-57-chat-reminder
+[Net] state Connected srtt 187 jitter 35 outliers 0 frames/s in 21.2 out 24.0 bytes/s in 2752 out 457 maxDrain 15 maxAge 695 ms superseded 892 seqErrors 0 buffered 91 reconnects 3 interpDelay 200 underruns 2105 maxFrozen 45 reconciles 439 horizonHolds 109 busyMuted 0
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Autoplay] foe found True d 19.3 monsters 45 hero 135.0,27.8 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] age no sheet
+[Net] state Connected srtt 171 jitter 27 outliers 0 frames/s in 21.6 out 28.4 bytes/s in 3285 out 546 maxDrain 4 maxAge 104 ms superseded 894 seqErrors 0 buffered 50 reconnects 3 interpDelay 200 underruns 2125 maxFrozen 45 reconciles 439 horizonHolds 109 busyMuted 0
+[Autoplay] shot-58-chat
+[Net] drain 15 frames superseded 0 in 1.6 ms
+[Quality] draws over budget zone wueste avg 233 budget 150
+[Quality] fps zone wueste avg 23.6 p95 78.8 ms worst 833.3 ms min 1.2 fps frames 708 cap 30 scale 0.70 shadows 0 vfx 0.30 draws avg 233 max 245 setpass 36 batches 181 casters 0 anim posed 11.3 skipped 33.8 eval 2.63 ms anim changes/s 11.3 midfade cuts 15 cpu 27.9 ms render 10.9 ms gpu 3.0 ms below 30 fps
+[Autoplay] foe found True d 19.3 monsters 46 hero 135.0,27.8 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] done
