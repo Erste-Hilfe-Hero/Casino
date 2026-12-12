@@ -1,0 +1,133 @@
+[Epochfall] boot 1.2.3 IPhonePlayer 2868x1320 gfx Metal
+[Boot] engine up at 0.1 s
+[Boot] start account 3 ms
+[Boot] start settings 5 ms
+[Boot] start net 19 ms
+[ui] ios panel screen 2868x1320
+[Epochfall] account loaded, tala 350, owned 0
+[Boot] first frame at 0.1 s
+[Boot] skin reset 0 ms
+[Boot] skin panel 34 ms
+[Boot] gui part backdrop+bar 2258 ms (first frame, no text): GUI.color 0 ms, white texture 0 ms, first draw 2257 ms, two more draws 0 ms
+[Boot] slow frame 1: 2363 ms, steps skin reset,skin panel 34 ms, outside them 2329 ms (first GUI frame)
+[Boot] slow frame 1 phases: update rest 1 ms, render+gui 2292 ms (BootGui 2258 ms in 2 calls), end of frame to this tick 35 ms, unscaled dt 0 ms, frame 2
+[Boot] skin plates 15 ms
+[Boot] skin buttons 17 ms
+[Boot] gui part frame 2: bar 0 ms, skin 0 ms, style 0 ms, first plain glyph 1042 ms, title text 6 ms, small text 4 ms
+[Boot] slow frame 2: 1437 ms, steps skin plates,skin buttons 31 ms, outside them 1405 ms
+[Boot] slow frame 2 phases: update rest 0 ms, render+gui 1053 ms (BootGui 1052 ms in 2 calls), end of frame to this tick 348 ms, unscaled dt 3903 ms, frame 3
+[Boot] skin tabs 23 ms
+[Boot] skin fields 13 ms
+[Boot] slow frame 3: 114 ms, steps skin tabs,skin fields 35 ms, outside them 79 ms
+[Boot] slow frame 3 phases: update rest 2 ms, render+gui 12 ms (BootGui 9 ms in 2 calls), end of frame to this tick 56 ms, unscaled dt 123 ms, frame 4
+[Boot] skin bars 4 ms
+[Boot] skin portraits 14 ms
+[Boot] skin badges 3 ms
+[Boot] skin orbs 23 ms
+[Boot] skin misc 5 ms
+[Boot] skin hud 3 ms
+[Boot] skin ready 0 ms
+[Boot] title sky 87 ms
+[Boot] slow frame 6: 100 ms, steps skin hud,skin ready,title sky 90 ms, outside them 10 ms
+[Boot] slow frame 6 phases: update rest 0 ms, render+gui 2 ms (BootGui 2 ms in 2 calls), end of frame to this tick 7 ms, unscaled dt 100 ms, frame 7
+[Boot] title far 5 ms
+[Boot] title near 2 ms
+[Boot] title logo 150 ms
+[Boot] slow frame 7: 168 ms, steps title far,title near,title logo 156 ms, outside them 11 ms
+[Boot] slow frame 7 phases: update rest 0 ms, render+gui 2 ms (BootGui 1 ms in 2 calls), end of frame to this tick 9 ms, unscaled dt 167 ms, frame 8
+[Boot] title heroes 3 ms
+[Boot] 8 frames, slowest 2363 ms
+[Boot] ready at 4.4 s: generators 0.40 s over 4.3 s, texture cache 0 hits, 46 built
+[Autoplay] boot ready at 4.4 s
+[Epochfall] boot time 4.5 s (title ready)
+[Store] connecting, 8 products
+[Boot] store 114 ms, after the title
+[Autoplay] shot-01-title
+[Store] products fetched
+[Autoplay] shot-02-create
+[Epochfall] start slot 0 Malaya cls 0 zone z1
+[Story] open intro beats 3 return Play
+[Autoplay] shot-03-intro
+[Story] skip intro, 1 queued stay
+[Story] close intro
+[Story] open enter_z1 beats 1 return Play
+[Autoplay] tour dialog enter_z1 beat 0 keefe
+[Autoplay] shot-04-dialog
+[Story] skip enter_z1
+[Story] close enter_z1
+[Autoplay] shot-05-world
+[Story] open shrine_first beats 1 return Shrine
+[Story] skip shrine_first
+[Story] close shrine_first
+[Autoplay] shot-06-shrine
+[Autoplay] shot-07-forge
+[Autoplay] shot-08-hero
+[Autoplay] shot-09-summon
+[Autoplay] shot-10-shop
+[Autoplay] tour boss start
+[Story] open card_z1 beats 1 return Play
+[Story] skip card_z1, 1 queued stay
+[Story] close card_z1
+[Story] open boss_z1 beats 4 return Play
+[Story] skip boss_z1
+[Story] close boss_z1
+[Autoplay] tour boss Snare phase 2
+[Autoplay] shot-11-boss
+[Autoplay] tour hero level 7
+[Story] open enter_z2 beats 4 return Play
+[Story] skip enter_z2
+[Story] close enter_z2
+[Autoplay] tour landmark salakot at 31 zone z2
+[Autoplay] shot-12-zone2
+[Autoplay] tour map goal Gate
+[Autoplay] tour map rooms 13 zone z2
+[Autoplay] shot-13-map
+[Autoplay] shot-14-recap
+[Autoplay] shot-15-underground
+[Autoplay] tour combat start
+[Story] open card_z1 beats 1 return Play
+[Story] skip card_z1
+[Story] close card_z1
+[Autoplay] tour combat combo 4 numbers 1 crits 9 boss Slam phase 1
+[Autoplay] shot-16-combat
+[Autoplay] tour hero level 12
+[Story] open enter_z3 beats 4 return Play
+[Story] skip enter_z3
+[Story] close enter_z3
+[Autoplay] tour landmark ribs at 60 zone z3
+[Autoplay] shot-17-zone3
+[Autoplay] tour 18-boss2 start
+[Story] open card_z2 beats 1 return Play
+[Story] skip card_z2, 1 queued stay
+[Story] close card_z2
+[Story] open boss_z2 beats 3 return Play
+[Story] skip boss_z2
+[Story] close boss_z2
+[Autoplay] tour 18-boss2 boss Manananggal Drone Queen Spout phase 2 wind 0.80 after 5 s
+[Autoplay] shot-18-boss2
+[Autoplay] tour 19-boss3 start
+[Story] open card_z3 beats 1 return Play
+[Story] skip card_z3, 1 queued stay
+[Story] close card_z3
+[Story] open boss_z3 beats 3 return Play
+[Story] skip boss_z3
+[Story] close boss_z3
+[Autoplay] tour 19-boss3 boss Bakunawa of the Old Moon Volley phase 2 wind 0.80 after 5 s
+[Autoplay] shot-19-boss3
+[Autoplay] tour enemies start, 3 foes
+[Autoplay] tour enemies alive 3 combo 3 after 1.2 s
+[Autoplay] shot-20-enemies
+[Autoplay] shot-21-settings
+[Autoplay] shot-22-buttons
+[Autoplay] tour blade start, 2 foes, class 0
+[Autoplay] tour blade step 2 combo 11 after 1.6 s
+[Autoplay] shot-23-blade
+[Autoplay] tour miniboss Sigbin-X Prime at 75, hero at 67, move POUNCE
+[Autoplay] shot-24-miniboss
+[Autoplay] tour counter kapre cue True hero at 48
+[Autoplay] shot-25-counter
+[Autoplay] tour branch room Sunken Grove
+[Autoplay] shot-26-branch
+[Autoplay] tour shaft at x 128 rows 30..46, hero feet row 38
+[Autoplay] shot-27-shaft
+[Autoplay] done
