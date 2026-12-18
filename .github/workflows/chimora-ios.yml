@@ -51,7 +51,7 @@ jobs:
             echo "waiting for the tunnel name ($i)"; sleep 10
           done
           [ -n "$IP" ] || { echo "the tunnel name never resolved"; exit 1; }
-          echo "RESOLVE=$H:443:$IP" >> "$GITHUB_ENV"
+          RESOLVE="$H:443:$IP"; echo "RESOLVE=$RESOLVE" >> "$GITHUB_ENV"
           sudo dscacheutil -flushcache 2>/dev/null || true; sudo killall -HUP mDNSResponder 2>/dev/null || true
           # the OIDC token lives about 5 minutes, so take a fresh one after the wait
           TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
