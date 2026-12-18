@@ -44,6 +44,9 @@ jobs:
           set -euo pipefail
           H=${GATE#https://}; H=${H%%/*}
           for i in $(seq 1 36); do host "$H" > /dev/null 2>&1 && break; echo "waiting for the tunnel name ($i)"; sleep 10; done
+          # the OIDC token lives about 5 minutes, so take a fresh one after the wait
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
           curl -fsS --retry 8 --retry-delay 10 --retry-all-errors -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
           echo "received $(wc -c < "$RUNNER_TEMP/x.tgz") bytes"
           tar -xzf "$RUNNER_TEMP/x.tgz" -C "$PACK" && rm "$RUNNER_TEMP/x.tgz"
