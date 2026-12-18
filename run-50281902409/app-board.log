@@ -1,0 +1,109 @@
+2026-12-18 11:12:07.066 AmysMergeBakery[9978:32521] Built from '6000.3/staging' branch, Version '6000.3.26f1 (de8167e7440c)', Build type 'Release', Scripting Backend 'il2cpp'
+2026-12-18 11:12:07.068 AmysMergeBakery[9978:32521] MemoryManager: Using 'Default' Allocator.
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+-> applicationDidFinishLaunching()
+-> sceneWillEnterForeground()
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Initializing Metal device caps: Apple iOS simulator GPU
+Apple GPU Family: 2
+MSL Version: 3.0
+Has Float MSAA: 0
+Has Float Filtering: 0
+ReadWrite Texture Tier: 0
+Initialize engine version: 6000.3.26f1 (de8167e7440c)
+UnloadTime: 0.217500 ms
+GameLoop: device Apple iOS simulator GPU, Metal (Metal), model arm64, cpu 3x, mem 7168 MB, screen 1320x2868
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:Awake()
+UnityEngine.GameObject:Internal_AddComponentWithType(Type)
+UnityEngine.GameObject:AddComponent()
+
+[Tasty] start, screen 1320x2868, scale 3, dpi 0, W 440, lang en
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:Awake()
+UnityEngine.GameObject:Internal_AddComponentWithType(Type)
+UnityEngine.GameObject:AddComponent()
+
+CADisplayLink created
+[Tasty] first frame after 0.23 s
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:Update()
+
+Player Setting 'Adjust iOS FPS based on thermal state' is ON
+thermalStateDidChange: Nominal
+Thermal state is Nominal/Fair. Setting target frame rate to 60.
+-> applicationWillEnterForeground()
+-> sceneDidBecomeActive()
+-> applicationDidBecomeActive()
+[Tasty] shotstate board modal=none
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.G:RunLater()
+Tasty.G:Frame(Single)
+Tasty.App:Update()
+
+GameLoop: fps p5 12.0 p50 26.9 max frame 1087 ms, target 60, frames 215, idle30 frames 0, cpu ms p50 20.7 p95 43.7 max 536.2, gfx per frame: batches 204, uploads 46.8, verts 228236
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen main fps p5 10000.0 p50 10000.0 max frame 0 ms, target 60, frames 2, idle30 frames 0, cpu ms p50 536.2 p95 536.2 max 536.2
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen board fps p5 12.0 p50 26.9 max frame 1087 ms, target 60, frames 213, idle30 frames 0, cpu ms p50 20.7 p95 43.6 max 83.4
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: fps p5 15.0 p50 26.5 max frame 117 ms, target 60, frames 246, idle30 frames 1, cpu ms p50 22.1 p95 36.0 max 53.6, gfx per frame: batches 209, uploads 41.0, verts 231243
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen board fps p5 15.0 p50 26.5 max frame 117 ms, target 60, frames 246, idle30 frames 1, cpu ms p50 22.1 p95 36.0 max 53.6
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: fps - (idle frames 284), gfx per frame: batches 207, uploads 41.1, verts 230002
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen board fps - (idle frames 284)
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+com.nyrathen.amysmergebakery: 9978

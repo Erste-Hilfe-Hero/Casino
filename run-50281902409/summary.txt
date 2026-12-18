@@ -1,0 +1,22 @@
+casino run 50281902409
+app AmysMergeBakery.app com.nyrathen.amysmergebakery 1.0.1 (135)
+device iPhone_18_Pro_Max 8032D466-0CD8-413E-84DF-4E303703E126 iOS-27-2
+boot rc=0
+bootstatus rc=0
+scene intro first content after about 15 s
+scene intro process alive (pid ?)
+scene intro: 127 log lines, '[Tasty] start' lines: 1
+scene board first content after about 15 s
+scene board process alive (pid ?)
+scene board: 108 log lines, '[Tasty] start' lines: 1
+scene shop first content after about 15 s
+scene shop process alive (pid ?)
+scene shop: 88 log lines, '[Tasty] start' lines: 1
+video walkthrough.mp4 13413378 bytes
+content intro.png colours=542 top=6.8%
+content board.png colours=851 top=10.4%
+content shop.png colours=454 top=31.3%
+scene differs intro vs board diff=63.7 (-tishot ignored if equal)
+scene differs intro vs shop diff=65.5 (-tishot ignored if equal)
+scene differs board vs shop diff=48.6 (-tishot ignored if equal)
+RESULT OK
