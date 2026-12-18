@@ -43,11 +43,20 @@ jobs:
         run: |
           set -euo pipefail
           H=${GATE#https://}; H=${H%%/*}
-          for i in $(seq 1 36); do host "$H" > /dev/null 2>&1 && break; echo "waiting for the tunnel name ($i)"; sleep 10; done
+          # ask a public resolver directly: the mac's own resolver caches the early "no such name"
+          IP=""
+          for i in $(seq 1 60); do
+            IP=$(dig +short @1.1.1.1 "$H" A | grep -E '^[0-9.]+$' | head -n1 || true)
+            [ -n "$IP" ] && break
+            echo "waiting for the tunnel name ($i)"; sleep 10
+          done
+          [ -n "$IP" ] || { echo "the tunnel name never resolved"; exit 1; }
+          echo "RESOLVE=$H:443:$IP" >> "$GITHUB_ENV"
+          sudo dscacheutil -flushcache 2>/dev/null || true; sudo killall -HUP mDNSResponder 2>/dev/null || true
           # the OIDC token lives about 5 minutes, so take a fresh one after the wait
           TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
           echo "::add-mask::$TOKEN"
-          curl -fsS --retry 8 --retry-delay 10 --retry-all-errors -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
+          curl -fsS --resolve "$RESOLVE" --retry 8 --retry-delay 10 --retry-all-errors -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
           echo "received $(wc -c < "$RUNNER_TEMP/x.tgz") bytes"
           tar -xzf "$RUNNER_TEMP/x.tgz" -C "$PACK" && rm "$RUNNER_TEMP/x.tgz"
           test -d "$PACK/xcode" && test -f "$PACK/MIN_IOS"
@@ -107,9 +116,9 @@ jobs:
           split -b 90m -d -a 3 app.tar.gz part-
           i=0
           for f in part-*; do
-            curl -fsS --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary "@$f" "$GATE/part/$i" > /dev/null
+            curl -fsS ${RESOLVE:+--resolve "$RESOLVE"} --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary "@$f" "$GATE/part/$i" > /dev/null
             i=$((i+1))
           done
           SUM=$(shasum -a 256 app.tar.gz | cut -d' ' -f1)
-          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$i/$SUM"
+          curl -fsS ${RESOLVE:+--resolve "$RESOLVE"} --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$i/$SUM"
           echo "sent $i parts"
