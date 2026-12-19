@@ -1,5 +1,5 @@
 # Step Crown iOS Simulator start check + App Store screenshots. Free macOS minutes of this public repo (Xcode 27.2, label xcode-27);
-# no game code and no secret lives here. The simulator Xcode project comes from the Step Crown build host (gate URL in sc-sim.txt,
+# no game code and no secret lives here. The simulator Xcode project comes from the Step Crown build host (gate URL in stc-sim.txt,
 # OIDC-checked). The app (STEPCROWN_TOUR build) plays the first minutes by itself and logs "[Autoplay] shot-NAME"; each line
 # becomes a screenshot on a 6.9" iPhone and a 13" iPad simulator. Without autoplay lines it still takes timed start shots.
 # PNGs + filtered app log are pushed to branch stepcrown-sim-out/<run>.
@@ -7,7 +7,7 @@ name: Step Crown simulator check
 on:
   push:
     branches: [nyrathen-ios-ci]
-    paths: [sc-sim.txt]
+    paths: [stc-sim.txt]
 permissions:
   contents: write
   id-token: write
@@ -25,8 +25,8 @@ jobs:
       - name: Token and gate
         run: |
           set -euo pipefail
-          GATE=$(head -n1 sc-sim.txt | tr -d '[:space:]')
-          case "$GATE" in https://*) ;; *) echo "sc-sim.txt must hold the https gate URL"; exit 1;; esac
+          GATE=$(head -n1 stc-sim.txt | tr -d '[:space:]')
+          case "$GATE" in https://*) ;; *) echo "stc-sim.txt must hold the https gate URL"; exit 1;; esac
           TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=nyrathen-ios-gate" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
           echo "::add-mask::$TOKEN"
           { echo "GATE=$GATE"; echo "TOKEN=$TOKEN"; } >> "$GITHUB_ENV"
@@ -133,8 +133,8 @@ jobs:
             echo "crash reports: $(ls "$D/crash" | wc -l)"
             xcrun simctl shutdown "$UDID" || true
           }
-          # optional line 2 of sc-sim.txt: the device tags to capture (default both), e.g. "ipad13" to redo one device
-          DEVS=$(sed -n 2p "$GITHUB_WORKSPACE/sc-sim.txt" | tr -d '\r'); DEVS=${DEVS:-iphone69}
+          # optional line 2 of stc-sim.txt: the device tags to capture (default both), e.g. "ipad13" to redo one device
+          DEVS=$(sed -n 2p "$GITHUB_WORKSPACE/stc-sim.txt" | tr -d '\r'); DEVS=${DEVS:-iphone69}
           case " $DEVS " in *" iphone69 "*) run_device iphone69 1320 2868 "iPhone 18 Pro Max" "iPhone 17 Pro Max" "iPhone 16 Pro Max" "iPhone Air";; esac
           case " $DEVS " in *" ipad13 "*) run_device ipad13 2752 2064 "iPad Pro 13-inch" "iPad Pro (12.9-inch)" "iPad Air 13-inch";; esac
           find "$OUTD" -type f | sort
