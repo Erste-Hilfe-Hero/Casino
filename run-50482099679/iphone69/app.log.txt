@@ -1,0 +1,167 @@
+[Epochfall] boot 1.2.5 IPhonePlayer 2868x1320 gfx Metal
+[Boot] engine up at 0.1 s
+[Boot] start account 6 ms
+[Boot] start settings 10 ms
+[Boot] start net 33 ms
+[Boot] warm | Hidden/Internal-GUITextureClip find 3 ms, pass 2591 ms | Hidden/Internal-GUITexture find 1 ms, pass 143 ms | Hidden/Internal-GUITextureClipText find 0 ms, pass 150 ms | Hidden/Internal-GUIRoundedRect find 1 ms, pass 146 ms | pixel face 173 glyphs, no font warm-up
+[Boot] start warm 3041 ms
+[ui] ios panel screen 2868x1320
+[Epochfall] account loaded, tala 350, owned 0
+[Boot] first frame at 3.2 s
+[Boot] skin reset 0 ms
+[Boot] skin panel 21 ms
+[Boot] skin plates 9 ms
+[Boot] gui part backdrop+bar 1 ms (first frame, no text): GUI.color 0 ms, white texture 0 ms, first draw 1 ms, two more draws 0 ms
+[Boot] slow frame 1: 136 ms, steps skin reset,skin panel,skin plates 30 ms, outside them 106 ms (first GUI frame)
+[Boot] slow frame 1 phases: update rest 1 ms, render+gui 45 ms (BootGui 4 ms in 2 calls), end of frame to this tick 60 ms, unscaled dt 0 ms, frame 2
+[Boot] skin buttons 17 ms
+[Boot] skin tabs 9 ms
+[Boot] skin fields 10 ms
+[Boot] slow frame 2: 830 ms, steps skin buttons,skin tabs,skin fields 35 ms, outside them 795 ms
+[Boot] slow frame 2 phases: update rest 0 ms, render+gui 20 ms (BootGui 19 ms in 2 calls), end of frame to this tick 756 ms, unscaled dt 4162 ms, frame 3
+[Boot] skin bars 4 ms
+[Boot] skin portraits 38 ms
+[Boot] skin badges 3 ms
+[Boot] skin orbs 8 ms
+[Boot] skin misc 3 ms
+[Boot] skin hud 6 ms
+[Boot] skin ready 0 ms
+[Boot] title sky 66 ms
+[Boot] slow frame 4: 110 ms, steps skin badges,skin orbs,skin misc,skin hud,skin ready,title sky 85 ms, outside them 25 ms
+[Boot] slow frame 4 phases: update rest 0 ms, render+gui 1 ms (BootGui 0 ms in 2 calls), end of frame to this tick 19 ms, unscaled dt 110 ms, frame 5
+[Boot] title far 4 ms
+[Boot] title near 3 ms
+[Boot] title logo 146 ms
+[Boot] slow frame 6: 167 ms, steps title logo 146 ms, outside them 21 ms
+[Boot] slow frame 6 phases: update rest 0 ms, render+gui 1 ms (BootGui 0 ms in 2 calls), end of frame to this tick 20 ms, unscaled dt 167 ms, frame 7
+[Boot] title heroes 6 ms
+[Boot] 7 frames, slowest 830 ms
+[Boot] ready at 4.6 s: generators 0.35 s over 1.4 s, texture cache 0 hits, 46 built
+[Autoplay] boot ready at 4.6 s
+[Epochfall] boot time 4.6 s (title ready)
+[Store] connecting, 8 products
+[Boot] store 131 ms, after the title
+[Autoplay] shot-01-title
+[Store] products fetched
+[Autoplay] shot-02-create
+[Epochfall] start slot 0 Malaya cls 1 zone z1
+[Story] open intro beats 3 return Play
+[Autoplay] shot-03-intro
+[Story] skip intro, 1 queued stay
+[Story] close intro
+[Story] caption enter_z1
+[Autoplay] tour dialog none
+[Autoplay] shot-04-dialog
+[Autoplay] shot-05-world
+[Autoplay] store shot store-02-world 2868x1320 RGB
+[Story] open shrine_first beats 1 return Shrine
+[Story] skip shrine_first
+[Story] close shrine_first
+[Autoplay] shot-06-shrine
+[Autoplay] shot-07-forge
+[Autoplay] shot-08-hero
+[Autoplay] shot-09-summon
+[Autoplay] shot-10-shop
+[Autoplay] tour boss start
+[Story] open card_z1 beats 1 return Play
+[Story] skip card_z1, 1 queued stay
+[Story] close card_z1
+[Story] open boss_z1 beats 4 return Play
+[Story] skip boss_z1
+[Story] close boss_z1
+[Autoplay] tour boss Snare phase 2
+[Autoplay] tour 11-boss boss head at 53, bar bottom 48 (clear), view height 264
+[Autoplay] shot-11-boss
+[Autoplay] store shot store-03-boss 2868x1320 RGB
+[Autoplay] tour hero level 7 suit tier 1
+[Story] open enter_z2 beats 4 return Play
+[Story] skip enter_z2
+[Story] close enter_z2
+[Autoplay] tour landmark salakot at 31 zone z2
+[Autoplay] shot-12-zone2
+[Autoplay] tour map goal Gate
+[Autoplay] tour map rooms 13 zone z2
+[Autoplay] shot-13-map
+[Autoplay] shot-14-recap
+[Autoplay] shot-15-underground
+[Autoplay] tour combat start
+[Story] open card_z1 beats 1 return Play
+[Story] skip card_z1
+[Story] close card_z1
+[Autoplay] tour combat combo 12 numbers 0 crits 76 boss Summon phase 2
+[Autoplay] shot-16-combat
+[Autoplay] store shot store-01-combat 2868x1320 RGB
+[Autoplay] tour hero level 12 suit tier 2
+[Story] open enter_z3 beats 4 return Play
+[Story] skip enter_z3
+[Story] close enter_z3
+[Autoplay] tour landmark ribs at 26 zone z3
+[Autoplay] shot-17-zone3
+[Autoplay] tour 18-boss2 start
+[Story] open card_z2 beats 1 return Play
+[Story] skip card_z2, 1 queued stay
+[Story] close card_z2
+[Story] open boss_z2 beats 3 return Play
+[Story] skip boss_z2
+[Story] close boss_z2
+[Autoplay] tour 18-boss2 boss Manananggal Drone Queen Spout phase 2 wind 0.80 after 5 s
+[Autoplay] tour 18-boss2 boss head at 112, bar bottom 48 (clear), view height 264
+[Autoplay] shot-18-boss2
+[Autoplay] tour 19-boss3 start
+[Story] open card_z3 beats 1 return Play
+[Story] skip card_z3, 1 queued stay
+[Story] close card_z3
+[Story] open boss_z3 beats 3 return Play
+[Story] skip boss_z3
+[Story] close boss_z3
+[Autoplay] tour 19-boss3 boss Bakunawa of the Old Moon Volley phase 2 wind 0.80 after 5 s
+[Autoplay] tour 19-boss3 boss head at 111, bar bottom 48 (clear), view height 264
+[Autoplay] shot-19-boss3
+[Autoplay] tour enemies start, 3 foes
+[Autoplay] tour enemies alive 1 combo 0 after 20.0 s
+[Autoplay] shot-20-enemies
+[Autoplay] shot-21-settings
+[Autoplay] shot-22-buttons
+[Autoplay] tour blade start, 2 foes, class 0
+[Autoplay] tour blade step 2 combo 11 after 1.6 s
+[Autoplay] shot-23-blade
+[Autoplay] tour miniboss Sigbin-X Prime at 75, hero at 67, move POUNCE
+[Autoplay] shot-24-miniboss
+[Autoplay] tour counter kapre cue True hero at 48
+[Autoplay] shot-25-counter
+[Autoplay] tour branch room Sunken Grove
+[Autoplay] shot-26-branch
+[Autoplay] tour shaft at x 128 rows 30..46, hero feet row 38
+[Autoplay] shot-27-shaft
+[Autoplay] tour hall z1 room Old Station Yard hero x 94 feet row 76 ground row 76 suit tier 3
+[Autoplay] shot-28-hall
+[Autoplay] tour hall z3 room Scale Flats hero x 82 feet row 50 ground row 50 suit tier 3
+[Autoplay] shot-29-hall3
+[Autoplay] tour goal far Gate: Time gate: go to Ice age (10,000 BC) | Follow the arrow to the time gate
+[Autoplay] shot-30-goal
+[Autoplay] tour goal near Gate: Time gate: go to Ice age (10,000 BC) | Stand at the time gate and tap SHRINE, then travel
+[Autoplay] shot-31-goal-gate
+[Autoplay] shot-32-map-goal
+[Autoplay] tour miniboss z2 Collared Amomongo Prime, move SPIT, loop DIVE,SPIT,GEYSER
+[Autoplay] shot-33-miniboss2
+[Autoplay] tour miniboss z3 Bantay Hound Prime, move SWEEP, loop VOLLEY,SWEEP,POUNCE
+[Autoplay] shot-34-miniboss3
+[Autoplay] tour swarm Neon Mites state 1 wind 0.23
+[Autoplay] shot-35-swarm
+[Autoplay] shot-36-timeline
+[Autoplay] shot-37-forge-icons
+[Autoplay] tour turn brake: turn 0.223/0.24 face 1 to -1 vx 75 view height 264
+[Autoplay] shot-38-turn-brake
+[Autoplay] tour turn pivot: turn 0.107/0.24 frame 1 face -1
+[Autoplay] shot-39-turn-pivot
+[Autoplay] tour muzzle: fire cd 0.143 shots 3 face -1
+[Autoplay] shot-40-muzzle
+[Autoplay] tour landing: speed 321 recover 0.00 shake 0.0
+[Autoplay] shot-41-landing
+[Autoplay] tour 42-jump-rise: vy -290 ground False heroY 1089 cam (863, -1085, -10)
+[Autoplay] shot-42-jump-rise
+[Autoplay] tour 43-jump-apex: vy -39 ground False heroY 1034 cam (1002, -1085, -10)
+[Autoplay] shot-43-jump-apex
+[Autoplay] tour 44-jump-fall: vy 206 ground False heroY 1057 cam (1040, -1085, -10)
+[Autoplay] shot-44-jump-fall
+[Autoplay] done
