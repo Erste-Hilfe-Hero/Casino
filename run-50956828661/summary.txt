@@ -1,0 +1,35 @@
+casino run 50956828661
+app TwoattheTable.app com.nyrathen.twotable 2.2.0 (390)
+device iPhone_18_Pro_Max 8032D466-0CD8-413E-84DF-4E303703E126 iOS-27-2
+boot rc=0
+bootstatus rc=0
+scene menu first content after about 15 s
+scene menu process alive (pid ?)
+scene menu: 118 log lines, '[TT] start' lines: 1
+scene chess first content after about 15 s
+scene chess process alive (pid ?)
+scene chess: 172 log lines, '[TT] start' lines: 1
+scene okey first content after about 15 s
+scene okey process alive (pid ?)
+scene okey: 117 log lines, '[TT] start' lines: 1
+scene werewolf first content after about 15 s
+scene werewolf process alive (pid ?)
+scene werewolf: 172 log lines, '[TT] start' lines: 1
+scene mafia first content after about 15 s
+scene mafia process alive (pid ?)
+scene mafia: 172 log lines, '[TT] start' lines: 1
+video walkthrough.mp4 30222160 bytes
+ipad device iPad_Pro_13-inch_(M5) 85A84C82-EE92-4D03-9047-DA9CD73E095D
+ipad bootstatus rc=0
+ipad installed 03:07:29
+ipad launch menu rc=0 03:10:50
+ipad scene menu content after about 15 s
+ipad launch chess rc=0 03:11:52
+ipad scene chess content after about 15 s
+content menu.png colours=611 top=6.2%
+content chess.png colours=151 top=31.0%
+content okey.png colours=289 top=23.6%
+scene differs menu vs chess diff=60.1 (-ttdemo ignored if equal)
+scene differs menu vs okey diff=55.2 (-ttdemo ignored if equal)
+scene differs chess vs okey diff=41.4 (-ttdemo ignored if equal)
+RESULT OK
