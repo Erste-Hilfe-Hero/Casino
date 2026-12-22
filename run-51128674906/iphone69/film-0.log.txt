@@ -1,0 +1,695 @@
+[Quality] tier start chosen 2 detected 2 here False effective High
+[Quality] thermal source ios
+[ui] CJK fallback fonts 5 for en, first KR
+[ui] ios panel by height 412 dp model iPhone18,2 dpi 460 screen 2868x1320
+[render] CharacterPreview target msaa 4 pipeline Nyrathen-URP tier lowDetail False
+[preview] companion backdrop shader Sprites/Default
+[preview] companion backdrop shader Sprites/Default
+[Boot] awake 6266 ms, since start 26851 ms
+[Boot] awake slowest strings and ui panel 1231 ms, vfx components 798 ms, windows: loot feed to class uids 769 ms, hero gear 756 ms, perf and late ui 372 ms, vfx runtime 315 ms, net, input, settings, live content 303 ms, instancing 280 ms, vfx and screens 249 ms, zone view and loop 223 ms; engine before Awake 20585 ms (managed 1044 ms, assemblies 1153 ms, splash 1465 ms, scene load from 20542 ms)
+[Life] Boot -> Login session Idle at 27782 ms
+[Boot] first frame 7264 ms after awake, since start 27849 ms
+[Load] music mu_pk_menu_theme long clips loaded 0
+[Quality] shadow diet 4 effect and life casters off (4 this run)
+[Quality] menu cap 30
+[ui] safe area l 186 t 0 r 186 b 60 px cutouts 1 dpi 460 orientation LandscapeLeft
+[Autoplay] login
+[Life] sleep system state Login idle 27 s
+HudArc: w 895 h 412 n 6 scale 1.00 pivot 780,334 R 142 button 50 passed True touch True attack 76 (18.4%) skill 50 (12.1%) ult 56 (13.6%) dodge 48 (11.7%) potion 44 (10.7%) potion at 814,196
+HudArc cover 11.7%
+[Boot] character preview bodies warm in 5209 ms wall (after the first frame)
+[Autoplay] trailer step sign-in t=39.4
+[Life] Login -> CharacterList session Idle at 41492 ms
+CharacterPreview: key light on
+[Load] gear Magier 11 items 119.8 ms
+[preview] look sun Sun on True i 1.00 c RGBA(1.000, 1.000, 1.000, 1.000) toward-cam -0.58 key i 1.00 toward-cam 0.65 fill 0.30 rim 0.45 directional on 4 ambient Skybox sky RGBA(0.212, 0.227, 0.259, 1.000) x 1.00 nyrAmbSky RGBA(0.000, 0.000, 0.000, 0.000) cam (1.84, -498.05, 1.32) fov 39 target 512x1024
+[preview] facing yaw 8 toward-cam 0.91 turn 0
+[preview] mat hips palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.51, 0.85, 0.46)
+[preview] mat spine palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.28, 0.21, 0.20)
+[preview] mat chest palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.53, 0.47, 0.40)
+[preview] mat neck skin shader Nyr/Hero tex none base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.00 low - layer 0 bounds (0.09, 0.11, 0.10)
+[preview] mat head skin shader Nyr/Hero tex none base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.00 low - layer 0 bounds (0.26, 0.61, 0.40)
+[preview] mat Gear:Art/Models/ArmorMatched/helm/witch_hat palette shader Nyr/Hero tex palette_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.59, 0.28, 0.59)
+[preview] mat head_mesh_1 palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.09, 0.01, 0.02)
+[preview] mat upperarm_L palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.12, 0.30, 0.12)
+[preview] mat forearm_L palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.20, 0.26, 0.20)
+[preview] mat hand_L skin shader Nyr/Hero tex none base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.00 low - layer 0 bounds (0.08, 0.11, 0.06)
+[preview] mat potion palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.00, 0.00, 0.00)
+[preview] mat fx_cast palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.00, 0.00, 0.00)
+[Load] music mu_pk_char_select long clips loaded 1
+[Autoplay] list
+[preview] studio CharacterPreview: main light Key i 1.00, sun Sun dimmed True, ambient sky RGBA(0.300, 0.310, 0.360, 1.000)
+[preview] after pose root 0.91 hips 0.91 chest 0.84 head 0.89
+[Quality] prop merge Art/Models/Remains/zombie_remains: 6 part draws -> 6
+[Quality] prop merge Art/Models/Remains/skeleton_bone_pile: 4 part draws -> 4
+[Quality] prop merge Art/Models/Remains/ash_pile: 5 part draws -> 5
+[Quality] prop merge Art/Models/Remains/golem_rubble: 4 part draws -> 4
+[Quality] prop merge Art/Models/Remains/broken_weapon: 4 part draws -> 4
+[Quality] prop merge Art/Models/Remains/ectoplasm_puddle: 3 part draws -> 3
+[Quality] prop merge Art/Models/Remains/spider_carcass: 5 part draws -> 5
+[Quality] prop merge Art/Models/ProjectilesStuck/arrow_stuck_shallow: 8 part draws -> 8
+[Quality] prop merge Art/Models/ProjectilesStuck/ice_shard_stuck: 3 part draws -> 3
+[Quality] prop merge Art/Models/ProjectilesStuck/bone_shard_stuck: 3 part draws -> 3
+[Quality] prop merge Art/Models/ProjectilesStuck/javelin_stuck: 7 part draws -> 7
+[Quality] prop merge Art/Models/ProjectilesStuck/crystal_shard_stuck: 3 part draws -> 3
+[Boot] vfx warm 337 items after the first frame in 99 frames, worst slice 294 ms, 18720 ms wall
+[Autoplay] choose hero 0 of 3
+[Life] CharacterList -> Loading session Idle at 47789 ms
+CharacterPreview: key light off
+[Life] sleep never state Loading idle 48 s
+[Quality] cap restored 60 state Loading
+[Load] world camera off behind the loading screen at 50510 ms
+[Net] bound Connected gap 0 ms resync
+[Load] zone nexus files cached in 0 frames, 11 ms
+ZoneView: key 0.318 ambient eq 0.146,0.135,0.117 env ambient eq.g 1.624 actor ambient eq.g 0.546 fog 0.229,0.263,0.304 light scale 0.354 zone env 1.00 ambient weight 0.55 mood fog 4.8-25.2 m key x1.6 figure x1.00 sun Sun elev 42.5 az 174 shadow 1.00
+HudArc cover 12.5%
+[Net] connect open 2574 seed 2723 reply 3061 keyframe 3061 ms type NEW
+HudArc: w 895 h 412 n 8 scale 1.00 pivot 780,334 R 142 button 50 passed True touch True attack 76 (18.4%) skill 50 (12.1%) ult 56 (13.6%) dodge 48 (11.7%) potion 44 (10.7%) potion at 814,196
+[Net] drain 37 frames superseded 1 in 3474.0 ms
+[Net] state Connected srtt 0 jitter 0 outliers 0 frames/s in 3.0 out 3.0 bytes/s in 86 out 42 maxDrain 37 maxAge 151 ms superseded 1 seqErrors 0 buffered 0 reconnects 0 interpDelay 100 underruns 0 maxFrozen 0 reconciles 0 horizonHolds 0 busyMuted 0 moved 0 over 0.3 m 0 maxCorr 0.00 m teleports 0 big by cause n0 h0 k0 l0 s0 m0 p0
+[Load] music mu_pk_event_theme long clips loaded 1
+[Load] world entry 36 rpcs, last answer 3808 ms
+ZoneView: key 0.698 ambient eq 0.379,0.362,0.344 env ambient eq.g 1.538 actor ambient eq.g 0.547 fog 0.196,0.233,0.277 light scale 1.000 zone env 1.00 ambient weight 0.52 mood fog 4.4-23.9 m key x1.6 figure x1.00 sun Sun elev 42.1 az 169 shadow 0.93
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+[Load] ready nav ashen-wilds parse 0.1 ms
+[Net] snapshot starved True
+ZoneView: key 0.604 ambient eq 0.361,0.352,0.354 env ambient eq.g 1.498 actor ambient eq.g 0.547 fog 0.194,0.232,0.277 light scale 1.000 zone env 1.00 ambient weight 0.51 mood fog 4.3-23.4 m key x1.6 figure x1.00 sun Sun elev 41.9 az 167 shadow 0.89
+[Load] ready nav gruft parse 0.0 ms
+[Net] snapshot starved False
+ZoneView: key 0.539 ambient eq 0.348,0.346,0.363 env ambient eq.g 1.470 actor ambient eq.g 0.547 fog 0.192,0.231,0.277 light scale 1.000 zone env 1.00 ambient weight 0.50 mood fog 4.2-23.0 m key x1.6 figure x1.00 sun Sun elev 41.7 az 166 shadow 0.87
+ZoneView: 7 trail cells, 0 leaf litter cells, 108 wet bank cells (wet 1) in art set 'nexus'.
+ZoneView: ground layers 264/3415/2192/467 cells, 190 crack and 0 soot decal cells in art set 'nexus'.
+[Load] ready nav gezeitenhoehle parse 0.1 ms
+ZoneView: 0 flowing water cells in art set 'nexus'.
+[Load] ready nav versunkene-kanaele parse 0.0 ms
+[Net] drain 8 frames superseded 1 in 0.5 ms
+ZoneView: key 0.488 ambient eq 0.337,0.341,0.372 env ambient eq.g 1.449 actor ambient eq.g 0.548 fog 0.191,0.230,0.277 light scale 1.000 zone env 1.00 ambient weight 0.49 mood fog 4.1-22.6 m key x1.6 figure x1.00 sun Sun elev 41.6 az 164 shadow 0.85
+ZoneView: banner cloth of 'Art/Models/Props/banner_pole.obj' sways (Optik D16).
+[Load] ready nav sandgruft parse 0.1 ms
+[Load] ready nav burg-schwarzwacht parse 0.0 ms
+[Load] ready nav eisgruft parse 0.1 ms
+ZoneView: key 0.433 ambient eq 0.324,0.335,0.384 env ambient eq.g 1.426 actor ambient eq.g 0.548 fog 0.190,0.229,0.277 light scale 1.000 zone env 1.00 ambient weight 0.48 mood fog 4.0-22.3 m key x1.6 figure x1.00 sun Sun elev 41.5 az 163 shadow 0.83
+[Load] ready nav glutgruft parse 0.1 ms
+[Load] ready nav quiekgruft parse 0.0 ms
+ZoneView: 30 scatter chunks cast shadows (tier High, Haenger-Plan H017)
+ZoneView: light bake 192x160 in nexus: 14 torch pools, 0 camp fire pools, 3 glow prop pools, 1 scattered glow pools, 0 lava rim pools, glow colour #FF8A3A, torch light 1.53 glow light 0.77 (tier High), 0 day fire pools of 4 m.
+ZoneView: 35 props, 541 scatter pieces in 30 chunk meshes, 120 chunk renderers; 30 materials off the zone shaders: Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Fountain:Nyr/VFX.
+[Load] zone view build nexus tier High: setup 41 ms artset 68 ms look 83 ms splat 62 ms shore 4 ms cells 33 ms cliffs 94 ms props 371 ms chunks 7 ms scatter 44 ms glints 11 ms light 15 ms finish 17 ms; prefetch 94/94 done after 4092 ms (waited 0 frames); cliffs 688 pieces 446214 verts in 23 meshes, 0 hidden faces as quads (cam yaw 40, lod3 False)
+[Load] zone nexus handler ZoneView.Build 872 ms over 50 ms
+ZoneView: key 0.381 ambient eq 0.311,0.330,0.398 env ambient eq.g 1.404 actor ambient eq.g 0.549 fog 0.189,0.228,0.277 light scale 1.000 zone env 1.00 ambient weight 0.47 mood fog 3.9-22.0 m key x1.6 figure x1.00 sun Sun elev 41.4 az 162 shadow 0.81
+[Quality] rigid merge np_amir: 17 part draws -> 1 (1 figures, 17 -> 1 this run)
+[Quality] rigid merge np_elma: 13 part draws -> 1 (2 figures, 30 -> 2 this run)
+[Quality] rigid merge np_farida: 25 part draws -> 5 (3 figures, 55 -> 7 this run)
+[Load] zone nexus handler CityView.Build 440 ms over 50 ms
+[Life] horse at cell 77,43 (node 84,46, 4 hero seats kept 4 cells clear)
+[Load] zone nexus handler AmbientLife.Build 159 ms over 50 ms
+ZoneView: key 0.325 ambient eq 0.295,0.325,0.417 env ambient eq.g 1.381 actor ambient eq.g 0.549 fog 0.187,0.228,0.276 light scale 1.000 zone env 1.00 ambient weight 0.46 mood fog 3.8-21.6 m key x1.6 figure x1.00 sun Sun elev 41.3 az 161 shadow 0.79
+[Quality] rigid merge Town_Citizen: 25 part draws -> 6 (20 figures, 364 -> 41 this run)
+[Quality] rigid merge Town_Citizen: 25 part draws -> 6 (40 figures, 786 -> 116 this run)
+[Quality] rigid merge Town_Citizen: 25 part draws -> 6 (60 figures, 1183 -> 186 this run)
+[Load] zone nexus handler TownCrowd.Build 540 ms over 50 ms
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Quality] zone load nexus 7391 ms (fetch 28 ms, build 7363 ms) memory 282 MB reserved 432 MB managed 67 MB over 3000 ms
+[Load] zone build stages nexus: <>c__DisplayClass460_0.<Awake>b__7 2 ms <>c__DisplayClass460_29.<Awake>b__559 1 ms ZoneView.Build 872 ms CityView.Build 440 ms AmbientLife.Build 159 ms WorldMomentsView.<Start>b__47_0 7 ms TownCrowd.Build 540 ms
+[Load] zone build frames nexus: 5332 ms in 16 frames between 19 handlers, longest 311 ms after CityView.Build
+[Load] zone build frame timing nexus: 16 frames avg cpu 407 ms render 8 ms gpu 9 ms, worst cpu 3757 ms gpu 110 ms
+[Load] steps files 3/3 handlers 19/19 thrown 0 hero 1/1 share 1.00
+[Load] unload skipped reserved 432 MB under 60% of 2200 MB (High)
+[Load] world ready nexus: zone built 0 ms before, ms=58584
+[Life] Loading -> InWorld session Connected at 58584 ms
+[Load] world camera on at 58640 ms
+[Quality] shadow diet 393 effect and life casters off (397 this run)
+[Autoplay] world
+[Load] ready nav ashen-wilds parse 0.1 ms
+[Load] ready nav gruft parse 0.0 ms
+[Load] ready nav gezeitenhoehle parse 0.0 ms
+ZoneView: key 0.267 ambient eq 0.277,0.320,0.442 env ambient eq.g 1.358 actor ambient eq.g 0.550 fog 0.186,0.227,0.276 light scale 1.000 zone env 1.00 ambient weight 0.46 mood fog 3.7-21.3 m key x1.6 figure x1.00 sun Sun elev 41.2 az 159 shadow 0.77
+[Load] ready nav versunkene-kanaele parse 0.1 ms
+[Load] ready nav sandgruft parse 0.0 ms
+[Load] ready nav burg-schwarzwacht parse 0.0 ms
+[Load] ready nav eisgruft parse 0.0 ms
+[Quality] idle cap 30
+[Load] ready nav glutgruft parse 0.0 ms
+[Load] ready nav quiekgruft parse 0.0 ms
+[Net] state Connected srtt 1410 jitter 1671 outliers 0 frames/s in 30.9 out 21.4 bytes/s in 2232 out 385 maxDrain 95 maxAge 3746 ms superseded 15 seqErrors 0 buffered 20 reconnects 0 interpDelay 300 underruns 72 maxFrozen 1 reconciles 0 horizonHolds 2 busyMuted 0 moved 0 over 0.3 m 0 maxCorr 0.00 m teleports 0 big by cause n0 h0 k0 l0 s0 m0 p0
+[Autoplay] trailer step world t=64.7
+[Autoplay] trailer hooks loot True
+ZoneView: key 0.328 ambient eq 0.296,0.322,0.405 env ambient eq.g 1.368 actor ambient eq.g 0.549 fog 0.189,0.229,0.277 light scale 1.000 zone env 1.00 ambient weight 0.46 mood fog 3.8-21.7 m key x1.6 figure x1.00 sun Sun elev 40.8 az 159 shadow 0.79
+[Net] drain 5 frames superseded 2 in 0.1 ms
+ZoneView: key 0.381 ambient eq 0.309,0.325,0.384 env ambient eq.g 1.382 actor ambient eq.g 0.549 fog 0.191,0.230,0.278 light scale 1.000 zone env 1.00 ambient weight 0.47 mood fog 3.9-22.1 m key x1.6 figure x1.00 sun Sun elev 40.6 az 159 shadow 0.81
+ZoneView: key 0.437 ambient eq 0.321,0.329,0.367 env ambient eq.g 1.397 actor ambient eq.g 0.548 fog 0.193,0.232,0.279 light scale 1.000 zone env 1.00 ambient weight 0.47 mood fog 4.0-22.5 m key x1.6 figure x1.00 sun Sun elev 40.4 az 159 shadow 0.84
+[Autoplay] step dismiss
+ZoneView: key 0.529 ambient eq 0.339,0.335,0.345 env ambient eq.g 1.423 actor ambient eq.g 0.547 fog 0.197,0.235,0.279 light scale 1.000 zone env 1.00 ambient weight 0.48 mood fog 4.2-23.1 m key x1.6 figure x1.00 sun Sun elev 40.0 az 159 shadow 0.87
+ZoneView: key 0.583 ambient eq 0.348,0.338,0.335 env ambient eq.g 1.438 actor ambient eq.g 0.547 fog 0.199,0.236,0.280 light scale 1.000 zone env 1.00 ambient weight 0.49 mood fog 4.3-23.5 m key x1.6 figure x1.00 sun Sun elev 39.8 az 159 shadow 0.89
+ZoneView: key 0.635 ambient eq 0.357,0.342,0.327 env ambient eq.g 1.452 actor ambient eq.g 0.547 fog 0.201,0.238,0.281 light scale 1.000 zone env 1.00 ambient weight 0.49 mood fog 4.4-23.8 m key x1.6 figure x1.00 sun Sun elev 39.6 az 159 shadow 0.91
+[Quality] shadow diet 195 effect and life casters off (592 this run)
+ZoneView: key 0.686 ambient eq 0.364,0.345,0.321 env ambient eq.g 1.467 actor ambient eq.g 0.546 fog 0.203,0.239,0.281 light scale 1.000 zone env 1.00 ambient weight 0.50 mood fog 4.5-24.2 m key x1.6 figure x1.00 sun Sun elev 39.4 az 159 shadow 0.94
+ZoneView: key 0.738 ambient eq 0.372,0.349,0.315 env ambient eq.g 1.482 actor ambient eq.g 0.546 fog 0.206,0.241,0.282 light scale 1.000 zone env 1.00 ambient weight 0.50 mood fog 4.6-24.6 m key x1.6 figure x1.00 sun Sun elev 39.2 az 159 shadow 0.96
+[Autoplay] step dismiss
+ZoneView: key 0.788 ambient eq 0.378,0.352,0.311 env ambient eq.g 1.496 actor ambient eq.g 0.546 fog 0.208,0.242,0.282 light scale 1.000 zone env 1.00 ambient weight 0.51 mood fog 4.7-24.9 m key x1.6 figure x1.00 sun Sun elev 39.0 az 160 shadow 0.98
+[Autoplay] step dismiss
+[Autoplay] trailer step travel-aschenschlund t=70.7
+[Autoplay] step travel:aschenschlund
+Waypoint: list for route zone=9: not at a shrine yet (code 1), the route walks there first
+GameLoop: quest walk zone 2 cell (80,47) -> (161.00, 95.00) ok=True
+Waypoint: route walks to the shrine first (80,47) for zone 9
+[Autoplay] step dismiss
+GameLoop: quest walk end reason=arrived
+GameLoop: quest walk arrived at (161.00, 93.75)
+Waypoint: list for route zone=9 status=Ok code=-1
+Quest: waypoint route zone=9 index=5
+[Load] ready nav wueste parse 0.0 ms
+[Load] ready nav faulmoor parse 0.1 ms
+[Load] ready nav frostgrab parse 0.0 ms
+[Load] ready nav aschenschlund parse 0.0 ms
+Waypoint: travel to zone 9 waited 168 ms for its zone.ready (sent True)
+[Load] ready nav kristallschlund parse 0.1 ms
+[Net] drain 5 frames superseded 0 in 0.3 ms
+[Load] zone aschenschlund files cached in 0 frames, 0 ms
+ZoneView: area mood none -> aschenschlund/aschefeld in aschenschlund
+ZoneView: key 0.639 ambient eq 0.492,0.389,0.389 env ambient eq.g 1.738 actor ambient eq.g 0.521 fog 0.249,0.215,0.202 light scale 1.000 zone env 1.05 ambient weight 0.59 mood fog 4.3-22.2 m key x1.5 figure x1.50 sun Sun elev 38.9 az 160 shadow 0.99
+[Load] gear Magier 11 items 17.0 ms
+[Load] gear Magier 11 items 14.5 ms
+[Net] state Connected srtt 477 jitter 561 outliers 0 frames/s in 21.8 out 23.6 bytes/s in 1621 out 448 maxDrain 49 maxAge 243 ms superseded 20 seqErrors 0 buffered 31 reconnects 0 interpDelay 100 underruns 149 maxFrozen 1 reconciles 0 horizonHolds 2 busyMuted 0 moved 0 over 0.3 m 0 maxCorr 0.00 m teleports 0 big by cause n0 h0 k0 l0 s0 m0 p0
+[Quality] cap restored 60 state InWorld
+[lift] template 10 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #6C6E73 gain 0.0 size 1.01 renderers 24 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | torso model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[Quality] rigid merge Rig: 16 part draws -> 2 (80 figures, 1622 -> 273 this run)
+[lift] template 9 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #9AC6F5 gain 0.0 size 1.27 renderers 21 | spine model True accent False shader Shader Graphs/glTF-pbrMetallicRoughness supported True passes 6 emissiveFactor True _EmissionColor False kw [_EMISSIVE,_SURFACE_TYPE_TRANSPARENT,_DISABLE_SSR_TRANSPARENT,_ENABLE_FOG_ON_TRANSPARENT] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Shader Graphs/glTF-pbrMetallicRoughness supported True passes 6 emissiveFactor True _EmissionColor False kw [_EMISSIVE,_SURFACE_TYPE_TRANSPARENT,_DISABLE_SSR_TRANSPARENT,_ENABLE_FOG_ON_TRANSPARENT] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | jaw model True accent False shader Shader Graphs/glTF-pbrMetallicRoughness supported True passes 6 emissiveFactor True _EmissionColor False kw [_EMISSIVE,_SURFACE_TYPE_TRANSPARENT,_DISABLE_SSR_TRANSPARENT,_ENABLE_FOG_ON_TRANSPARENT] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Shader Graphs/glTF-pbrMetallicRoughness, Nyr/Hero] dead slots 0
+[lift] template 56 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #48372E gain 0.0 size 1.39 renderers 29 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[lift] template 55 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #61554C gain 0.0 size 1.29 renderers 32 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[Quality] rigid merge Rig: 21 part draws -> 2 (100 figures, 1994 -> 315 this run)
+[lift] template 6 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #D8442C gain 0.0 size 1.30 renderers 21 | spine model True accent False shader Shader Graphs/glTF-pbrMetallicRoughness supported True passes 6 emissiveFactor True _EmissionColor False kw [_EMISSIVE,_SURFACE_TYPE_TRANSPARENT,_DISABLE_SSR_TRANSPARENT,_ENABLE_FOG_ON_TRANSPARENT] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Shader Graphs/glTF-pbrMetallicRoughness supported True passes 6 emissiveFactor True _EmissionColor False kw [_EMISSIVE,_SURFACE_TYPE_TRANSPARENT,_DISABLE_SSR_TRANSPARENT,_ENABLE_FOG_ON_TRANSPARENT] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | jaw model True accent False shader Shader Graphs/glTF-pbrMetallicRoughness supported True passes 6 emissiveFactor True _EmissionColor False kw [_EMISSIVE,_SURFACE_TYPE_TRANSPARENT,_DISABLE_SSR_TRANSPARENT,_ENABLE_FOG_ON_TRANSPARENT] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Shader Graphs/glTF-pbrMetallicRoughness, Nyr/Hero] dead slots 0
+[lift] template 14 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #5F7A53 gain 0.0 size 0.98 renderers 25 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[lift] template 57 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #534A45 gain 0.0 size 1.00 renderers 25 | body model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | leg_FL_up model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | leg_FL_lo model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[Quality] rigid merge Rig: 24 part draws -> 2 (120 figures, 2393 -> 363 this run)
+[Quality] shadow diet 61 effect and life casters off (653 this run)
+ZoneView: area mood aschenschlund/aschefeld -> safe in aschenschlund
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+ZoneView: 127 trail cells, 0 leaf litter cells, 236 wet bank cells (wet 0) in art set 'aschenschlund'.
+ZoneView: ground layers 1389/311/2238/1198 cells, 230 crack and 7 soot decal cells in art set 'aschenschlund'.
+ZoneView: 0 flowing water cells in art set 'aschenschlund'.
+ZoneView: 'Art/Models/Interactive/shrine_power.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/shrine_protection.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/shrine_gold.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/buff_shrine.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 24 scatter chunks cast shadows (tier High, Haenger-Plan H017)
+ZoneView: light bake 192x128 in aschenschlund: 0 torch pools, 2 camp fire pools, 4 glow prop pools, 85 scattered glow pools, 70 lava rim pools, glow colour #FF9A2E, torch light 1.61 glow light 0.80 (tier High), 2 day fire pools of 4 m.
+ZoneView: 'Art/Models/Interactive/chest.glb' plays 2 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/gold_chest.glb' plays 2 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/legendary_chest.glb' plays 2 Mecanim clips through PropClips.
+ZoneView: 187 props, 1027 scatter pieces in 24 chunk meshes, 133 chunk renderers; 55 materials off the zone shaders: Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_CampFlame:Nyr/VFX, Ambient_Lantern:Nyr/VFX, Ambient_Lantern:Nyr/VFX.
+[Load] zone view build aschenschlund tier High: setup 1 ms artset 15 ms look 31 ms splat 38 ms shore 0 ms cells 62 ms cliffs 111 ms props 112 ms chunks 3 ms scatter 155 ms glints 17 ms light 3 ms finish 21 ms; prefetch 76/76 done after 2650 ms (waited 1 frames); cliffs 1816 pieces 490992 verts in 47 meshes, 1114 hidden faces as quads (cam yaw 40, lod3 False)
+[Load] zone aschenschlund handler ZoneView.Build 578 ms over 50 ms
+[Load] zone aschenschlund handler TrapWarnings.Build 50 ms over 50 ms
+[Quality] zone load aschenschlund 4053 ms (fetch 7 ms, build 4046 ms) memory 317 MB reserved 488 MB managed 75 MB over 3000 ms
+[Load] zone build stages aschenschlund: <>c__DisplayClass460_0.<Awake>b__717 2 ms ZoneView.Build 578 ms TrapWarnings.Build 50 ms AmbientLife.Build 44 ms TownCrowd.Build 20 ms FieldNpcView.Build 2 ms
+[Load] zone build frames aschenschlund: 3346 ms in 12 frames between 19 handlers, longest 76 ms after TownCrowd.Build
+[Load] zone build frame timing aschenschlund: 12 frames avg cpu 308 ms render 16 ms gpu 3 ms, worst cpu 2567 ms gpu 9 ms
+[Load] steps files 3/3 handlers 19/19 thrown 0 hero 1/1 share 1.00
+[Load] ready nav frostgrab parse 0.1 ms
+[Load] ready nav glutgruft parse 0.0 ms
+[Quality] shadow diet 89 effect and life casters off (742 this run)
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Autoplay] trailer step seek-boss t=79.8
+[Autoplay] foe found True d 16.3 monsters 48 hero 13.0,67.0 move (0.00, 0.00) route False lv 30 hp 100%
+GameLoop: quest walk end reason=stick
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Quality] first-fight hitch worst 350.0 ms over 5 frames zone aschenschlund cpu 27.1 ms gpu 6.4 ms
+[feel] ground kick sk_meteor shake=0.000 kick=0.08
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_blinzeln slot 4
+[Net] drain 7 frames superseded 0 in 19.3 ms
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 0.7 monsters 46 hero 13.1,82.5 move (0.00, 0.00) route False lv 30 hp 98%
+ZoneView: area mood safe -> none in aschenschlund
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Net] state Connected srtt 319 jitter 229 outliers 0 frames/s in 30.2 out 16.9 bytes/s in 5749 out 321 maxDrain 56 maxAge 2591 ms superseded 65 seqErrors 0 buffered 20 reconnects 0 interpDelay 300 underruns 208 maxFrozen 52 reconciles 27 horizonHolds 4 busyMuted 0 moved 17 over 0.3 m 13 maxCorr 2.50 m teleports 1 big by cause n0 h0 k0 l5 s0 m2 p6
+[Autoplay] roll out of a warning, 2 m
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] step dismiss
+[audio] top hit_flesh=11 hit_crit=5 hit_mass=5 hit_taken_cloth=4 pk_magic_fireball_impact=3 sfx_sk_funkenkette_impact=3 ui_error=3 anim_fireball_core_loop=2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] fight
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 4.7 monsters 46 hero 16.1,82.5 move (0.00, 0.00) route False lv 30 hp 94%
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Net] drain 5 frames superseded 0 in 0.5 ms
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[feel] ground kick sk_meteor shake=0.000 kick=0.08
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Quality] rigid merge Rig: 24 part draws -> 1 (140 figures, 2829 -> 396 this run)
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] foe found True d 3.6 monsters 63 hero 19.9,87.4 move (0.00, 0.00) route False lv 30 hp 94%
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] state Connected srtt 205 jitter 95 outliers 0 frames/s in 19.4 out 17.9 bytes/s in 4625 out 357 maxDrain 11 maxAge 212 ms superseded 69 seqErrors 0 buffered 20 reconnects 0 interpDelay 300 underruns 277 maxFrozen 66 reconciles 53 horizonHolds 4 busyMuted 0 moved 27 over 0.3 m 21 maxCorr 1.99 m teleports 1 big by cause n0 h0 k0 l2 s0 m3 p3
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Net] drain 4 frames superseded 0 in 2.3 ms
+[feel] sternenfall beat 0 shake=0.100 kick=0.00
+[Autoplay] trailer skill sk_sternenfall slot 7
+[feel] sternenfall beat 1 shake=0.100 kick=0.00
+[feel] sternenfall beat 2 shake=0.100 kick=0.00
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Quality] T3 demotion skipped (shots build stays High)
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] foe found True d 3.6 monsters 55 hero 19.9,87.4 move (0.00, 0.00) route False lv 30 hp 87%
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] trailer skill sk_meteor slot 6
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] step dismiss
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 4 frames superseded 0 in 1.1 ms
+[Autoplay] trailer skill sk_feuerball slot 5
+[feel] ground kick sk_meteor shake=0.000 kick=0.08
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Quality] draws over budget zone aschenschlund avg 557 budget 400
+[Quality] fps zone aschenschlund avg 13.8 p95 133.3 ms worst 2600.2 ms min 0.4 fps frames 414 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 557 max 740 setpass 88 batches 511 casters 204 anim posed 16.2 skipped 36.1 eval 3.39 ms anim changes/s 26.4 midfade cuts 98 cpu 47.6 ms render 17.4 ms gpu 1.9 ms after load below 30 fps
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 3.6 monsters 52 hero 19.9,87.4 move (0.00, 0.00) route False lv 30 hp 92%
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] state Connected srtt 244 jitter 119 outliers 0 frames/s in 21.7 out 20.3 bytes/s in 4927 out 412 maxDrain 10 maxAge 122 ms superseded 73 seqErrors 0 buffered 20 reconnects 0 interpDelay 200 underruns 303 maxFrozen 64 reconciles 70 horizonHolds 4 busyMuted 0 moved 27 over 0.3 m 21 maxCorr 0.00 m teleports 1 big by cause n0 h0 k0 l0 s0 m0 p0
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_feuerball slot 5
+[Quality] rigid merge Rig: 16 part draws -> 1 (160 figures, 3236 -> 428 this run)
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 4 frames superseded 0 in 2.6 ms
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 3.6 monsters 63 hero 19.9,87.4 move (0.00, 0.00) route False lv 30 hp 89%
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_frostnova slot 3
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] roll out of a warning, 2 m
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] foe found True d 1.5 monsters 68 hero 22.9,87.4 move (0.00, 0.00) route False lv 30 hp 83%
+[Autoplay] trailer skill sk_sternenfall slot 7
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Net] state Connected srtt 197 jitter 66 outliers 0 frames/s in 23.6 out 18.7 bytes/s in 5629 out 375 maxDrain 7 maxAge 119 ms superseded 77 seqErrors 0 buffered 20 reconnects 0 interpDelay 300 underruns 315 maxFrozen 64 reconciles 88 horizonHolds 4 busyMuted 0 moved 30 over 0.3 m 24 maxCorr 1.20 m teleports 1 big by cause n0 h0 k0 l0 s0 m3 p0
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 5 frames superseded 0 in 0.6 ms
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] step dismiss
+[Autoplay] trailer skill sk_funkenkette slot 2
+[audio] top hit_taken_cloth=4 hit_flesh=3 pk_magic_fireball_impact=3 sfx_sk_mo_hellhound_biss=3 anim_hellhound_attack=2 sfx_sk_funkenkette=2 sfx_sk_mo_fire_cultist_feuerbolzen=2 ui_error=2
+[Autoplay] trailer skill sk_sternenfall slot 7
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] trailer step fight t=119.9
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 1.5 monsters 64 hero 23.2,88.3 move (0.00, 0.00) route False lv 30 hp 71%
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[audio] top hit_flesh=6 sfx_sk_funkenkette_impact=4 anim_lightning_orb_loop=3 hit_mass=3 sfx_sk_funkenkette=3 ui_error=3 hit_crit=2 hit_taken_cloth=2
+[Net] drain 4 frames superseded 1 in 0.2 ms
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[feel] sternenfall beat 0 shake=0.100 kick=0.00
+[Autoplay] trailer skill sk_sternenfall slot 7
+[feel] sternenfall beat 1 shake=0.100 kick=0.00
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] trailer skill sk_sternenfall slot 7
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] foe found True d 1.5 monsters 61 hero 23.2,88.3 move (0.00, 0.00) route False lv 30 hp 71%
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] state Connected srtt 147 jitter 34 outliers 0 frames/s in 23.1 out 20.5 bytes/s in 4766 out 416 maxDrain 6 maxAge 75 ms superseded 79 seqErrors 0 buffered 20 reconnects 0 interpDelay 300 underruns 389 maxFrozen 68 reconciles 103 horizonHolds 4 busyMuted 0 moved 36 over 0.3 m 24 maxCorr 0.09 m teleports 1 big by cause n0 h0 k0 l0 s0 m0 p0
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] roll out of a warning, 2 m
+[Autoplay] trailer skill sk_sternenfall slot 7
+ZoneView: area mood none -> aschenschlund/aschefeld in aschenschlund
+[Net] drain 5 frames superseded 0 in 0.8 ms
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Quality] rigid merge Rig: 21 part draws -> 1 (180 figures, 3662 -> 451 this run)
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+ZoneView: area mood aschenschlund/aschefeld -> none in aschenschlund
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] foe found True d 6.8 monsters 62 hero 19.3,88.2 move (0.00, 0.00) route False lv 30 hp 76%
+[Autoplay] trailer skill sk_blinzeln slot 4
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_frostnova slot 3
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] step dismiss
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 8 frames superseded 0 in 2.5 ms
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_frostnova slot 3
+[Quality] shadow diet 70 effect and life casters off (861 this run)
+[Autoplay] trailer skill sk_feuerball slot 5
+[Quality] casters census zone aschenschlund: 91 visible casters; GameInstaller/World 65 GameInstaller/Zone 26
+[Quality] draws over budget zone aschenschlund avg 535 budget 400
+[Quality] draws census zone aschenschlund: 370 sub-mesh draws in 232 visible renderers, 54 with a property block, 7 skinned; GameInstaller/World 137/90 GameInstaller/Zone 116/30 GameInstaller/Services/Happening#camp 76/71 GameInstaller/Vfx/nyr#vfx#spell 20/20 GameInstaller/Vfx/nyr#vfx#Mote 12/12 GameInstaller/Vfx/nyr#vfx#Decal 3/3 GameInstaller/Vfx/nyr#vfx#target#marker 1/1 GameInstaller/Vfx/ElementFx#Charge 1/1 GameInstaller/QuestArrows 1/1 GameInstaller/Vfx/nyr#vfx#Summon 1/1 GameInstaller/Vfx/nyr#vfx#Hit 1/1 GameInstaller/Vfx/nyr#vfx#Flip 1/1
+[Quality] draws figures zone aschenschlund: 9 figures draw 44 of 370; one mesh per figure and material would draw 11; 11 parts under 0.25 m
+[Quality] draws ui zone aschenschlund: 144 shown elements, 10 with an image, 10 distinct textures, 9 over the atlas sub-size 128 px
+[Quality] fps zone aschenschlund avg 17.8 p95 83.4 ms worst 133.4 ms min 7.5 fps frames 535 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 535 max 749 setpass 92 batches 489 casters 178 anim posed 16.9 skipped 43.7 eval 3.39 ms anim changes/s 25.2 midfade cuts 78 cpu 34.2 ms render 14.7 ms gpu 1.1 ms below 30 fps
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] foe found True d 5.3 monsters 45 hero 13.3,87.8 move (0.00, 0.00) route False lv 30 hp 80%
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] state Connected srtt 141 jitter 35 outliers 0 frames/s in 25.6 out 21.0 bytes/s in 4529 out 441 maxDrain 8 maxAge 108 ms superseded 81 seqErrors 0 buffered 20 reconnects 0 interpDelay 280 underruns 389 maxFrozen 2 reconciles 151 horizonHolds 4 busyMuted 0 moved 74 over 0.3 m 32 maxCorr 2.50 m teleports 1 big by cause n0 h0 k0 l2 s0 m3 p3
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[audio] top hit_flesh=8 sfx_sk_mo_fire_cultist_feuerbolzen=3 ui_error=3 warn_windup=3 anim_b4_fire_cultist_attack=1 anim_b4_fire_cultist_hit=1 anim_b4_fire_cultist_idle=1 anim_b4_fire_cultist_ranged=1
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 5 frames superseded 0 in 2.8 ms
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Quality] T3 demotion skipped (shots build stays High)
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 4.3 monsters 45 hero 17.6,87.9 move (0.00, 0.00) route False lv 30 hp 82%
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[audio] top hit_flesh=7 step_ash=3 anim_b4_fire_cultist_idle=2 sfx_sk_funkenkette=2 sfx_sk_mo_fire_cultist_feuerbolzen=2 ui_error=2 anim_b4_fire_cultist_ranged=1 anim_fireball_core_loop=1
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] foe found True d 5.8 monsters 49 hero 19.5,88.4 move (0.00, 0.00) route False lv 30 hp 82%
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 4 frames superseded 0 in 0.5 ms
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Net] state Connected srtt 164 jitter 43 outliers 0 frames/s in 22.0 out 21.5 bytes/s in 3911 out 438 maxDrain 6 maxAge 66 ms superseded 83 seqErrors 0 buffered 20 reconnects 0 interpDelay 200 underruns 424 maxFrozen 50 reconciles 166 horizonHolds 4 busyMuted 0 moved 78 over 0.3 m 33 maxCorr 0.35 m teleports 1 big by cause n0 h0 k0 l0 s0 m0 p1
+[Autoplay] foe skipped at 25.2,91.2 (no way there)
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] step dismiss
+[audio] top hit_flesh=8 step_ash=4 anim_lightning_orb_loop=2 sfx_sk_funkenkette=2 sfx_sk_mo_fire_cultist_feuerbolzen=2 ui_error=2 warn_windup=2 anim_b4_fire_cultist_idle=1
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_blinzeln slot 4
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] foe found True d 1.9 monsters 25 hero 6.4,107.8 move (0.00, 0.00) route False lv 30 hp 84%
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] snapshot starved True
+[Net] snapshot starved False
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 6 frames superseded 0 in 1.2 ms
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] roll out of a warning, 2 m
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 5.2 monsters 25 hero 8.5,112.4 move (0.00, 0.00) route False lv 30 hp 86%
+[Autoplay] trailer skill sk_blinzeln slot 4
+[Autoplay] trailer skill sk_feuerball slot 5
+[Net] state Connected srtt 179 jitter 88 outliers 0 frames/s in 22.8 out 22.3 bytes/s in 2809 out 451 maxDrain 14 maxAge 100 ms superseded 86 seqErrors 0 buffered 20 reconnects 0 interpDelay 300 underruns 482 maxFrozen 52 reconciles 213 horizonHolds 4 busyMuted 0 moved 114 over 0.3 m 52 maxCorr 2.50 m teleports 1 big by cause n0 h0 k0 l4 s0 m6 p9
+[Net] drain 4 frames superseded 0 in 0.1 ms
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] roll out of a warning, 2 m
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] foe found True d 4.8 monsters 23 hero 15.2,113.1 move (0.00, 0.00) route False lv 30 hp 88%
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 5 frames superseded 3 in 0.1 ms
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] step dismiss
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Quality] draws over budget zone aschenschlund avg 492 budget 400
+[Quality] fps zone aschenschlund avg 20.0 p95 67.0 ms worst 250.1 ms min 4.0 fps frames 601 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 492 max 615 setpass 83 batches 451 casters 162 anim posed 11.4 skipped 25.0 eval 2.54 ms anim changes/s 13.5 midfade cuts 55 cpu 29.0 ms render 13.6 ms gpu 0.9 ms below 30 fps
+[Autoplay] foe found True d 26.3 monsters 22 hero 12.9,118.3 move (0.00, 0.00) route False lv 30 hp 91%
+[Net] state Connected srtt 163 jitter 48 outliers 0 frames/s in 22.3 out 20.9 bytes/s in 2235 out 422 maxDrain 7 maxAge 210 ms superseded 89 seqErrors 0 buffered 20 reconnects 0 interpDelay 300 underruns 533 maxFrozen 26 reconciles 250 horizonHolds 4 busyMuted 0 moved 139 over 0.3 m 64 maxCorr 1.71 m teleports 1 big by cause n0 h0 k0 l3 s0 m5 p4
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Net] drain 4 frames superseded 0 in 0.5 ms
+[audio] top step_ash=9 hit_flesh=4 anim_b4_fire_cultist_idle=2 anim_lightning_orb_loop=2 sfx_sk_funkenkette=2 sfx_sk_funkenkette_impact=2 ui_error=2 anim_b4_fire_cultist_ranged=1
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 5.6 monsters 21 hero 8.7,101.1 move (0.00, 0.00) route False lv 30 hp 94%
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[audio] top hit_flesh=9 hit_crit=4 anim_fireball_core_loop=3 anim_lightning_orb_loop=3 sfx_sk_funkenkette=3 ui_error=3 sfx_sk_feuerball=2 sfx_sk_mo_fire_cultist_feuerbolzen=2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 10 frames superseded 0 in 0.6 ms
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] foe found True d 6.6 monsters 23 hero 7.7,97.5 move (0.00, 0.00) route False lv 30 hp 89%
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] state Connected srtt 265 jitter 203 outliers 0 frames/s in 21.3 out 22.4 bytes/s in 2412 out 455 maxDrain 10 maxAge 70 ms superseded 92 seqErrors 0 buffered 20 reconnects 0 interpDelay 200 underruns 636 maxFrozen 28 reconciles 279 horizonHolds 5 busyMuted 0 moved 156 over 0.3 m 73 maxCorr 0.70 m teleports 1 big by cause n0 h0 k0 l3 s0 m1 p5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] step dismiss
+[Autoplay] trailer skill sk_sternenfall slot 7
+[audio] top hit_flesh=6 anim_lightning_orb_loop=2 sfx_sk_funkenkette=2 sfx_sk_funkenkette_impact=2 sfx_sk_mo_fire_cultist_feuerbolzen=2 ui_error=2 warn_windup=2 anim_b4_fire_cultist_idle=1
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 4 frames superseded 0 in 0.3 ms
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] foe found True d 5.5 monsters 28 hero 7.6,92.4 move (0.00, 0.00) route False lv 30 hp 89%
+[Autoplay] trailer skill sk_blinzeln slot 4
+[Quality] rigid merge Rig: 16 part draws -> 1 (200 figures, 4070 -> 476 this run)
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[audio] top hit_flesh=8 ui_error=3 anim_lightning_orb_loop=2 hit_crit=2 hit_mass=2 sfx_sk_funkenkette=2 sfx_sk_mo_fire_cultist_feuerbolzen=2 warn_windup=2
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Quality] shadow diet 91 effect and life casters off (952 this run)
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] foe found True d 4.4 monsters 30 hero 7.9,87.3 move (0.00, 0.00) route False lv 30 hp 87%
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 4 frames superseded 0 in 3.5 ms
+[Net] state Connected srtt 200 jitter 83 outliers 0 frames/s in 20.4 out 22.6 bytes/s in 3005 out 460 maxDrain 8 maxAge 78 ms superseded 93 seqErrors 0 buffered 20 reconnects 0 interpDelay 300 underruns 732 maxFrozen 36 reconciles 296 horizonHolds 5 busyMuted 0 moved 163 over 0.3 m 76 maxCorr 2.50 m teleports 1 big by cause n0 h0 k0 l1 s0 m0 p2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[audio] top hit_flesh=7 anim_lightning_orb_loop=3 sfx_sk_funkenkette=3 sfx_sk_mo_fire_cultist_feuerbolzen=2 ui_error=2 warn_windup=2 anim_b4_fire_cultist_hit=1 anim_b4_fire_cultist_idle=1
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] foe found True d 5.2 monsters 28 hero 6.8,84.2 move (0.00, 0.00) route False lv 30 hp 87%
+[Autoplay] trailer skill sk_blinzeln slot 4
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] step dismiss
+[Autoplay] trailer skill sk_sternenfall slot 7
+[audio] top hit_flesh=8 ui_error=3 sfx_sk_funkenkette_impact=2 sfx_sk_mo_fire_cultist_feuerbolzen=2 warn_windup=2 anim_b4_fire_cultist_idle=1 anim_b4_fire_cultist_ranged=1 anim_fireball_core_loop=1
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 4 frames superseded 0 in 1.0 ms
+ZoneView: area mood none -> safe in aschenschlund
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+Mesh 'nyr_vfx_Bolt': abnormal mesh bounds - most likely it has some invalid vertices (+/-inifinity or NANs) due to errors exporting.
+Mesh bounds min=(nan, nan, nan), max=(nan, nan, nan). Please make sure the mesh is exported without any errors.
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Quality] draws over budget zone aschenschlund avg 465 budget 400
+[Quality] fps zone aschenschlund avg 21.2 p95 66.7 ms worst 116.6 ms min 8.6 fps frames 637 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 465 max 606 setpass 74 batches 429 casters 171 anim posed 8.1 skipped 19.1 eval 2.52 ms anim changes/s 15.0 midfade cuts 69 cpu 28.1 ms render 13.4 ms gpu 0.9 ms below 30 fps
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Quality] rigid merge Rig: 19 part draws -> 1 (220 figures, 4401 -> 498 this run)
+[Autoplay] trailer step travel-nexus t=194.9
+[Autoplay] step travel:nexus
+[Net] state Connected srtt 157 jitter 49 outliers 0 frames/s in 21.9 out 21.7 bytes/s in 3487 out 436 maxDrain 4 maxAge 74 ms superseded 95 seqErrors 0 buffered 20 reconnects 0 interpDelay 300 underruns 827 maxFrozen 35 reconciles 307 horizonHolds 5 busyMuted 0 moved 168 over 0.3 m 80 maxCorr 2.50 m teleports 1 big by cause n0 h0 k0 l2 s0 m0 p2
