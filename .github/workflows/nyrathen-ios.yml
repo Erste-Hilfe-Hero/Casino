@@ -33,7 +33,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p build
-          curl -fsS --retry 3 -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
+          curl -fsS --retry 8 --retry-all-errors --retry-delay 10 --doh-url https://cloudflare-dns.com/dns-query -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
           ls -l "$RUNNER_TEMP/x.tgz"
           tar -xzf "$RUNNER_TEMP/x.tgz" -C build && rm "$RUNNER_TEMP/x.tgz"
           test -d build/iOS/Unity-iPhone.xcodeproj
@@ -61,9 +61,9 @@ jobs:
           split -b 90m -d -a 3 app.tar.gz part-
           i=0
           for f in part-*; do
-            curl -fsS --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary "@$f" "$GATE/part/$i"
+            curl -fsS --retry 8 --retry-all-errors --retry-delay 10 --doh-url https://cloudflare-dns.com/dns-query -X PUT -H "Authorization: Bearer $TOKEN" --data-binary "@$f" "$GATE/part/$i"
             i=$((i+1))
           done
           SUM=$(shasum -a 256 app.tar.gz | cut -d' ' -f1)
-          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$i/$SUM"
+          curl -fsS --retry 8 --retry-all-errors --retry-delay 10 --doh-url https://cloudflare-dns.com/dns-query -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$i/$SUM"
           echo "sent $i parts, sha256 $SUM"
