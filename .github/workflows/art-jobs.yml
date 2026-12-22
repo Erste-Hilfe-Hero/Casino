@@ -1,0 +1,66 @@
+# Paints picture sheets from art-jobs.json with an open model (FLUX.2 klein 4B, Apache 2.0) on free runners of this public repo.
+# No secret is used. Every picture is encrypted for the public key art-jobs.pem before upload; the logs hold no picture data.
+name: Art jobs
+on:
+  push:
+    branches: [claude/project-thread-ue7042]
+    paths: [art-jobs.json]
+permissions:
+  contents: read
+concurrency:
+  group: art-jobs
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    outputs:
+      n: ${{ steps.n.outputs.n }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with: { sparse-checkout: art-jobs.json, sparse-checkout-cone-mode: false }
+      - id: n
+        run: echo "n=$(jq -c '[range(.jobs|length)]' art-jobs.json)" >> "$GITHUB_OUTPUT"
+      - name: Build sd-cli
+        run: |
+          git init -q sd && cd sd && git fetch -q --depth 1 https://github.com/leejet/stable-diffusion.cpp b76a6c3a84194cfbfd3cc36c368a825c40129e48 && git checkout -q FETCH_HEAD
+          git submodule update -q --init --recursive --depth 1
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON >/dev/null
+          cmake --build build -j4 --target sd-cli 2>&1 | tail -3
+      - uses: actions/upload-artifact@v4
+        with: { name: sd-cli, path: sd/build/bin/sd-cli, retention-days: 1 }
+  paint:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        n: ${{ fromJSON(needs.build.outputs.n) }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with: { sparse-checkout: "art-jobs.json\nart-jobs.pem", sparse-checkout-cone-mode: false }
+      - uses: actions/download-artifact@v4
+        with: { name: sd-cli }
+      - name: Models
+        run: |
+          mkdir m; H=https://huggingface.co; sleep $(( ${{ matrix.n }} * 6 ))
+          g() { curl -fsSL --retry 12 --retry-all-errors --retry-delay 25 -o "$1" "$H/$2"; }
+          g m/k.gguf leejet/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q8_0.gguf
+          g m/q.gguf unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf
+          g m/v.safetensors black-forest-labs/FLUX.2-klein-4B/resolve/main/vae/diffusion_pytorch_model.safetensors
+          ls -la m
+      - name: Paint
+        run: |
+          chmod +x sd-cli; mkdir o e
+          for k in $(jq -r '.jobs[${{ matrix.n }}][]' art-jobs.json); do
+            W=$(jq -r ".tasks.$k[0]" art-jobs.json); H=$(jq -r ".tasks.$k[1]" art-jobs.json); P=$(jq -r ".tasks.$k[2]" art-jobs.json); R=$(jq -r ".tasks.$k[3] // empty" art-jobs.json)
+            A=(); [ -n "$R" ] && A=(-r "o/$R.png")
+            t=$SECONDS
+            ./sd-cli --diffusion-model m/k.gguf --llm m/q.gguf --vae m/v.safetensors -p "$P" "${A[@]}" --cfg-scale 1.0 --steps 4 -W $W -H $H -s 7 -t 4 --diffusion-fa -o o/$k.png > l.txt 2>&1 || { echo "$k failed"; tail -4 l.txt | cut -c1-200; continue; }
+            openssl cms -encrypt -aes-256-cbc -binary -outform DER -in o/$k.png -out e/$k.enc art-jobs.pem
+            echo "$k $((SECONDS-t)) s"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "e${{ matrix.n }}", path: e, retention-days: 1 }
