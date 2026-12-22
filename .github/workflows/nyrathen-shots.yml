@@ -84,6 +84,7 @@ jobs:
               SD=$(xcrun simctl get_app_container "$UDID" "$BID" data); mkdir -p "$SD/Documents"
               printf '%s' "$SEED" > "$SD/Documents/player_settings.json"; echo "seeded player_settings.json: $SEED"
             fi
+            [ -n "$SRV" ] && export SIMCTL_CHILD_NYR_SERVER="$SRV"
             xcrun simctl launch --console-pty "$UDID" "$BID" > "$D/app.log" 2>&1 & APPPID=$!
             seen=""
             DATA=""
@@ -121,10 +122,32 @@ jobs:
             # iOS crash reports of the app (simulator crashes land on the host), e.g. run 44935145551 iPad "app exited" on world entry
             mkdir -p "$D/crash"; find "$HOME/Library/Logs/DiagnosticReports" -newer "$D/app.log" -name '*.ips' -print0 2>/dev/null | xargs -0 grep -l "$BID" 2>/dev/null | while read -r f; do cp "$f" "$D/crash/"; done
             echo "crash reports: $(ls "$D/crash" | wc -l)"
+            if [ "$TAG" = iphone69 ]; then for h in $FILMS; do film "$UDID" "$h" "$D"; done; fi
             xcrun simctl shutdown "$UDID" || true
+          }
+          # one fight film per demo hero: the app's "trailer" autoplay, recorded from the moment the hero is in the fight zone
+          film() { # $1 udid, $2 hero index, $3 folder
+            local L="$3/film-$2.log" V="$RUNNER_TEMP/film-$2.mp4" i
+            xcrun simctl terminate "$1" "$BID" >/dev/null 2>&1 || true
+            SIMCTL_CHILD_NYR_AUTOPLAY=trailer SIMCTL_CHILD_NYR_HERO=$2 SIMCTL_CHILD_NYR_FIGHT_S=75 \
+              xcrun simctl launch --console-pty "$1" "$BID" > "$L" 2>&1 & local P=$!
+            for i in $(seq 1 240); do grep -q 'trailer step seek-boss' "$L" && break; kill -0 $P 2>/dev/null || break; sleep 1; done
+            grep -q 'trailer step seek-boss' "$L" || { echo "::warning::film $2: the hero never reached the fight zone"; grep '\[Autoplay\]' "$L" | tail -5; kill $P 2>/dev/null; return 0; }
+            xcrun simctl io "$1" recordVideo --codec h264 --force "$V" >/dev/null 2>&1 & local R=$!
+            for i in $(seq 1 200); do grep -qE 'trailer (step travel-nexus|done)' "$L" && break; kill -0 $P 2>/dev/null || break; sleep 1; done
+            kill -INT $R 2>/dev/null; wait $R 2>/dev/null || true
+            kill $P 2>/dev/null || true; xcrun simctl terminate "$1" "$BID" >/dev/null 2>&1 || true
+            [ -s "$V" ] || { echo "::warning::film $2: no video"; return 0; }
+            avconvert --source "$V" --output "$3/film-$2.mp4" --preset Preset1280x720 --replace >/dev/null 2>&1 || cp "$V" "$3/film-$2.mp4"
+            # GitHub refuses files over 100 MB
+            [ "$(stat -f %z "$3/film-$2.mp4")" -lt 95000000 ] || { split -b 90m "$3/film-$2.mp4" "$3/film-$2.mp4.part-"; rm "$3/film-$2.mp4"; }
+            echo "film $2: $(ls -la "$3" | grep "film-$2.mp4")"
           }
           # optional line 2 of shots.txt: the device tags to capture (default both), e.g. "ipad13" to redo one device
           DEVS=$(sed -n 2p "$GITHUB_WORKSPACE/shots.txt" | tr -d '\r'); DEVS=${DEVS:-iphone69 ipad13}
+          # optional line 4: wss URL of the build host's test server (default: the live server); line 5: demo heroes to film, e.g. "0 1 2"
+          SRV=$(sed -n 4p "$GITHUB_WORKSPACE/shots.txt" | tr -d '[:space:]'); FILMS=$(sed -n 5p "$GITHUB_WORKSPACE/shots.txt" | tr -d '\r')
+          case "$SRV" in ''|wss://*) ;; *) echo "line 4 must be a wss URL"; exit 1;; esac
           case " $DEVS " in *" iphone69 "*) run_device iphone69 2868 1320 "iPhone 17 Pro Max" "iPhone 16 Pro Max";; esac
           case " $DEVS " in *" ipad13 "*) run_device ipad13 2752 2064 "iPad Pro 13-inch" "iPad Pro (12.9-inch)";; esac
           find "$OUTD" -type f | sort
@@ -137,7 +160,7 @@ jobs:
           set -euo pipefail
           [ -d "${OUTD:-}" ] || exit 0
           # never publish a line that could carry the demo password
-          for l in "$OUTD"/*/app.log; do [ -f "$l" ] || continue; grep -E '\[Autoplay\]|Exception|rror|\[Boot\]|\[ui\]|\[Perf\]|\[Quality\]|CharacterPreview|\[matdump\]|\[lift\]|HeroLook|key light|HudArc|waypoint route|Waypoint|\[preview\]|\[Load\]|\[Life\]|\[Net\]|GameLoop:|ZoneView:|NullReference|Terminating|Quit|kick|replaced' "$l" | grep -viE 'password|passwd|shots.json|appreview@' > "$l.txt" || true; rm -f "$l"; done
+          for l in "$OUTD"/*/app.log "$OUTD"/*/film-*.log; do [ -f "$l" ] || continue; grep -E '\[Autoplay\]|Exception|rror|\[Boot\]|\[ui\]|\[Perf\]|\[Quality\]|CharacterPreview|\[matdump\]|\[lift\]|HeroLook|key light|HudArc|waypoint route|Waypoint|\[preview\]|\[Load\]|\[Life\]|\[Net\]|GameLoop:|ZoneView:|NullReference|Terminating|Quit|kick|replaced' "$l" | grep -viE 'password|passwd|shots.json|appreview@' > "$l.txt" || true; rm -f "$l"; done
           R="$RUNNER_TEMP/o"; git init -q "$R"; cd "$R"
           git config user.name "nyrathen-shots"; git config user.email "nyrathen-shots@users.noreply.github.com"
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
