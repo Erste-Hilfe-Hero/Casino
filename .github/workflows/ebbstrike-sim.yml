@@ -34,7 +34,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/b"
-          curl -fsS --retry 3 -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
+          curl -fsS --retry 8 --retry-all-errors --retry-delay 10 --doh-url https://cloudflare-dns.com/dns-query -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
           tar -xzf "$RUNNER_TEMP/x.tgz" -C "$RUNNER_TEMP/b" && rm "$RUNNER_TEMP/x.tgz"
           test -d "$RUNNER_TEMP/b/iOSSim/Unity-iPhone.xcodeproj"
           # which engine library the simulator export links and which launch screen it has
@@ -162,5 +162,5 @@ jobs:
           TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=nyrathen-ios-gate" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
           echo "::add-mask::$TOKEN"
           echo "run ${GITHUB_RUN_ID}" > done.txt; tar -czf done.tar.gz done.txt
-          curl -fsS --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary @done.tar.gz "$GATE/part/0"
-          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/1/$(shasum -a 256 done.tar.gz | cut -d' ' -f1)"
+          curl -fsS --retry 8 --retry-all-errors --retry-delay 10 --doh-url https://cloudflare-dns.com/dns-query -X PUT -H "Authorization: Bearer $TOKEN" --data-binary @done.tar.gz "$GATE/part/0"
+          curl -fsS --retry 8 --retry-all-errors --retry-delay 10 --doh-url https://cloudflare-dns.com/dns-query -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/1/$(shasum -a 256 done.tar.gz | cut -d' ' -f1)"
