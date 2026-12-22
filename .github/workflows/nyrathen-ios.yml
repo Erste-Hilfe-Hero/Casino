@@ -33,7 +33,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p build
-          curl -fsS --retry 8 --retry-all-errors --retry-delay 10 --doh-url https://cloudflare-dns.com/dns-query -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
+          curl -fsS --retry 150 --retry-all-errors --retry-delay 10 --doh-url https://cloudflare-dns.com/dns-query -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
           ls -l "$RUNNER_TEMP/x.tgz"
           tar -xzf "$RUNNER_TEMP/x.tgz" -C build && rm "$RUNNER_TEMP/x.tgz"
           test -d build/iOS/Unity-iPhone.xcodeproj
