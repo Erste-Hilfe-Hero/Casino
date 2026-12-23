@@ -151,7 +151,7 @@ jobs:
           R="$RUNNER_TEMP/o"; git init -q "$R"; cd "$R"
           git config user.name "ambergrave-sim"; git config user.email "ambergrave-sim@users.noreply.github.com"
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          if git fetch -q origin ambergrave-sim-out; then git checkout -q -B out FETCH_HEAD; else git checkout -q -b out; fi
+          if git fetch -q --depth 1 origin ambergrave-sim-out; then git checkout -q -B out FETCH_HEAD; else git checkout -q -b out; fi
           mkdir -p "run-${GITHUB_RUN_ID}"; cp -R "$OUTD"/* "run-${GITHUB_RUN_ID}/"
           git add "run-${GITHUB_RUN_ID}"; git commit -qm "sim run ${GITHUB_RUN_ID}"; git push -q origin out:ambergrave-sim-out
           echo "pushed run-${GITHUB_RUN_ID}"
