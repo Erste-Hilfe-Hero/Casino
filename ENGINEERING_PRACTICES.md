@@ -97,9 +97,10 @@ file set, and one terminal PR or blocked handback.
 
 The default Claude/Codex allocation is defined in
 `docs/claude_codex_work_division.md`. Claude composes assigned PRs and may revise
-them after review, but it never merges or enables auto-merge. Codex owns
-coordination, shared integration, independent review, dependency sequencing, and
-every repository merge. Codex's sole-merge role identifies the executor; it does
+them after review, and may merge them once every required check is green on the
+exact head (owner decision 2026-12-23); it never enables auto-merge. Codex owns coordination,
+shared integration, independent review and dependency sequencing, and also
+merges. The merge role identifies the executor; it does
 not replace owner authorization, required review, protected-branch rules,
 exact-head checks, release gates, or deployment approval.
 
@@ -146,9 +147,9 @@ workflow.
   for ready-for-review state.
 - Do not push directly to `main`, force-update another worker's branch, or delete
   a branch/worktree without authority.
-- Claude must stop at a complete PR handback and must not merge, squash-merge,
-  rebase-merge, enable auto-merge, or bypass a merge queue.
-- Codex is the only merge executor and must verify the exact head, required
+- Claude may merge a PR once every required check is green on the exact head
+  (owner decision 2026-12-23) and must not bypass a merge queue or required reviews.
+- Codex is a merge executor too and must verify the exact head, required
   checks, reviews, dependencies, evidence, and owner approvals before merging.
 
 Every PR reports its issue, dependencies, owned files, impacted requirements,

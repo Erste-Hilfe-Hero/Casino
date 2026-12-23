@@ -22,7 +22,8 @@ or the definition of done.
 
 The default two-agent allocation and merge boundary are defined in
 `docs/claude_codex_work_division.md`: Claude composes bounded PRs and Codex
-coordinates, reviews, integrates shared files, and performs every merge.
+coordinates, reviews and integrates shared files; Claude or Codex performs the
+merge once every required check is green on the exact head (owner decision 2026-12-23).
 
 ## Version ownership
 
@@ -66,7 +67,8 @@ Each worker owns:
 - the tests and validation named in its packet; and
 - a terminal PR or blocked handback with exact evidence.
 
-Claude workers stop at handback. They never merge, enable auto-merge, push a
+Claude workers stop at handback or merge their PR once every required check is
+green on the exact head (owner decision 2026-12-23). They never enable auto-merge, push a
 protected branch, or bypass a merge queue.
 
 ## Starting a worker
@@ -136,8 +138,8 @@ includes:
 - unresolved risks and owner decisions.
 
 Green checks do not authorize merge. The coordinator consumes the handback and
-applies the repository's review and release gates. Claude never merges its PR.
-Codex alone verifies the exact head, dependencies, checks, evidence, approvals,
+applies the repository's review and release gates. Claude may merge its PR only
+after every required check is green on the exact head (owner decision 2026-12-23). Otherwise Codex verifies the exact head, dependencies, checks, evidence, approvals,
 and unresolved review state, then performs the merge when eligible.
 
 ## Pause and conflict rules

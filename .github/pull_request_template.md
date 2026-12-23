@@ -14,13 +14,13 @@ Release-only: no
 
 - PR author:
 - Authoring system (`Claude`, `Codex`, `human`, or approved other):
-- Merge executor: Codex
+- Merge executor (`Codex` or `Claude`):
 - Base branch and commit:
 - Exact head commit:
 - Required owner approval or external gate:
 
-- [ ] The author has not merged or enabled auto-merge.
-- [ ] If Claude-authored, the PR is handed back to Codex for independent review and merge.
+- [ ] The author has not enabled auto-merge.
+- [ ] If Claude-authored, the PR is either handed back to Codex for review and merge, or merged by Claude only after every required check was green on the exact head.
 
 ## Coordination
 

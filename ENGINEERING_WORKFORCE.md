@@ -96,7 +96,7 @@ under review.
   dependencies, owned files, exact base/head, requirements, contracts, module
   versions, generated artifacts, checks, acceptance evidence, approvals, and
   merge order. Under the repository's current fixed boundary, this role is held
-  by Codex and is the only role that executes the repository merge.
+  by Codex; Codex and Claude both execute repository merges (owner decision 2026-12-23).
 - **Senior Release Engineer B — Independent Assurance:** independently reviews
   the exact diff and risk, reproduces or inspects required evidence in
   proportion to risk, confirms rollback and recovery boundaries, and records a

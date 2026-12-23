@@ -1,8 +1,9 @@
 # Claude and Codex work-division proposal
 
 Status: adopted default operating model (originally proposed under issue #267).
-The owner-mandated merge boundary in this document is fixed: Claude composes
-pull requests and Codex performs every repository merge. Other allocation
+The owner-mandated merge boundary in this document: Claude composes pull
+requests, and Claude or Codex merges them once every required check is green on
+the exact head (owner decision 2026-12-23). Other allocation
 details may be tuned by the owner without weakening repository gates.
 
 ## Objectives
@@ -19,11 +20,12 @@ details may be tuned by the owner without weakening repository gates.
 ## Fixed governance boundary
 
 Claude is a PR author. It may investigate, implement, test, document, and revise
-its assigned branch and PR. It may not merge, enable auto-merge, push protected
-branches, or bypass a merge queue.
+its assigned branch and PR. It may merge once every required check is green on the exact
+head (owner decision 2026-12-23), but may not push protected branches or bypass a
+merge queue or required reviews.
 
-Codex is the coordinator, shared-integration owner, independent PR reviewer, and
-sole merge executor. Codex verifies the exact proposed head, reviews scope and
+Codex is the coordinator, shared-integration owner, independent PR reviewer, and a
+merge executor. Codex verifies the exact proposed head, reviews scope and
 evidence, resolves dependency order, and performs the merge only after every
 applicable gate is satisfied.
 
@@ -77,7 +79,8 @@ release/dependency blockers, P2, then P3; priority controls sequencing only.
    for the same scope unless Codex directs it.
 6. Record the exact head, results, evidence, cleanup, risks, and decisions in the
    PR. Request Codex review.
-7. Address review feedback on the same branch. Never merge or enable auto-merge.
+7. Address review feedback on the same branch. Merge only once every required
+   check is green on the exact head (owner decision 2026-12-23); never enable auto-merge.
 
 ## Codex review and merge lifecycle
 
@@ -92,13 +95,13 @@ release/dependency blockers, P2, then P3; priority controls sequencing only.
 5. Resolve stacked PRs in dependency order and rebase/retarget downstream work.
 6. Confirm required owner approvals and protected-branch rules. Use an expected
    head SHA so a moved PR fails closed.
-7. Codex alone performs the repository merge, verifies the merged commit and
+7. Codex or Claude performs the repository merge (owner decision 2026-12-23); the merger verifies the merged commit and
    checks, updates or closes the durable issue as appropriate, and releases the
    next approved dependency.
 
-If Codex authored the PR, sole merge execution still does not permit unchecked
+If Codex authored the PR, merge execution still does not permit unchecked
 self-approval. The PR must satisfy repository-required review, owner authority,
-automated checks, and any independent acceptance gate before Codex merges it.
+automated checks, and any independent acceptance gate before it is merged.
 
 ## Merge gate checklist
 
@@ -152,4 +155,6 @@ Residual risk, rollback, or follow-up:
 Only the repository owner may change the Claude no-merge boundary or designate a
 different merge executor. Any temporary exception must be explicit, scoped to a
 named PR, recorded in GitHub, and preserve protected-branch and approval rules.
-No chat-only exception is valid.
+No chat-only exception is valid. Recorded change: on 2026-12-23 the owner
+(Erste-Hilfe-Hero) made Claude a merge executor alongside Codex; the pull request
+that carries this sentence is the GitHub record.

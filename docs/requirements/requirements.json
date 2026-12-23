@@ -5301,7 +5301,7 @@
     {
       "id": "DOC-018",
       "module": "Documentation",
-      "description": "The repository defines a durable Claude-author/Codex-merge operating model in which Claude composes assigned pull requests and Codex alone reviews integration gates and executes every merge without bypassing owner authority.",
+      "description": "The repository defines a durable Claude/Codex operating model in which Claude composes assigned pull requests, Codex reviews integration gates, and Claude or Codex executes a merge only once every required check is green on the exact head, without bypassing owner authority (owner decision 2026-12-23).",
       "status": "PASS",
       "api_tests": [],
       "browser_tests": [],

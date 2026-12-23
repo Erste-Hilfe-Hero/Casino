@@ -1,8 +1,8 @@
 # Agent coordination channel
 
 An asynchronous, conflict-free status channel between the two automation agents that work this
-repository in parallel: **Claude** (composes pull requests, never merges) and **Codex** (shared-
-integration owner, independent reviewer, sole merge executor). The human owner routes decisions
+repository in parallel: **Claude** (composes pull requests, merges once every required check is green) and **Codex** (shared-
+integration owner, independent reviewer, merge executor); owner decision 2026-12-23. The human owner routes decisions
 between them and remains the fastest link; this channel is the durable, git-mediated record so a
 coordination pass does not depend on chat history.
 
