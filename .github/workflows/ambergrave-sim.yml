@@ -128,6 +128,8 @@ jobs:
               elif [ "$pw" -lt "$ph" ]; then sips -r 270 "$o" >/dev/null; fi
               sips -z "$H" "$W" "$o" >/dev/null; rm "$f"
             done
+            # the game's frames the late captures missed
+            for f in "$D"/u/shot-*.png; do [ -f "$f" ] || continue; cp "$f" "$D/${f##*/}"; sips -z "$H" "$W" "$D/${f##*/}" >/dev/null; done; rm -rf "$D/u"
             # iOS crash reports of the app (simulator crashes land on the host), e.g. run 44935145551 iPad "app exited" on world entry
             mkdir -p "$D/crash"; find "$HOME/Library/Logs/DiagnosticReports" -newer "$D/app.log" -name '*.ips' -print0 2>/dev/null | xargs -0 grep -l "$BID" 2>/dev/null | while read -r f; do cp "$f" "$D/crash/"; done || true # run 45913529062: grep -l without a match ended the step after the iPhone tour
             echo "crash reports: $(ls "$D/crash" | wc -l)"
