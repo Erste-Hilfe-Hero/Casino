@@ -158,7 +158,10 @@ jobs:
           R="$RUNNER_TEMP/o"; git init -q "$R"; cd "$R"
           git config user.name "shardcrown-sim"; git config user.email "shardcrown-sim@users.noreply.github.com"
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          if git fetch -q origin shardcrown-sim-out; then git checkout -q -B out FETCH_HEAD; else git checkout -q -b out; fi
+          # the output branch holds every earlier run's pictures and videos: a full fetch and checkout filled the mac's disk
+          # (run 51241513204), so take only the tip and only this run's folder
+          git sparse-checkout set "run-${GITHUB_RUN_ID}"
+          if git fetch -q --depth 1 --filter=blob:none origin shardcrown-sim-out; then git checkout -q -B out FETCH_HEAD; else git checkout -q -b out; fi
           mkdir -p "run-${GITHUB_RUN_ID}"; cp -R "$OUTD"/* "run-${GITHUB_RUN_ID}/"
           git add "run-${GITHUB_RUN_ID}"; git commit -qm "sim run ${GITHUB_RUN_ID}"; git push -q origin out:shardcrown-sim-out
           echo "pushed run-${GITHUB_RUN_ID}"
