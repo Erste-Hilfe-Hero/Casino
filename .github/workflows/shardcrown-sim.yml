@@ -85,7 +85,9 @@ jobs:
             xcrun simctl install "$UDID" "$APP"
             # review video (App Review attachment): the whole tour on the iPhone pass
             VIDPID=""; [ "$TAG" = iphone69 ] && { xcrun simctl io "$UDID" recordVideo --codec=h264 --force "$D/raw-tour.mov" >/dev/null 2>&1 & VIDPID=$!; sleep 2; }
-            xcrun simctl launch --console-pty "$UDID" "$BID" > "$D/app.log" 2>&1 & APPPID=$!
+            # optional line 3 of sc-sim.txt: a language code (e.g. de) to run the tour in that language
+            LNG=$(sed -n 3p "$GITHUB_WORKSPACE/sc-sim.txt" | tr -d '\r')
+            xcrun simctl launch --console-pty "$UDID" "$BID" ${LNG:+-AppleLanguages "($LNG)" -AppleLocale "$LNG"} > "$D/app.log" 2>&1 & APPPID=$!
             seen=""
             DATA=""
             # the app waits after each shot until ack-<shot> sits in its Documents folder (DevAutoplay.Shot, the sim draws ~9 fps)
