@@ -61,8 +61,8 @@ The default Claude/Codex allocation is documented in
 
 ## Merge responsibility
 
-Claude may compose and revise assigned pull requests but must not merge or enable
-auto-merge. Codex is the sole repository merge executor. Codex must independently
+Claude may compose, revise and merge pull requests. Claude and Codex are both
+merge executors. Owner decision 2026-12-23 (Erste-Hilfe-Hero): Claude may also merge a pull request once every required check is green on the exact head and protected-branch rules, required reviews and the merge queue are respected. Codex must independently
 verify the exact head, dependencies, required checks, review state, evidence,
 protected-branch rules, and recorded owner approvals before merging. This role
 assignment does not waive any release, deployment, security, or external-action

@@ -60,7 +60,7 @@ These facts were read from protected main at commit `b6d31cdbf980765dcb24b7dbe21
 
 - Source path: `AGENTS.md`
 - Source commit: `b6d31cdbf980765dcb24b7dbe21bffb8c5034ed0`
-- Stable fact: Claude may implement and prepare pull requests but may not merge; Codex coordinates shared integration, performs independent review, and is the sole repository merge executor without bypassing other safety gates.
+- Stable fact (changed by the owner 2026-12-23): Claude may implement, prepare and merge pull requests once every required check is green on the exact head; Codex coordinates shared integration, performs independent review, and is also a merge executor, neither bypassing other safety gates.
 
 ## Fact: Browser Tests gate
 

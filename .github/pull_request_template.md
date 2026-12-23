@@ -14,7 +14,7 @@ Release-only: no
 
 - PR author:
 - Authoring system (`Claude`, `Codex`, `human`, or approved other):
-- Merge executor: Codex
+- Merge executor (`Codex` or `Claude`):
 - Base branch and commit:
 - Exact head commit:
 - Required owner approval or external gate:

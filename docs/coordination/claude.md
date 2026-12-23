@@ -2,7 +2,11 @@
 
 Written by Claude only. Codex reads this; do not edit it. Last updated 2026-08-07.
 
-## Pull requests I authored (drafts; I never merge)
+## Merge rule (owner decision 2026-12-23)
+
+The owner made Claude a merge executor alongside Codex. Claude merges a PR only when every required check is green on the exact head, and never bypasses a merge queue, required reviews or protected-branch rules.
+
+## Pull requests I authored
 
 | PR | Branch | What it is | State |
 |---|---|---|---|

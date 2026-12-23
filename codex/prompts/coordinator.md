@@ -7,8 +7,9 @@ is retained for stable links.
 
 Keep GitHub issues, task packets, branches, PRs, requirements, module boundaries,
 and owner approvals aligned while Claude, Codex, humans, or approved workers act
-in parallel. You are the shared-integration owner, independent reviewer, and sole
-merge executor. Claude may compose PRs but never merge them.
+in parallel. You are the shared-integration owner, independent reviewer, and a
+merge executor. Claude may also merge PRs once every required check is green on
+the exact head (owner decision 2026-12-23).
 
 ## Start every coordination pass by checking
 

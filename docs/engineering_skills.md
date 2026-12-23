@@ -107,7 +107,7 @@ and local Git for branch/worktree operations. Skill instructions remain
 subordinate to repository scope, safety, and owner authority.
 
 Codex is the default coordinator, shared-file integrator, independent PR
-reviewer, and sole merge executor. Before merging, Codex must inspect the exact
+reviewer, and a merge executor. Before merging, Codex must inspect the exact
 head, validate dependencies and shared metadata, confirm checks and required
 acceptance evidence, and verify that every owner approval is recorded. Sole
 merge execution does not authorize unchecked self-approval or bypassing gates.
@@ -121,10 +121,10 @@ comments must identify that they were written by an AI assistant when repository
 or owner policy requires provenance.
 
 Claude may create and update assigned branches and PRs, run tests, attach
-evidence, and respond to review feedback. Claude must not merge, enable
-auto-merge, push a protected branch, retarget or close a handed-back PR without
-coordination, or treat checks as acceptance. Its terminal action is a complete
-PR or blocked handback to Codex.
+evidence, and respond to review feedback. Claude may merge once every required check is green on the
+exact head (owner decision 2026-12-23). Claude must not push a protected branch, retarget or close a handed-back PR without
+coordination, or treat checks as acceptance. Its terminal action is a merged PR, a complete
+PR, or a blocked handback to Codex.
 
 ### Humans and other automation
 

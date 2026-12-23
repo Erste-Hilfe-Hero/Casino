@@ -29,14 +29,14 @@ Claude may respond to review feedback by updating that same branch and PR.
 
 Claude must not:
 
-- merge, squash-merge, rebase-merge, enable auto-merge, or bypass a merge queue;
+- bypass a merge queue, required reviews, or protected-branch rules;
 - push directly to `main` or another protected/integration branch;
 - mark a dependency accepted merely because checks are green;
 - retarget, close, replace, or force-update a handed-back PR without Codex
   coordination; or
 - claim deployment, release, acceptance, or issue completion beyond its evidence.
 
-Codex is the sole merge executor for this repository. That role identifies who
+Claude and Codex are both merge executors for this repository. Owner decision 2026-12-23 (Erste-Hilfe-Hero): Claude may also merge a pull request once every required check is green on the exact head and protected-branch rules, required reviews and the merge queue are respected. That role identifies who
 performs the merge; it does not replace required owner approval, independent
 review, protected-branch rules, exact-head checks, release gates, or deployment
 authorization.
@@ -52,7 +52,8 @@ Claude's terminal handback must include:
 - commands run and exact results;
 - evidence and cleanup status;
 - unresolved risks, decisions, and follow-up issues; and
-- a direct request for Codex review, integration, and merge when eligible.
+- a direct request for Codex review and integration, or a note that Claude merged
+  it after all required checks were green on the exact head.
 
 The handback is complete when the PR is reviewable or honestly blocked. It is
 not complete merely because the PR exists.

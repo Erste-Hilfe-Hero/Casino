@@ -22,8 +22,8 @@ GitHub is the source of truth after this payload is pushed. Work must happen thr
 
 - `CLAUDE.md` is Claude Code's repository adapter; it points back to these instructions and the common vendor-neutral policies.
 - `docs/claude_codex_work_division.md` defines the default two-agent allocation and handback model.
-- Claude may investigate, implement, validate, and create or update pull requests for assigned scope, but Claude must not merge, enable auto-merge, or push protected branches.
-- Codex is the coordinator, shared-integration owner, independent reviewer, and sole executor for every repository merge.
+- Claude may investigate, implement, validate, and create or update pull requests for assigned scope, and may merge them once every required check is green on the exact head (owner decision 2026-12-23); Claude must not bypass a merge queue, required reviews, or push protected branches.
+- Codex is the coordinator, shared-integration owner, independent reviewer, and a merge executor; Claude is a merge executor too (owner decision 2026-12-23).
 - Codex merge ownership does not replace required owner approval, protected-branch rules, exact-head validation, independent acceptance, release gates, deployment authority, or any other safety boundary.
 
 ## Persistent agent memory
