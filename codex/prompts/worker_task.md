@@ -47,5 +47,6 @@ Open or prepare one PR with:
 - Owned/no-touch files and cleanup status.
 - Required owner approvals and a request for Codex review.
 
-Do not merge, enable auto-merge, push a protected branch, or bypass a merge
-queue. Claude's terminal action is a complete PR or blocked handback to Codex.
+Merge only once every required check is green on the exact head (owner decision 2026-12-23).
+Do not enable auto-merge, push a protected branch, or bypass a merge queue.
+Claude's terminal action is a merged PR, a complete PR, or a blocked handback to Codex.

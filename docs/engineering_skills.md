@@ -36,9 +36,9 @@ secret, or substitute an ungoverned tool.
 Use a connector, GitHub CLI, or reviewed human workflow that can read issue/PR
 metadata, comments, diffs, reviews, checks, and branch state. Publication must
 support scoped staging, intentional commits, branch pushes, and draft PR creation.
-Never infer merge approval from green checks or a reaction. Claude's GitHub
-capability ends at PR composition and revision. Codex alone performs merges
-after verifying every applicable approval and acceptance gate.
+Never infer merge approval from green checks or a reaction. Claude and Codex
+may both merge after verifying that every required check is green on the exact
+head and every applicable approval and acceptance gate holds (owner decision 2026-12-23).
 
 ### Browser control and visual inspection
 
