@@ -61,6 +61,11 @@ jobs:
           tar -xzf "$RUNNER_TEMP/x.tgz" -C "$PACK" && rm "$RUNNER_TEMP/x.tgz"
           test -d "$PACK/xcode"
           ls -d "$PACK"/xcode/*.xcodeproj > /dev/null
+      - name: Prepare the game file on the Mac (log goes back through the gate only)
+        run: |
+          set -uo pipefail
+          [ -f "$PACK/bake.sh" ] || exit 0
+          if bash "$PACK/bake.sh" "$PACK" > "$RES/report/bake.log" 2>&1; then echo "prepared"; else echo "preparation failed (log goes back through the gate)"; exit 1; fi
       - name: Archive unsigned
         run: |
           set -euo pipefail
