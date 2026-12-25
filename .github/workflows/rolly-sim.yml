@@ -1,0 +1,131 @@
+# Simulator start check of a small landscape app. Free macOS minutes of this public repo (Xcode 27.2, label xcode-27); no game code
+# and no secret lives here. The Xcode project comes from the build host (gate URL in rl-sim.txt, OIDC-checked). The app plays by
+# itself and logs "[Tour] shot-NAME"; each line becomes a screenshot. Pictures and log leave encrypted for the certificate below
+# (branch rolly-sim-out/run-<id>.p7), because this repository is public.
+name: Rolly simulator check
+on:
+  push:
+    branches: [nyrathen-ios-ci]
+    paths: [rl-sim.txt]
+permissions:
+  contents: write
+  id-token: write
+concurrency:
+  group: rolly-sim
+  cancel-in-progress: true
+jobs:
+  shots:
+    runs-on: xcode-27
+    timeout-minutes: 45
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Token and gate
+        run: |
+          set -euo pipefail
+          GATE=$(head -n1 rl-sim.txt | tr -d '[:space:]')
+          case "$GATE" in https://*) ;; *) echo "rl-sim.txt must hold the https gate URL"; exit 1;; esac
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=nyrathen-ios-gate" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
+          { echo "GATE=$GATE"; echo "TOKEN=$TOKEN"; } >> "$GITHUB_ENV"
+      - name: Fetch the Xcode project
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/b" "$RUNNER_TEMP/out"
+          curl -fsS --retry 8 --retry-all-errors --retry-delay 10 --doh-url https://cloudflare-dns.com/dns-query -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
+          tar -xzf "$RUNNER_TEMP/x.tgz" -C "$RUNNER_TEMP/b" && rm "$RUNNER_TEMP/x.tgz"
+          test -d "$RUNNER_TEMP/b/app/ios/App/App.xcodeproj"; xcodebuild -version
+      - name: Build the simulator app
+        run: |
+          set -uo pipefail
+          cd "$RUNNER_TEMP/b/app/ios/App"
+          xcodebuild -project App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build > "$RUNNER_TEMP/out/build.log" 2>&1; RC=$?
+          grep -E "error:|BUILD" "$RUNNER_TEMP/out/build.log" | head -20 || true
+          [ $RC = 0 ] || exit $RC
+          APP=$(find "$RUNNER_TEMP/dd/Build/Products" -maxdepth 2 -name '*.app' -type d | head -1); test -n "$APP"; echo "APP=$APP" >> "$GITHUB_ENV"; du -sh "$APP"
+      - name: Pictures on iPhone and iPad
+        run: |
+          set -uo pipefail
+          BID=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist")
+          pick() { xcrun simctl list devices available -j | python3 -c '
+          import json, re, sys
+          d = json.load(sys.stdin)["devices"]
+          # run 45907144190: a runtime key like "...iOS-27-0-iPhone19..." broke the plain int() split
+          ver = lambda k: [int(x) for x in re.search(r"iOS-(\d+)-(\d+)", k).groups()]
+          rts = sorted((k for k in d if re.search(r"iOS-\d+-\d+", k)), key=ver)
+          for want in sys.argv[1:]:
+              for rt in reversed(rts):
+                  for dev in d[rt]:
+                      if dev["name"].startswith(want): print(dev["udid"], dev["name"].replace(" ", "_")); sys.exit()
+          ' "$@"; }
+          run_device() { # $1 tag, rest: device name prefixes
+            TAG=$1; shift; UDID=""; NAME=""
+            read -r UDID NAME < <(pick "$@") || true
+            [ -n "${UDID:-}" ] || { echo "::warning::no simulator for $TAG"; return 0; }
+            echo "== $TAG on $NAME"; D="$RUNNER_TEMP/out/$TAG"; mkdir -p "$D"
+            xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b >/dev/null
+            xcrun simctl install "$UDID" "$APP"
+            xcrun simctl launch --console-pty "$UDID" "$BID" > "$D/app.log" 2>&1 & P=$!
+            seen=""
+            for i in $(seq 1 480); do
+              sleep 0.5
+              case $i in 4|12|30) xcrun simctl io "$UDID" screenshot --type=jpeg "$D/start-$i.jpg" >/dev/null 2>&1;; esac
+              for s in $(grep -aoE '\[Tour\] shot-[a-z0-9-]+' "$D/app.log" | awk '{print $2}'); do
+                case " $seen " in *" $s "*) continue;; esac
+                seen="$seen $s"; xcrun simctl io "$UDID" screenshot --type=jpeg "$D/$s.jpg" >/dev/null 2>&1 && echo "shot $TAG"
+              done
+              grep -aqE '\[Tour\] done' "$D/app.log" && { echo "tour finished"; break; }
+              kill -0 $P 2>/dev/null || { echo "app exited"; break; }
+            done
+            kill $P 2>/dev/null || true
+            mkdir -p "$D/crash"; find "$HOME/Library/Logs/DiagnosticReports" -newer "$RUNNER_TEMP/out/build.log" -name '*.ips' -exec cp {} "$D/crash/" \; 2>/dev/null || true
+            echo "crash reports: $(ls "$D/crash" | wc -l)"; xcrun simctl shutdown "$UDID" || true
+          }
+          run_device iphone "iPhone 18 Pro Max" "iPhone 17 Pro Max" "iPhone 16 Pro Max" "iPhone Air"
+          run_device ipad "iPad Pro 13-inch" "iPad Pro (12.9-inch)" "iPad Air 13-inch"
+      - name: Push the encrypted result
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [ -d "$RUNNER_TEMP/out" ] || exit 0
+          cat > "$RUNNER_TEMP/cert.pem" <<'PEM'
+          -----BEGIN CERTIFICATE-----
+          MIIDDzCCAfegAwIBAgIUU5X9vYYcTfbmzvH3Mw39Y7E0SEswDQYJKoZIhvcNAQEL
+          BQAwFzEVMBMGA1UEAwwMc2ltLXBpY3R1cmVzMB4XDTI2MTIyNTE0MzY1NFoXDTI3
+          MDIyMzE0MzY1NFowFzEVMBMGA1UEAwwMc2ltLXBpY3R1cmVzMIIBIjANBgkqhkiG
+          9w0BAQEFAAOCAQ8AMIIBCgKCAQEAm+80bA3Ebai4zoMl+hL7LDksQyhFebPow3TH
+          QFmfOePFkhvq8Fsz/fb+yiLNCL5FPLhTNqGMLEoL6DCdyqRNAJRdFJ3FGW3zAcrQ
+          79r1c+YTOI5pEW8Oyo2o40g0giuetTMX0rHjlBzUysZUXf0Uw2ilpXTxSb4loa6L
+          /DbvvGOxv69CPe3Kxc31rY+cmBeBYtnm0bz+by9eRIuxejxTTNGOSWGApMJ+4OTm
+          /5mAVph+plR2AOfcj8ovKD3wSyS1nhzUeys1nT8qNbbBuXQzrPTfF+M9atkDPQnX
+          le+gZ7hK5lt6wsd3ZBWAW1dFZ1zCeng9C0QaqGbKwZmAx5jEnwIDAQABo1MwUTAd
+          BgNVHQ4EFgQU1VqFo29v3DOTTnKrjiroV8385AowHwYDVR0jBBgwFoAU1VqFo29v
+          3DOTTnKrjiroV8385AowDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOC
+          AQEAdkigyx6DugdMDcaghoT4o9y5i0izVuXt31KAMoUYyba0vf/oxYhR9/NFJbir
+          Y8I0xVtNrGphCzlc9zqV3Q/witgMP0dJ3O20XRaOH0LSVJRvajluR3xUN/lDVeWg
+          V6YUDs88TDlxrsOyptWT0G3W79hYvKGH+rJszhgQRqzJHSceUC30vVosmj54akaC
+          qdDkRzbZ7NLRm2QnKJActJhe8sIe42EGs6DyqXPmSdo/TpXpfk3l+S2YSXgagftB
+          HOnyic8yAQ6++x+KE4VeeCYNcdUyGCMyqIwpQj9IcLBmUstvcj03AEFJe7gymK5o
+          LMxGx6OZ+olz0NQNE1f5steZQg==
+          -----END CERTIFICATE-----
+          PEM
+          tar -czf "$RUNNER_TEMP/out.tgz" -C "$RUNNER_TEMP" out
+          openssl smime -encrypt -aes256 -binary -outform DER -in "$RUNNER_TEMP/out.tgz" -out "$RUNNER_TEMP/out.p7" "$RUNNER_TEMP/cert.pem"
+          R="$RUNNER_TEMP/o"; git init -q "$R"; cd "$R"
+          git config user.name "rolly-sim"; git config user.email "rolly-sim@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch -q origin rolly-sim-out; then git checkout -q -B out FETCH_HEAD; else git checkout -q -b out; fi
+          cp "$RUNNER_TEMP/out.p7" "run-${GITHUB_RUN_ID}.p7"; git add .; git commit -qm "sim run ${GITHUB_RUN_ID}"; git push -q origin out:rolly-sim-out
+      - name: Tell the build host it is done
+        if: always()
+        run: |
+          set -uo pipefail
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=nyrathen-ios-gate" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
+          echo "run ${GITHUB_RUN_ID}" > done.txt; tar -czf done.tar.gz done.txt
+          curl -fsS --retry 8 --retry-all-errors --retry-delay 10 --doh-url https://cloudflare-dns.com/dns-query -X PUT -H "Authorization: Bearer $TOKEN" --data-binary @done.tar.gz "$GATE/part/0"
+          curl -fsS --retry 8 --retry-all-errors --retry-delay 10 --doh-url https://cloudflare-dns.com/dns-query -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/1/$(shasum -a 256 done.tar.gz | cut -d' ' -f1)"
