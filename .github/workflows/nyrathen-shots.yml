@@ -150,6 +150,8 @@ jobs:
           case "$SRV" in ''|wss://*) ;; *) echo "line 4 must be a wss URL"; exit 1;; esac
           case " $DEVS " in *" iphone69 "*) run_device iphone69 2868 1320 "iPhone 17 Pro Max" "iPhone 16 Pro Max";; esac
           case " $DEVS " in *" ipad13 "*) run_device ipad13 2752 2064 "iPad Pro 13-inch" "iPad Pro (12.9-inch)";; esac
+          # the smallest iPhone (667x375 pt), only when line 2 names it
+          case " $DEVS " in *" iphonese "*) xcrun simctl create "iPhone SE small" "iPhone SE (3rd generation)" >/dev/null || true; run_device iphonese 1334 750 "iPhone SE";; esac
           find "$OUTD" -type f | sort
           echo "OUTD=$OUTD" >> "$GITHUB_ENV"
       - name: Push screenshots to nyrathen-shots-out
@@ -160,7 +162,7 @@ jobs:
           set -euo pipefail
           [ -d "${OUTD:-}" ] || exit 0
           # never publish a line that could carry the demo password
-          for l in "$OUTD"/*/app.log "$OUTD"/*/film-*.log; do [ -f "$l" ] || continue; grep -E '\[Autoplay\]|Exception|rror|\[Boot\]|\[ui\]|\[Perf\]|\[Quality\]|CharacterPreview|\[matdump\]|\[lift\]|HeroLook|key light|HudArc|waypoint route|Waypoint|\[preview\]|\[Load\]|\[Life\]|\[Net\]|GameLoop:|ZoneView:|NullReference|Terminating|Quit|kick|replaced' "$l" | grep -viE 'password|passwd|shots.json|appreview@' > "$l.txt" || true; rm -f "$l"; done
+          for l in "$OUTD"/*/app.log "$OUTD"/*/film-*.log; do [ -f "$l" ] || continue; grep -E '\[Autoplay\]|\[Hunt\]|\[Input\]|Exception|rror|\[Boot\]|\[ui\]|\[Perf\]|\[Quality\]|CharacterPreview|\[matdump\]|\[lift\]|HeroLook|key light|HudArc|waypoint route|Waypoint|\[preview\]|\[Load\]|\[Life\]|\[Net\]|GameLoop:|ZoneView:|NullReference|Terminating|Quit|kick|replaced' "$l" | grep -viE 'password|passwd|shots.json|appreview@' > "$l.txt" || true; rm -f "$l"; done
           R="$RUNNER_TEMP/o"; git init -q "$R"; cd "$R"
           git config user.name "nyrathen-shots"; git config user.email "nyrathen-shots@users.noreply.github.com"
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
