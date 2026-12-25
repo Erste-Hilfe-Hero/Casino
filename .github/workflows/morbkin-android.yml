@@ -35,7 +35,7 @@ jobs:
           R="$H:443:$IP"; P="$RUNNER_TEMP/pack"; RES="$RUNNER_TEMP/res"; mkdir -p "$P" "$RES/report"
           token
           curl -fsS --resolve "$R" --retry 8 --retry-delay 10 --retry-all-errors -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" | tar -xz -C "$P" || exit 1
-          rc=0; bash "$P/emucheck.sh" "$P/app.aab" "$RES/report" > /dev/null 2>&1 || rc=$?
+          rc=0; timeout -k 20 2100 bash "$P/emucheck.sh" "$P/app.aab" "$RES/report" > /dev/null 2>&1 || rc=$?
           [ $rc -eq 0 ] && echo "start check: passed" || echo "start check: did not pass (report goes back through the gate)"
           cd "$RUNNER_TEMP"; tar -czf back.tgz -C "$RES" .; token
           split -b 90m -d -a 3 back.tgz part-; i=0
