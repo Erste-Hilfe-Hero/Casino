@@ -69,7 +69,7 @@ jobs:
             xcrun simctl install "$UDID" "$APP"
             xcrun simctl launch --console-pty "$UDID" "$BID" > "$D/app.log" 2>&1 & P=$!
             seen=""
-            for i in $(seq 1 480); do
+            for i in $(seq 1 700); do
               sleep 0.5
               case $i in 4|12|30) xcrun simctl io "$UDID" screenshot --type=jpeg "$D/start-$i.jpg" >/dev/null 2>&1;; esac
               for s in $(grep -aoE '\[Tour\] shot-[a-z0-9-]+' "$D/app.log" | awk '{print $2}'); do
