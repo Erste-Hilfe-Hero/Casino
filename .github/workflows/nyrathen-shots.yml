@@ -171,7 +171,7 @@ jobs:
           git add "run-${GITHUB_RUN_ID}"; git commit -qm "shots run ${GITHUB_RUN_ID}"; git push -q origin out:nyrathen-shots-out
           echo "pushed run-${GITHUB_RUN_ID}"
       - name: Tell the build host it is done
-        if: always()
+        if: ${{ !cancelled() }} # a cancelled run must leave the gate open for its successor
         run: |
           set -uo pipefail
           TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=nyrathen-ios-gate" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
