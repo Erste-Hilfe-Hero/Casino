@@ -1,0 +1,475 @@
+[Input] driver enabled
+[Quality] tier start chosen 2 detected 2 here False effective High
+[Quality] thermal source ios
+[ui] CJK fallback fonts 1 for en, first KR
+[ui] ios panel by height 412 dp model iPhone18,2 dpi 460 screen 2868x1320
+[render] CharacterPreview target msaa 1 pipeline Nyrathen-URP tier lowDetail False
+[preview] companion backdrop shader Sprites/Default
+[preview] companion backdrop shader Sprites/Default
+[Input] skill keys 123456r
+[Input] action keys potion=q dodge=space
+[Boot] awake 6308 ms, since start 26869 ms
+[Boot] awake slowest strings and ui panel 1196 ms, vfx components 832 ms, hero gear 704 ms, windows: loot feed to class uids 626 ms, perf and late ui 460 ms, vfx runtime 325 ms, zone view and loop 279 ms, instancing 272 ms, net, input, settings, live content 267 ms, windows: trade to waypoints 238 ms; engine before Awake 20562 ms (managed 952 ms, assemblies 1047 ms, splash 1365 ms, scene load from 20464 ms)
+[Input] enabled=False focused=True state=Boot
+[Input] enabled=False focused=True state=Boot
+[Input] driver disabled
+[Input] enabled=False focused=True state=Login
+[Life] Boot -> Login session Idle at 27844 ms
+[Boot] first frame 7354 ms after awake, since start 27916 ms
+[Load] music mu_pk_menu_theme long clips loaded 0
+[Input] covered=True life=Login typing=False settings=False window= account=Login bag=False story=False talk=False
+[Quality] shadow diet 4 effect and life casters off (4 this run)
+[Quality] menu cap 30
+[ui] safe area l 186 t 0 r 186 b 60 px cutouts 1 dpi 460 orientation LandscapeLeft
+[Autoplay] login
+[Life] sleep system state Login idle 27 s
+HudArc: w 895 h 412 n 6 scale 1.00 pivot 780,334 R 142 button 50 passed True touch True attack 76 (18.4%) skill 50 (12.1%) ult 56 (13.6%) dodge 48 (11.7%) potion 44 (10.7%) potion at 814,196
+HudArc cover 11.7%
+[Boot] zone aschenschlund files warm in 724 ms (behind the start page)
+[Autoplay] trailer step sign-in t=41.5
+[Input] enabled=False focused=True state=CharacterList
+[Life] Login -> CharacterList session Idle at 42969 ms
+CharacterPreview: key light on
+[Load] gear Magier 11 items 115.3 ms
+[preview] look sun Sun on True i 1.00 c RGBA(1.000, 1.000, 1.000, 1.000) toward-cam -0.58 key i 1.00 toward-cam 0.65 fill 0.30 rim 0.45 directional on 4 ambient Skybox sky RGBA(0.212, 0.227, 0.259, 1.000) x 1.00 nyrAmbSky RGBA(0.000, 0.000, 0.000, 0.000) cam (1.84, -498.05, 1.32) fov 39 target 768x1536
+[preview] facing yaw 8 toward-cam 0.91 turn 0
+[preview] mat hips palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.33, 0.18, 0.28)
+[preview] mat spine palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.37, 0.29, 0.30)
+[preview] mat chest palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.42, 0.29, 0.34)
+[preview] mat neck skin shader Nyr/Hero tex atlas_basecolor base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.00 low - layer 0 bounds (0.25, 0.13, 0.19)
+[preview] mat head skin shader Nyr/Hero tex atlas_basecolor base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.00 low - layer 0 bounds (0.28, 0.42, 0.30)
+[preview] mat Gear:Art/Models/ArmorMatched/helm/witch_hat gear_atlas Cell shader Nyr/Hero tex gear_atlas base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.54, 0.27, 0.54)
+[preview] mat upperarm_L palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.14, 0.35, 0.14)
+[preview] mat forearm_L skin shader Nyr/Hero tex atlas_basecolor base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.00 low - layer 0 bounds (0.06, 0.03, 0.06)
+[preview] mat hand_L skin shader Nyr/Hero tex atlas_basecolor base RGBA(0.890, 0.800, 0.726, 1.000) albedo 1.00 low - layer 0 bounds (0.10, 0.14, 0.11)
+[preview] mat potion palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.00, 0.00, 0.00)
+[preview] mat fx_cast palette shader Nyr/Hero tex atlas_basecolor base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.00, 0.00, 0.00)
+[preview] mat Gear:Art/Models/ArmorMatched/gloves/gloves_silk_mage_L gear_atlas Cell shader Nyr/Hero tex gear_atlas base RGBA(1.000, 1.000, 1.000, 1.000) albedo 1.00 low - layer 0 bounds (0.12, 0.16, 0.12)
+[Load] music mu_pk_char_select long clips loaded 1
+[Input] covered=True life=CharacterList typing=False settings=False window= account=List bag=False story=False talk=False
+[Autoplay] list
+[preview] studio CharacterPreview: main light Key i 1.00, sun Sun dimmed True, ambient sky RGBA(0.300, 0.310, 0.360, 1.000)
+[preview] after pose root 0.91 hips 0.91 chest 0.84 head 0.89
+[Boot] character preview bodies warm in 17366 ms wall (after the first frame)
+[ui] CJK fallback fonts 5 for en, first KR
+[Autoplay] choose hero 0 of 3
+[Input] enabled=False focused=True state=Loading
+[Life] CharacterList -> Loading session Idle at 50141 ms
+CharacterPreview: key light off
+[Life] sleep never state Loading idle 50 s
+[Input] covered=True life=Loading typing=False settings=False window=loading_landscape account=Hidden bag=False story=False talk=False
+[Net] state Connecting srtt 0 jitter 0 outliers 0 frames/s in 0.0 out 0.1 bytes/s in 0 out 5 maxDrain 0 maxAge 0 ms superseded 0 seqErrors 0 buffered 54 reconnects 0 interpDelay 100 underruns 0 maxFrozen 0 reconciles 0 horizonHolds 0 busyMuted 0
+[Quality] cap restored 60 state Loading
+[Load] world camera off behind the loading screen at 52796 ms
+[Quality] prop merge Art/Models/Remains/zombie_remains: 6 part draws -> 6
+[Net] bound Connected gap 0 ms resync
+[Load] zone nexus files cached in 0 frames, 4 ms
+ZoneView: key 0.955 ambient eq 0.138,0.136,0.132 env ambient eq.g 1.634 actor ambient eq.g 0.549 fog 0.211,0.231,0.251 light scale 0.354 zone env 1.00 ambient weight 0.55 mood fog 10.0-39.0 m key x8.0 figure x0.80 sun Sun elev 42.5 az 174 shadow 1.00
+HudArc cover 12.5%
+[Net] drain 41 frames superseded 0 in 4252.2 ms
+[Quality] prop merge Art/Models/Remains/skeleton_bone_pile: 4 part draws -> 4
+[Quality] prop merge Art/Models/Remains/ash_pile: 5 part draws -> 5
+[Quality] prop merge Art/Models/Remains/golem_rubble: 4 part draws -> 4
+[Quality] prop merge Art/Models/Remains/broken_weapon: 4 part draws -> 4
+[Net] connect open 2507 seed 2773 reply 3138 keyframe 7682 ms type NEW
+HudArc: w 895 h 412 n 8 scale 1.00 pivot 780,334 R 142 button 50 passed True touch True attack 76 (18.4%) skill 50 (12.1%) ult 56 (13.6%) dodge 48 (11.7%) potion 44 (10.7%) potion at 814,196
+[Load] world entry 34 rpcs, last answer 4544 ms
+ZoneView: key 2.296 ambient eq 0.375,0.371,0.364 env ambient eq.g 1.575 actor ambient eq.g 0.549 fog 0.181,0.204,0.227 light scale 1.000 zone env 1.00 ambient weight 0.53 mood fog 9.5-37.7 m key x8.0 figure x0.80 sun Sun elev 42.1 az 170 shadow 0.95
+[Load] music mu_pk_event_theme long clips loaded 1
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+[Load] ready nav ashen-wilds parse 0.1 ms
+[Quality] prop merge Art/Models/Remains/ectoplasm_puddle: 3 part draws -> 3
+[Net] snapshot starved True
+[Net] drain 13 frames superseded 2 in 14.1 ms
+ZoneView: key 1.973 ambient eq 0.362,0.359,0.357 env ambient eq.g 1.528 actor ambient eq.g 0.549 fog 0.179,0.202,0.227 light scale 1.000 zone env 1.00 ambient weight 0.51 mood fog 9.1-36.7 m key x8.0 figure x0.80 sun Sun elev 41.8 az 167 shadow 0.91
+ZoneView: 7 trail cells, 0 leaf litter cells, 108 wet bank cells (wet 1) in art set 'nexus'.
+ZoneView: ground layers 264/3415/2192/467 cells, 190 crack and 0 soot decal cells in art set 'nexus'.
+[Load] ready nav gruft parse 0.1 ms
+[Quality] prop merge Art/Models/Remains/spider_carcass: 5 part draws -> 5
+[Quality] prop merge Art/Models/ProjectilesStuck/arrow_stuck_shallow: 8 part draws -> 8
+[Net] snapshot starved False
+ZoneView: key 1.750 ambient eq 0.353,0.352,0.353 env ambient eq.g 1.495 actor ambient eq.g 0.549 fog 0.177,0.201,0.226 light scale 1.000 zone env 1.00 ambient weight 0.50 mood fog 8.8-35.9 m key x8.0 figure x0.80 sun Sun elev 41.6 az 165 shadow 0.88
+ZoneView: 0 flowing water cells in art set 'nexus'.
+[Load] ready nav gezeitenhoehle parse 0.1 ms
+[Quality] prop merge Art/Models/ProjectilesStuck/ice_shard_stuck: 3 part draws -> 3
+[Quality] prop merge Art/Models/ProjectilesStuck/bone_shard_stuck: 3 part draws -> 3
+[Quality] prop merge Art/Models/ProjectilesStuck/javelin_stuck: 7 part draws -> 7
+ZoneView: key 1.605 ambient eq 0.347,0.347,0.350 env ambient eq.g 1.474 actor ambient eq.g 0.549 fog 0.176,0.200,0.226 light scale 1.000 zone env 1.00 ambient weight 0.50 mood fog 8.6-35.5 m key x8.0 figure x0.80 sun Sun elev 41.4 az 164 shadow 0.86
+[Load] ready nav versunkene-kanaele parse 0.0 ms
+[Quality] prop merge Art/Models/ProjectilesStuck/crystal_shard_stuck: 3 part draws -> 3
+[Boot] vfx warm 339 items after the first frame in 95 frames, worst slice 1234 ms, 31293 ms wall
+ZoneView: key 1.480 ambient eq 0.342,0.343,0.348 env ambient eq.g 1.456 actor ambient eq.g 0.550 fog 0.175,0.199,0.226 light scale 1.000 zone env 1.00 ambient weight 0.49 mood fog 8.5-35.1 m key x8.0 figure x0.80 sun Sun elev 41.3 az 163 shadow 0.85
+ZoneView: banner cloth of 'Art/Models/Props/banner_pole.obj' sways (Optik D16).
+[Load] ready nav sandgruft parse 0.0 ms
+ZoneView: key 1.396 ambient eq 0.338,0.340,0.347 env ambient eq.g 1.444 actor ambient eq.g 0.550 fog 0.174,0.199,0.226 light scale 1.000 zone env 1.00 ambient weight 0.49 mood fog 8.4-34.8 m key x8.0 figure x0.80 sun Sun elev 41.2 az 162 shadow 0.84
+ZoneView: the fountain model has no water material; its basin stays still.
+[Load] ready nav burg-schwarzwacht parse 0.0 ms
+ZoneView: key 1.342 ambient eq 0.336,0.338,0.347 env ambient eq.g 1.436 actor ambient eq.g 0.550 fog 0.173,0.199,0.226 light scale 1.000 zone env 1.00 ambient weight 0.48 mood fog 8.3-34.6 m key x8.0 figure x0.80 sun Sun elev 41.2 az 162 shadow 0.83
+[Load] ready nav eisgruft parse 0.1 ms
+ZoneView: key 1.285 ambient eq 0.333,0.336,0.346 env ambient eq.g 1.427 actor ambient eq.g 0.550 fog 0.173,0.198,0.226 light scale 1.000 zone env 1.00 ambient weight 0.48 mood fog 8.3-34.5 m key x8.0 figure x0.80 sun Sun elev 41.1 az 161 shadow 0.83
+[Load] ready nav glutgruft parse 0.1 ms
+[Load] ready nav quiekgruft parse 0.1 ms
+ZoneView: key 1.203 ambient eq 0.330,0.333,0.345 env ambient eq.g 1.416 actor ambient eq.g 0.550 fog 0.172,0.198,0.226 light scale 1.000 zone env 1.00 ambient weight 0.48 mood fog 8.2-34.2 m key x8.0 figure x0.80 sun Sun elev 41.1 az 161 shadow 0.82
+ZoneView: key 1.153 ambient eq 0.328,0.331,0.345 env ambient eq.g 1.408 actor ambient eq.g 0.550 fog 0.172,0.198,0.226 light scale 1.000 zone env 1.00 ambient weight 0.47 mood fog 8.1-34.0 m key x8.0 figure x0.80 sun Sun elev 41.0 az 160 shadow 0.81
+ZoneView: 30 scatter chunks cast shadows (tier High, Haenger-Plan H017)
+ZoneView: light bake 192x160 in nexus: 13 torch pools, 0 camp fire pools, 3 glow prop pools, 1 scattered glow pools, 0 lava rim pools, glow colour #FF8A3A, torch light 1.53 glow light 0.77 (tier High), 0 day fire pools of 4 m.
+ZoneView: 35 props, 599 scatter pieces in 30 chunk meshes, 166 chunk renderers; 30 materials off the zone shaders: Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Fountain:Nyr/VFX.
+[Load] zone view build nexus tier High: setup 28 ms artset 22 ms look 62 ms splat 121 ms shore 10 ms cells 132 ms cliffs 120 ms props 441 ms chunks 9 ms scatter 31 ms glints 12 ms light 23 ms finish 9 ms; prefetch 92/92 done after 4842 ms (waited 1 frames); cliffs 700 pieces 841826 verts in 69 meshes, 0 hidden faces as quads (cam yaw 40, lod3 False)
+[Load] zone nexus handler ZoneView.Build 1041 ms over 50 ms
+ZoneView: key 1.075 ambient eq 0.324,0.329,0.344 env ambient eq.g 1.397 actor ambient eq.g 0.550 fog 0.171,0.197,0.226 light scale 1.000 zone env 1.00 ambient weight 0.47 mood fog 8.0-33.8 m key x8.0 figure x0.80 sun Sun elev 40.9 az 160 shadow 0.80
+[Quality] rigid merge np_amir: 17 part draws -> 1 (1 figures, 17 -> 1 this run)
+[Quality] rigid merge np_elma: 19 part draws -> 1 (2 figures, 36 -> 2 this run)
+[Quality] rigid merge np_heider: 15 part draws -> 1 (3 figures, 51 -> 3 this run)
+[Load] zone nexus handler CityView.Build 482 ms over 50 ms
+[Net] snapshot starved True
+ZoneView: key 0.995 ambient eq 0.320,0.326,0.344 env ambient eq.g 1.385 actor ambient eq.g 0.550 fog 0.171,0.197,0.226 light scale 1.000 zone env 1.00 ambient weight 0.47 mood fog 7.9-33.5 m key x8.0 figure x0.80 sun Sun elev 40.9 az 159 shadow 0.79
+[Life] horse at cell 77,43 (node 84,46, 4 hero seats kept 4 cells clear)
+[Load] zone nexus handler AmbientLife.Build 222 ms over 50 ms
+ZoneView: key 0.931 ambient eq 0.317,0.324,0.344 env ambient eq.g 1.376 actor ambient eq.g 0.550 fog 0.170,0.197,0.226 light scale 1.000 zone env 1.00 ambient weight 0.46 mood fog 7.8-33.3 m key x8.0 figure x0.80 sun Sun elev 40.8 az 158 shadow 0.78
+[Quality] rigid merge Town_Stablehand: 16 part draws -> 1 (20 figures, 332 -> 20 this run)
+[Load] zone nexus handler TownCrowd.Build 425 ms over 50 ms
+[Quality] shadow diet 393 effect and life casters off (397 this run)
+ZoneView: key 0.880 ambient eq 0.315,0.322,0.344 env ambient eq.g 1.369 actor ambient eq.g 0.550 fog 0.170,0.196,0.226 light scale 1.000 zone env 1.00 ambient weight 0.46 mood fog 7.8-33.2 m key x8.0 figure x0.80 sun Sun elev 40.8 az 158 shadow 0.78
+[Net] snapshot starved False
+[Quality] zone load nexus 8751 ms (fetch 19 ms, build 8732 ms) memory 283 MB reserved 420 MB managed 80 MB over 3000 ms
+[Load] zone build stages nexus: <>c__DisplayClass523_0.<Awake>b__9 2 ms ZoneView.Build 1041 ms CityView.Build 482 ms AmbientLife.Build 222 ms WorldMomentsView.<Start>b__47_0 3 ms TownCrowd.Build 425 ms
+[Load] zone build frames nexus: 6547 ms in 17 frames between 19 handlers, longest 441 ms after CityView.Build
+[Load] zone build frame timing nexus: 17 frames avg cpu 456 ms render 6 ms gpu 9 ms, worst cpu 4441 ms gpu 74 ms
+[Load] steps files 3/3 handlers 19/19 thrown 0 hero 1/1 share 1.00
+[Load] unload skipped reserved 420 MB under 60% of 2200 MB (High)
+[Load] world ready nexus: zone built 0 ms before, ms=62384
+[Input] enabled=True focused=True state=InWorld
+[Life] Loading -> InWorld session Connected at 62384 ms
+[Load] world camera on at 62412 ms
+[Input] covered=False life=InWorld typing=False settings=False window= account=Hidden bag=False story=False talk=False
+[Input] driver enabled
+[Quality] idle cap 30
+[Autoplay] world
+[Load] ready nav ashen-wilds parse 0.1 ms
+[Net] state Connected srtt 2778 jitter 2445 outliers 1 frames/s in 25.6 out 12.1 bytes/s in 1540 out 188 maxDrain 107 maxAge 4534 ms superseded 4 seqErrors 0 buffered 60 reconnects 0 interpDelay 285 underruns 3 maxFrozen 1 reconciles 0 horizonHolds 2 busyMuted 0 moved 0 over 0.3 m 0 maxCorr 0.00 m teleports 0 big by cause n0 h0 k0 l0 s0 m0 p0
+[Input] stick r 48 zone 0.40 mode schwebend dead 10
+[Input] kb=idle mouse=none touches=0 move=(0,0) stick=False tap=False moveAction=True
+[Load] ready nav gruft parse 0.1 ms
+ZoneView: key 0.800 ambient eq 0.311,0.319,0.344 env ambient eq.g 1.357 actor ambient eq.g 0.550 fog 0.169,0.196,0.226 light scale 1.000 zone env 1.00 ambient weight 0.46 mood fog 7.7-32.9 m key x8.0 figure x0.80 sun Sun elev 40.7 az 157 shadow 0.77
+[Load] ready nav gezeitenhoehle parse 0.0 ms
+[Load] ready nav versunkene-kanaele parse 0.1 ms
+[Load] ready nav sandgruft parse 0.1 ms
+[Load] ready nav burg-schwarzwacht parse 0.1 ms
+[Load] ready nav eisgruft parse 0.0 ms
+[Net] drain 4 frames superseded 2 in 0.2 ms
+[Load] ready nav glutgruft parse 0.1 ms
+[Load] ready nav quiekgruft parse 0.0 ms
+ZoneView: key 0.747 ambient eq 0.308,0.318,0.344 env ambient eq.g 1.350 actor ambient eq.g 0.550 fog 0.169,0.196,0.226 light scale 1.000 zone env 1.00 ambient weight 0.45 mood fog 7.6-32.7 m key x8.0 figure x0.80 sun Sun elev 40.7 az 157 shadow 0.76
+ZoneView: key 0.697 ambient eq 0.306,0.316,0.345 env ambient eq.g 1.342 actor ambient eq.g 0.550 fog 0.168,0.195,0.226 light scale 1.000 zone env 1.00 ambient weight 0.45 mood fog 7.5-32.6 m key x8.0 figure x0.80 sun Sun elev 40.6 az 156 shadow 0.75
+[Autoplay] trailer step world t=68.5
+[Autoplay] trailer hooks loot True
+ZoneView: key 0.749 ambient eq 0.308,0.317,0.343 env ambient eq.g 1.347 actor ambient eq.g 0.550 fog 0.169,0.196,0.226 light scale 1.000 zone env 1.00 ambient weight 0.45 mood fog 7.6-32.8 m key x8.0 figure x0.80 sun Sun elev 40.6 az 157 shadow 0.76
+ZoneView: key 0.879 ambient eq 0.313,0.320,0.340 env ambient eq.g 1.359 actor ambient eq.g 0.550 fog 0.171,0.197,0.227 light scale 1.000 zone env 1.00 ambient weight 0.46 mood fog 7.8-33.2 m key x8.0 figure x0.80 sun Sun elev 40.5 az 157 shadow 0.78
+ZoneView: key 0.966 ambient eq 0.316,0.322,0.339 env ambient eq.g 1.368 actor ambient eq.g 0.550 fog 0.172,0.198,0.227 light scale 1.000 zone env 1.00 ambient weight 0.46 mood fog 7.9-33.5 m key x8.0 figure x0.80 sun Sun elev 40.4 az 157 shadow 0.79
+ZoneView: key 1.022 ambient eq 0.318,0.323,0.338 env ambient eq.g 1.373 actor ambient eq.g 0.550 fog 0.173,0.199,0.227 light scale 1.000 zone env 1.00 ambient weight 0.46 mood fog 8.0-33.7 m key x8.0 figure x0.80 sun Sun elev 40.3 az 157 shadow 0.80
+ZoneView: key 1.103 ambient eq 0.321,0.325,0.338 env ambient eq.g 1.381 actor ambient eq.g 0.550 fog 0.174,0.199,0.227 light scale 1.000 zone env 1.00 ambient weight 0.46 mood fog 8.1-34.0 m key x8.0 figure x0.80 sun Sun elev 40.2 az 157 shadow 0.81
+ZoneView: key 1.156 ambient eq 0.323,0.326,0.338 env ambient eq.g 1.386 actor ambient eq.g 0.550 fog 0.175,0.200,0.228 light scale 1.000 zone env 1.00 ambient weight 0.47 mood fog 8.2-34.2 m key x8.0 figure x0.80 sun Sun elev 40.2 az 157 shadow 0.81
+ZoneView: key 1.214 ambient eq 0.325,0.327,0.337 env ambient eq.g 1.392 actor ambient eq.g 0.550 fog 0.175,0.200,0.228 light scale 1.000 zone env 1.00 ambient weight 0.47 mood fog 8.2-34.4 m key x8.0 figure x0.80 sun Sun elev 40.1 az 157 shadow 0.82
+ZoneView: key 1.297 ambient eq 0.328,0.329,0.337 env ambient eq.g 1.400 actor ambient eq.g 0.550 fog 0.176,0.201,0.228 light scale 1.000 zone env 1.00 ambient weight 0.47 mood fog 8.4-34.7 m key x8.0 figure x0.80 sun Sun elev 40.1 az 158 shadow 0.83
+ZoneView: key 1.368 ambient eq 0.330,0.331,0.337 env ambient eq.g 1.407 actor ambient eq.g 0.550 fog 0.177,0.202,0.228 light scale 1.000 zone env 1.00 ambient weight 0.47 mood fog 8.5-35.0 m key x8.0 figure x0.80 sun Sun elev 40.0 az 158 shadow 0.84
+ZoneView: key 1.445 ambient eq 0.333,0.333,0.338 env ambient eq.g 1.414 actor ambient eq.g 0.550 fog 0.178,0.203,0.229 light scale 1.000 zone env 1.00 ambient weight 0.48 mood fog 8.6-35.3 m key x8.0 figure x0.80 sun Sun elev 39.9 az 158 shadow 0.85
+ZoneView: key 1.514 ambient eq 0.335,0.334,0.338 env ambient eq.g 1.421 actor ambient eq.g 0.549 fog 0.179,0.203,0.229 light scale 1.000 zone env 1.00 ambient weight 0.48 mood fog 8.7-35.5 m key x8.0 figure x0.80 sun Sun elev 39.8 az 158 shadow 0.86
+ZoneView: key 1.582 ambient eq 0.337,0.336,0.338 env ambient eq.g 1.428 actor ambient eq.g 0.549 fog 0.180,0.204,0.229 light scale 1.000 zone env 1.00 ambient weight 0.48 mood fog 8.8-35.8 m key x8.0 figure x0.80 sun Sun elev 39.8 az 158 shadow 0.87
+[Autoplay] step dismiss
+ZoneView: key 1.653 ambient eq 0.339,0.338,0.339 env ambient eq.g 1.435 actor ambient eq.g 0.549 fog 0.181,0.205,0.229 light scale 1.000 zone env 1.00 ambient weight 0.48 mood fog 8.8-36.0 m key x8.0 figure x0.80 sun Sun elev 39.7 az 158 shadow 0.88
+ZoneView: key 1.710 ambient eq 0.341,0.339,0.339 env ambient eq.g 1.441 actor ambient eq.g 0.549 fog 0.182,0.205,0.230 light scale 1.000 zone env 1.00 ambient weight 0.48 mood fog 8.9-36.2 m key x8.0 figure x0.80 sun Sun elev 39.6 az 158 shadow 0.89
+ZoneView: key 1.777 ambient eq 0.343,0.340,0.339 env ambient eq.g 1.447 actor ambient eq.g 0.549 fog 0.183,0.206,0.230 light scale 1.000 zone env 1.00 ambient weight 0.49 mood fog 9.0-36.5 m key x8.0 figure x0.80 sun Sun elev 39.6 az 158 shadow 0.90
+ZoneView: key 1.829 ambient eq 0.344,0.342,0.340 env ambient eq.g 1.452 actor ambient eq.g 0.549 fog 0.184,0.206,0.230 light scale 1.000 zone env 1.00 ambient weight 0.49 mood fog 9.1-36.6 m key x8.0 figure x0.80 sun Sun elev 39.5 az 158 shadow 0.90
+ZoneView: key 1.896 ambient eq 0.346,0.343,0.341 env ambient eq.g 1.459 actor ambient eq.g 0.549 fog 0.185,0.207,0.230 light scale 1.000 zone env 1.00 ambient weight 0.49 mood fog 9.2-36.9 m key x8.0 figure x0.80 sun Sun elev 39.5 az 159 shadow 0.91
+ZoneView: key 1.953 ambient eq 0.348,0.345,0.341 env ambient eq.g 1.464 actor ambient eq.g 0.549 fog 0.185,0.207,0.230 light scale 1.000 zone env 1.00 ambient weight 0.49 mood fog 9.3-37.1 m key x8.0 figure x0.80 sun Sun elev 39.4 az 159 shadow 0.92
+[Quality] shadow diet 169 effect and life casters off (566 this run)
+ZoneView: key 2.014 ambient eq 0.350,0.346,0.342 env ambient eq.g 1.470 actor ambient eq.g 0.549 fog 0.186,0.208,0.231 light scale 1.000 zone env 1.00 ambient weight 0.49 mood fog 9.3-37.3 m key x8.0 figure x0.80 sun Sun elev 39.3 az 159 shadow 0.93
+[Net] drain 4 frames superseded 0 in 0.1 ms
+ZoneView: key 2.078 ambient eq 0.351,0.347,0.342 env ambient eq.g 1.477 actor ambient eq.g 0.549 fog 0.187,0.209,0.231 light scale 1.000 zone env 1.00 ambient weight 0.50 mood fog 9.4-37.5 m key x8.0 figure x0.80 sun Sun elev 39.3 az 159 shadow 0.94
+ZoneView: key 2.137 ambient eq 0.353,0.349,0.343 env ambient eq.g 1.483 actor ambient eq.g 0.549 fog 0.188,0.209,0.231 light scale 1.000 zone env 1.00 ambient weight 0.50 mood fog 9.5-37.7 m key x8.0 figure x0.80 sun Sun elev 39.2 az 159 shadow 0.95
+ZoneView: key 2.195 ambient eq 0.355,0.350,0.344 env ambient eq.g 1.488 actor ambient eq.g 0.549 fog 0.189,0.210,0.231 light scale 1.000 zone env 1.00 ambient weight 0.50 mood fog 9.6-37.9 m key x8.0 figure x0.80 sun Sun elev 39.2 az 159 shadow 0.95
+ZoneView: key 2.248 ambient eq 0.356,0.351,0.344 env ambient eq.g 1.494 actor ambient eq.g 0.549 fog 0.189,0.210,0.231 light scale 1.000 zone env 1.00 ambient weight 0.50 mood fog 9.7-38.1 m key x8.0 figure x0.80 sun Sun elev 39.1 az 159 shadow 0.96
+[Autoplay] step dismiss
+ZoneView: key 2.300 ambient eq 0.358,0.353,0.345 env ambient eq.g 1.499 actor ambient eq.g 0.549 fog 0.190,0.211,0.232 light scale 1.000 zone env 1.00 ambient weight 0.50 mood fog 9.7-38.3 m key x8.0 figure x0.80 sun Sun elev 39.1 az 159 shadow 0.97
+ZoneView: key 2.350 ambient eq 0.359,0.354,0.346 env ambient eq.g 1.504 actor ambient eq.g 0.549 fog 0.191,0.211,0.232 light scale 1.000 zone env 1.00 ambient weight 0.51 mood fog 9.8-38.5 m key x8.0 figure x0.80 sun Sun elev 39.0 az 159 shadow 0.97
+[Net] state Connected srtt 932 jitter 1076 outliers 1 frames/s in 22.8 out 21.7 bytes/s in 1848 out 408 maxDrain 21 maxAge 479 ms superseded 8 seqErrors 0 buffered 20 reconnects 0 interpDelay 200 underruns 42 maxFrozen 1 reconciles 0 horizonHolds 3 busyMuted 0 moved 0 over 0.3 m 0 maxCorr 0.00 m teleports 0 big by cause n0 h0 k0 l0 s0 m0 p0
+ZoneView: key 2.404 ambient eq 0.360,0.355,0.346 env ambient eq.g 1.509 actor ambient eq.g 0.549 fog 0.191,0.212,0.232 light scale 1.000 zone env 1.00 ambient weight 0.51 mood fog 9.9-38.7 m key x8.0 figure x0.80 sun Sun elev 39.0 az 159 shadow 0.98
+[Autoplay] step dismiss
+ZoneView: key 2.454 ambient eq 0.362,0.356,0.347 env ambient eq.g 1.514 actor ambient eq.g 0.549 fog 0.192,0.212,0.232 light scale 1.000 zone env 1.00 ambient weight 0.51 mood fog 10.0-38.9 m key x8.0 figure x0.80 sun Sun elev 38.9 az 160 shadow 0.99
+[Autoplay] trailer step travel-aschenschlund t=74.5
+[Autoplay] step travel:aschenschlund
+Waypoint: list for route zone=9: not at a shrine yet (code 1), the route walks there first
+GameLoop: quest walk zone 2 cell (80,47) -> (161.00, 95.00) ok=True
+Waypoint: route walks to the shrine first (80,47) for zone 9
+[Input] kb=idle mouse=none touches=0 move=(0,0) stick=False tap=True moveAction=True
+[Net] drain 7 frames superseded 0 in 1.0 ms
+[Autoplay] step dismiss
+GameLoop: quest walk end reason=arrived
+GameLoop: quest walk arrived at (161.00, 93.75)
+[Input] kb=idle mouse=none touches=0 move=(0,0) stick=False tap=False moveAction=True
+Waypoint: list for route zone=9 status=Ok code=-1
+Quest: waypoint route zone=9 index=5
+[Load] ready nav wueste parse 0.0 ms
+[Load] ready nav faulmoor parse 0.1 ms
+[Load] ready nav frostgrab parse 0.1 ms
+[Load] ready nav aschenschlund parse 0.0 ms
+Waypoint: travel to zone 9 waited 237 ms for its zone.ready (sent True)
+[Load] ready nav kristallschlund parse 0.1 ms
+[Load] zone aschenschlund files cached in 0 frames, 0 ms
+ZoneView: area mood none -> aschenschlund/aschefeld in aschenschlund
+ZoneView: key 1.916 ambient eq 0.427,0.407,0.407 env ambient eq.g 1.816 actor ambient eq.g 0.544 fog 0.193,0.184,0.188 light scale 1.000 zone env 1.05 ambient weight 0.59 mood fog 5.5-26.8 m key x10.0 figure x1.00 sun Sun elev 38.9 az 160 shadow 0.99
+[Load] gear Magier 11 items 13.7 ms
+[Load] gear Magier 11 items 8.5 ms
+[Quality] cap restored 60 state InWorld
+[Load] world camera off behind the loading screen at 79501 ms
+ZoneView: area mood aschenschlund/aschefeld -> safe in aschenschlund
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+ZoneView: atlas CopyTexture support=Basic, Copy3D, DifferentTypes, TextureToRT, RTToTexture api=Metal
+[Quality] rigid merge Rig: 24 part draws -> 2 (40 figures, 671 -> 41 this run)
+[lift] template 55 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #34231D gain 0.0 size 1.35 renderers 32 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[lift] template 56 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #332925 gain 0.0 size 1.33 renderers 29 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[lift] template 9 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #4C4E4E gain 0.0 size 1.36 renderers 22 | body model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[Quality] rigid merge Rig: 21 part draws -> 2 (60 figures, 1126 -> 81 this run)
+[lift] template 10 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #7A6F63 gain 0.0 size 1.04 renderers 24 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | torso model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[lift] template 80 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #332925 gain 0.0 size 1.10 renderers 28 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness] dead slots 0
+[lift] template 57 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #3E342C gain 0.0 size 1.00 renderers 25 | body model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | leg_FL_up model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | leg_FL_lo model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[Quality] rigid merge Rig: 19 part draws -> 2 (80 figures, 1455 -> 121 this run)
+[lift] template 81 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #FFC83C gain 0.0 size 1.24 renderers 49 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero, Shader Graphs/glTF-pbrMetallicRoughness] dead slots 0
+[Net] drain 36 frames superseded 0 in 3.1 ms
+[Quality] shadow diet 61 effect and life casters off (627 this run)
+ZoneView: 127 trail cells, 0 leaf litter cells, 236 wet bank cells (wet 0) in art set 'aschenschlund'.
+ZoneView: ground layers 1530/393/1961/1252 cells, 230 crack and 7 soot decal cells in art set 'aschenschlund'.
+ZoneView: 0 flowing water cells in art set 'aschenschlund'.
+ZoneView: 'Art/Models/Interactive/shrine_power.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/shrine_protection.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/shrine_gold.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/buff_shrine.glb' plays 3 Mecanim clips through PropClips.
+ZoneView: 24 scatter chunks cast shadows (tier High, Haenger-Plan H017)
+[Net] snapshot starved True
+[Net] state Connected srtt 477 jitter 332 outliers 1 frames/s in 27.2 out 16.1 bytes/s in 3710 out 290 maxDrain 42 maxAge 1503 ms superseded 15 seqErrors 0 buffered 117 reconnects 0 interpDelay 200 underruns 79 maxFrozen 68 reconciles 1 horizonHolds 5 busyMuted 0 moved 0 over 0.3 m 0 maxCorr 0.00 m teleports 1 big by cause n0 h0 k0 l0 s0 m0 p0
+[Autoplay] trailer step seek-boss t=83.7
+ZoneView: light bake 192x128 in aschenschlund: 0 torch pools, 2 camp fire pools, 15 glow prop pools, 0 scattered glow pools, 70 lava rim pools, glow colour #FF9A2E, torch light 1.61 glow light 0.80 (tier High), 13 day fire pools of 4 m.
+ZoneView: 'Art/Models/Interactive/chest.glb' plays 2 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/gold_chest.glb' plays 2 Mecanim clips through PropClips.
+ZoneView: 'Art/Models/Interactive/legendary_chest.glb' plays 2 Mecanim clips through PropClips.
+ZoneView: 194 props, 4914 scatter pieces in 24 chunk meshes, 221 chunk renderers; 68 materials off the zone shaders: Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_Smoke:Nyr/VFX, Ambient_CampFlame:Nyr/VFX, Ambient_Lantern:Nyr/VFX, Ambient_Lantern:Nyr/VFX.
+[Load] zone view build aschenschlund tier High: setup 2 ms artset 2 ms look 37 ms splat 31 ms shore 1 ms cells 152 ms cliffs 61 ms props 371 ms chunks 4 ms scatter 1374 ms glints 16 ms light 9 ms finish 85 ms; prefetch 98/98 done after 518 ms (waited 1 frames); cliffs 490 pieces 456382 verts in 139 meshes, 460 hidden faces as quads (cam yaw 40, lod3 False)
+[Load] zone aschenschlund handler ZoneView.Build 2153 ms over 50 ms
+[Net] snapshot starved False
+[Autoplay] trailer boss template 80 d 43.3 m
+[Autoplay] foe found True d 18.4 monsters 62 hero 13.0,67.0 move (0.00, 0.00) route False lv 30 hp 100%
+GameLoop: quest walk end reason=stick
+[Quality] rigid merge Town_Laborer: 18 part draws -> 1 (100 figures, 1881 -> 160 this run)
+[Quality] zone load aschenschlund 5184 ms (fetch 7 ms, build 5177 ms) memory 343 MB reserved 524 MB managed 79 MB over 3000 ms
+[Load] zone build stages aschenschlund: <>c__DisplayClass523_0.<Awake>b__729 2 ms ZoneView.Build 2153 ms TrapWarnings.Build 49 ms AmbientLife.Build 32 ms TownCrowd.Build 29 ms FieldNpcView.Build 3 ms
+[Load] zone build frames aschenschlund: 2908 ms in 19 frames between 19 handlers, longest 85 ms after TownCrowd.Build
+[Load] zone build frame timing aschenschlund: 19 frames avg cpu 247 ms render 10 ms gpu 10 ms, worst cpu 1465 ms gpu 171 ms
+[Load] steps files 3/3 handlers 19/19 thrown 0 hero 1/1 share 1.00
+[Load] world camera on at 84346 ms
+[Load] ready nav frostgrab parse 0.1 ms
+[Load] ready nav glutgruft parse 0.0 ms
+[Load] travel veil up 5.6 s built True
+[Input] kb=idle mouse=none touches=0 move=(0,0) stick=False tap=True moveAction=True
+ZoneView: camp fire sparks at 15,59 (hero passing)
+[lift] template 6 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Flat #D8442C gain 0.0 size 1.30 renderers 22 | body model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[Autoplay] trailer step fight t=85.6
+[Quality] shadow diet 89 effect and life casters off (716 this run)
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Input] kb=idle mouse=none touches=0 move=(0,0) stick=False tap=False moveAction=True
+[Net] drain 4 frames superseded 0 in 18.4 ms
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] trailer skill sk_sternenfall slot 7
+[feel] ground kick sk_meteor shake=0.000 kick=0.08
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_frostnova slot 3
+[Autoplay] foe found True d 2.0 monsters 62 hero 14.7,53.1 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] trailer skill sk_feuerball slot 5
+[Quality] first-fight hitch worst 100.2 ms over 5 frames zone aschenschlund cpu 50.6 ms gpu 4.3 ms
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] step dismiss
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 13 frames superseded 0 in 26.6 ms
+[Autoplay] trailer skill sk_feuerball slot 5
+[feel] sternenfall beat 0 shake=0.100 kick=0.00
+[Autoplay] trailer skill sk_sternenfall slot 7
+[feel] sternenfall beat 1 shake=0.100 kick=0.00
+[feel] sternenfall beat 2 shake=0.100 kick=0.00
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] fight
+[Net] state Connected srtt 351 jitter 86 outliers 1 frames/s in 34.9 out 15.7 bytes/s in 6127 out 304 maxDrain 16 maxAge 199 ms superseded 19 seqErrors 0 buffered 20 reconnects 0 interpDelay 200 underruns 158 maxFrozen 72 reconciles 22 horizonHolds 5 busyMuted 0 moved 3 over 0.3 m 2 maxCorr 0.91 m teleports 1 big by cause n0 h0 k0 l2 s0 m0 p0
+[Quality] shadow diet 12 effect and life casters off (808 this run)
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 4.6 monsters 54 hero 16.3,53.1 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+ZoneView: area mood safe -> none in aschenschlund
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Net] drain 6 frames superseded 0 in 2.9 ms
+[Autoplay] foe found True d 11.4 monsters 22 hero 14.7,37.0 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[feel] ground kick sk_meteor shake=0.000 kick=0.08
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe skipped at 18.4,25.3 (no way there)
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Net] state Connected srtt 309 jitter 37 outliers 1 frames/s in 23.2 out 17.9 bytes/s in 4516 out 348 maxDrain 8 maxAge 118 ms superseded 21 seqErrors 0 buffered 20 reconnects 0 interpDelay 200 underruns 236 maxFrozen 55 reconciles 45 horizonHolds 5 busyMuted 0 moved 13 over 0.3 m 9 maxCorr 2.57 m teleports 1 big by cause n0 h0 k0 l5 s0 m2 p0
+[Quality] T3 demotion skipped (shots build stays High)
+[Autoplay] foe found True d 13.4 monsters 21 hero 17.7,24.8 move (0.00, 0.00) route False lv 30 hp 100%
+[Net] drain 4 frames superseded 0 in 2.3 ms
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] step dismiss
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_frostnova slot 3
+[Autoplay] roll out of a warning, 2 m
+[Autoplay] trailer skill sk_feuerball slot 5
+[Quality] fps zone aschenschlund avg 11.7 p95 150.1 ms worst 1501.2 ms min 0.7 fps frames 353 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 380 max 622 setpass 91 batches 340 casters 94 anim posed 15.1 skipped 24.6 eval 3.32 ms anim changes/s 21.4 midfade cuts 98 cpu 55.0 ms render 14.5 ms gpu 2.8 ms after load below 30 fps
+[Autoplay] foe found True d 2.1 monsters 19 hero 21.4,17.1 move (0.00, 0.00) route False lv 30 hp 94%
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Quality] rigid merge Rig: 21 part draws -> 1 (120 figures, 2265 -> 189 this run)
+[feel] ground kick sk_meteor shake=0.000 kick=0.08
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Net] drain 7 frames superseded 0 in 20.9 ms
+[feel] sternenfall beat 0 shake=0.100 kick=0.00
+[feel] sternenfall beat 1 shake=0.100 kick=0.00
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Net] state Connected srtt 270 jitter 46 outliers 1 frames/s in 25.6 out 18.5 bytes/s in 3672 out 366 maxDrain 9 maxAge 158 ms superseded 23 seqErrors 0 buffered 29 reconnects 0 interpDelay 200 underruns 353 maxFrozen 22 reconciles 79 horizonHolds 5 busyMuted 0 moved 33 over 0.3 m 20 maxCorr 1.48 m teleports 1 big by cause n0 h0 k0 l6 s0 m3 p2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 4.4 monsters 20 hero 21.1,17.8 move (0.00, 0.00) route False lv 30 hp 95%
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_blinzeln slot 4
+[Net] drain 4 frames superseded 0 in 1.3 ms
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] foe found True d 5.7 monsters 5 hero 17.0,14.9 move (0.00, 0.00) route False lv 30 hp 98%
+[audio] top hit_flesh=5 anim_b4_fire_cultist_hit=2 anim_lightning_orb_loop=2 hit_crit=2 sfx_sk_funkenkette=2 ui_error=2 ui_ready=2 anim_b4_fire_cultist_attack=1
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] step dismiss
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] state Connected srtt 270 jitter 32 outliers 1 frames/s in 20.3 out 19.0 bytes/s in 2609 out 379 maxDrain 8 maxAge 344 ms superseded 25 seqErrors 0 buffered 20 reconnects 0 interpDelay 300 underruns 431 maxFrozen 20 reconciles 105 horizonHolds 5 busyMuted 0 moved 42 over 0.3 m 25 maxCorr 3.75 m teleports 1 big by cause n0 h0 k0 l4 s0 m0 p1
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Net] drain 4 frames superseded 3 in 0.2 ms
+[Autoplay] foe found True d 5.9 monsters 5 hero 12.0,19.9 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 4.8 monsters 5 hero 10.4,22.0 move (0.00, 0.00) route False lv 30 hp 100%
+[audio] top hit_flesh=6 ui_error=3 anim_fireball_core_loop=2 anim_lightning_orb_loop=2 sfx_sk_funkenkette=2 sfx_sk_mo_asch_feuerbolzen=2 warn_windup=2 anim_b4_fire_cultist_attack=1
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 4 frames superseded 0 in 0.8 ms
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] state Connected srtt 260 jitter 21 outliers 1 frames/s in 22.4 out 19.1 bytes/s in 2633 out 383 maxDrain 6 maxAge 299 ms superseded 29 seqErrors 0 buffered 28 reconnects 0 interpDelay 190 underruns 466 maxFrozen 6 reconciles 122 horizonHolds 5 busyMuted 0 moved 48 over 0.3 m 26 maxCorr 0.74 m teleports 1 big by cause n0 h0 k0 l1 s0 m0 p0
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] foe found True d 4.8 monsters 12 hero 10.4,22.0 move (0.00, 0.00) route False lv 30 hp 97%
+[audio] top anim_lightning_orb_loop=2 hit_flesh=2 sfx_sk_funkenkette=2 ui_error=2 anim_b4_fire_cultist_attack=1 anim_fireball_core_loop=1 hit_crit=1 hit_taken_cloth=1
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] step dismiss
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Net] drain 5 frames superseded 0 in 3.7 ms
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Quality] casters census zone aschenschlund: 70 visible casters; GameInstaller/World 51 GameInstaller/Zone 19
+[Quality] fps zone aschenschlund avg 16.4 p95 83.4 ms worst 416.7 ms min 2.4 fps frames 493 cap 60 scale 1.00 shadows 2048 vfx 1.00 draws avg 370 max 471 setpass 96 batches 327 casters 71 anim posed 4.4 skipped 6.8 eval 2.24 ms anim changes/s 7.9 midfade cuts 45 cpu 34.6 ms render 15.2 ms gpu 1.1 ms below 30 fps
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 4.9 monsters 16 hero 9.1,25.1 move (0.00, 0.00) route False lv 30 hp 100%
+[audio] top hit_flesh=8 anim_lightning_orb_loop=3 sfx_sk_funkenkette=3 sfx_sk_funkenkette_impact=3 sfx_sk_mo_asch_feuerbolzen=2 ui_error=2 warn_windup=2 anim_b4_fire_cultist_attack=1
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_blinzeln slot 4
+[Autoplay] trailer skill sk_feuerball slot 5
+[Net] drain 5 frames superseded 0 in 1.1 ms
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Net] state Connected srtt 304 jitter 52 outliers 1 frames/s in 22.5 out 18.7 bytes/s in 3638 out 392 maxDrain 6 maxAge 174 ms superseded 31 seqErrors 0 buffered 0 reconnects 0 interpDelay 200 underruns 483 maxFrozen 17 reconciles 145 horizonHolds 5 busyMuted 0 moved 59 over 0.3 m 31 maxCorr 3.75 m teleports 1 big by cause n0 h0 k0 l3 s0 m0 p2
+[Quality] T3 demotion skipped (shots build stays High)
+[Autoplay] trailer skill sk_frostnova slot 3
+[Autoplay] foe found True d 2.3 monsters 16 hero 8.1,35.5 move (0.00, 0.00) route False lv 30 hp 100%
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] drain 6 frames superseded 0 in 2.5 ms
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 4.8 monsters 10 hero 8.1,35.5 move (0.00, 0.00) route False lv 30 hp 100%
+[audio] top hit_flesh=5 ui_error=3 sfx_sk_mo_asch_feuerbolzen=2 warn_windup=2 anim_b4_fire_cultist_attack=1 anim_b4_fire_cultist_hit=1 anim_b4_fire_cultist_idle=1 anim_b4_fire_cultist_ranged=1
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] step dismiss
+[Autoplay] roll out of a warning, 2 m
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Net] drain 5 frames superseded 0 in 0.2 ms
+[Autoplay] trailer skill sk_frostnova slot 3
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Net] state Connected srtt 311 jitter 77 outliers 1 frames/s in 20.9 out 19.0 bytes/s in 2666 out 383 maxDrain 8 maxAge 216 ms superseded 36 seqErrors 0 buffered 20 reconnects 0 interpDelay 300 underruns 579 maxFrozen 17 reconciles 161 horizonHolds 5 busyMuted 0 moved 65 over 0.3 m 33 maxCorr 0.52 m teleports 1 big by cause n0 h0 k0 l0 s0 m2 p0
+[Autoplay] foe found True d 30.5 monsters 16 hero 12.6,36.4 move (0.00, 0.00) route False lv 30 hp 100%
+ZoneView: area mood none -> aschenschlund/aschefeld in aschenschlund
+[lift] template 14 flash 0.00 glow RGBA(1.000, 1.000, 1.000, 1.000) tint Own #4E4639 gain 0.0 size 0.96 renderers 24 | hips model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | spine model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | head model True accent False shader Nyr/Hero supported True passes 3 emissiveFactor False _EmissionColor True kw [] block base RGBA(0.000, 0.000, 0.000, 0.000) emissive RGBA(0.000, 0.000, 0.000, 0.000) | shaders [Nyr/Lit, Nyr/Hero] dead slots 0
+[Net] drain 4 frames superseded 0 in 1.9 ms
+[Quality] rigid merge Rig: 17 part draws -> 1 (140 figures, 2712 -> 212 this run)
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_feuerball slot 5
+[Autoplay] trailer skill sk_meteor slot 6
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] foe found True d 5.6 monsters 38 hero 35.7,36.9 move (0.00, 0.00) route False lv 30 hp 87%
+[Quality] rigid merge Rig: 41 part draws -> 2 (160 figures, 3048 -> 233 this run)
+[Autoplay] trailer skill sk_funkenkette slot 2
+[Autoplay] trailer skill sk_sternenfall slot 7
+[Autoplay] trailer step travel-nexus t=160.7
+[Autoplay] step travel:nexus
