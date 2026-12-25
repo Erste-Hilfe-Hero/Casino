@@ -1,0 +1,78 @@
+# Android start check of an app package that is built elsewhere. Free Linux minutes of this public repo.
+# No secret and no game source lives here. The package comes from the build host through a gate URL in rl-droid.txt
+# (OIDC-checked), runs on an emulator, and pictures and log go back through the gate only.
+name: Rolly Android start check
+on:
+  push:
+    branches: [nyrathen-ios-ci]
+    paths: [rl-droid.txt]
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: rolly-droid
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      AUD: rolly-ios-gate
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Token and gate
+        run: |
+          set -euo pipefail
+          GATE=$(head -n1 rl-droid.txt | tr -d '[:space:]')
+          case "$GATE" in https://*) ;; *) echo "rl-droid.txt must hold the https gate URL"; exit 1;; esac
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
+          { echo "GATE=$GATE"; echo "TOKEN=$TOKEN"; echo "RES=$RUNNER_TEMP/res"; echo "PACK=$RUNNER_TEMP/pack"; } >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/res/report" "$RUNNER_TEMP/pack"
+      - name: Fetch the exported project
+        run: |
+          set -euo pipefail
+          H=${GATE#https://}; H=${H%%/*}
+          # ask a public resolver directly: the mac's own resolver caches the early "no such name"
+          IP=""
+          for i in $(seq 1 60); do
+            IP=$(dig +short @1.1.1.1 "$H" A | grep -E '^[0-9.]+$' | head -n1 || true)
+            [ -n "$IP" ] && break
+            echo "waiting for the tunnel name ($i)"; sleep 10
+          done
+          [ -n "$IP" ] || { echo "the tunnel name never resolved"; exit 1; }
+          RESOLVE="$H:443:$IP"; echo "RESOLVE=$RESOLVE" >> "$GITHUB_ENV"
+          # the OIDC token lives about 5 minutes, so take a fresh one after the wait
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
+          curl -fsS --resolve "$RESOLVE" --retry 8 --retry-delay 10 --retry-all-errors -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
+          echo "received $(wc -c < "$RUNNER_TEMP/x.tgz") bytes"
+          tar -xzf "$RUNNER_TEMP/x.tgz" -C "$PACK" && rm "$RUNNER_TEMP/x.tgz"
+          test -f "$PACK/droidcheck.sh"
+      - name: Emulator start check (result goes back through the gate only)
+        continue-on-error: true
+        run: |
+          set -uo pipefail
+          sudo chmod 666 /dev/kvm; pip install --quiet --break-system-packages pillow
+          mkdir -p "$RES/app/none.app"
+          bash "$PACK/droidcheck.sh" "$PACK" "$RES/report" && echo "check: started" || { echo "check: did not pass (report goes back through the gate)"; exit 1; }
+      - name: Send the report back through the gate
+        if: always()
+        run: |
+          set -uo pipefail
+          cd "$RUNNER_TEMP"
+          rm -rf "$PACK"
+          tar -czf app.tar.gz -C "$RES" .
+          ls -l app.tar.gz | awk '{print "payload", $5, "bytes"}'
+          # the first token can expire during a long archive (Nyrathen run 2): ask for a fresh one
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
+          split -b 90m -d -a 3 app.tar.gz part-
+          i=0
+          for f in part-*; do
+            curl -fsS ${RESOLVE:+--resolve "$RESOLVE"} --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary "@$f" "$GATE/part/$i" > /dev/null
+            i=$((i+1))
+          done
+          SUM=$(sha256sum app.tar.gz | cut -d' ' -f1)
+          curl -fsS ${RESOLVE:+--resolve "$RESOLVE"} --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$i/$SUM"
+          echo "sent $i parts"
