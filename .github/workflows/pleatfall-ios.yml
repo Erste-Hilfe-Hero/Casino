@@ -4,16 +4,16 @@
 # which the gate checks. The job archives UNSIGNED, runs a simulator launch check and
 # sends app + a report back through the gate. Nothing is uploaded as an artifact, nothing is pushed, and the log
 # prints only step results (details travel back through the gate).
-name: Burnline iOS compile
+name: Pleatfall iOS compile
 on:
   push:
-    branches: [claude/project-thread-37snfr]
+    branches: [claude/project-thread-c5mcyw]
     paths: [ios.txt]
 permissions:
   contents: read
   id-token: write
 concurrency:
-  group: burnline-ios
+  group: pleatfall-ios
   cancel-in-progress: true
 jobs:
   compile:
@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 170
     env:
       DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
-      AUD: burnline-gate
+      AUD: pleatfall-gate
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Xcode 27.2 only

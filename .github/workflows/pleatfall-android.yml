@@ -2,23 +2,23 @@
 # No secret and no game source lives here. The bundle comes from the build host through a gate URL in android.txt; every
 # request carries this job's GitHub OIDC token, which the gate checks. The log prints only step results, details travel
 # back through the gate; nothing is uploaded as an artifact and nothing is pushed.
-name: Burnline Android start check
+name: Pleatfall Android start check
 on:
   push:
-    branches: [claude/project-thread-37snfr]
+    branches: [claude/project-thread-c5mcyw]
     paths: [android.txt]
 permissions:
   contents: read
   id-token: write
 concurrency:
-  group: burnline-android
+  group: pleatfall-android
   cancel-in-progress: true
 jobs:
   start:
     runs-on: ubuntu-latest
     timeout-minutes: 80
     env:
-      AUD: burnline-gate
+      AUD: pleatfall-gate
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Fetch the bundle, start it, send the report back
