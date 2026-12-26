@@ -1,0 +1,51 @@
+# Nyrathen Android start check. Free Linux minutes of this public repo; no game code, no secret and no picture of the game stays here.
+# The package and its check script come from the build host (gate URL in nyr-droid.txt, OIDC-checked), run on an emulator, and pictures
+# and logs go back through the gate; this public log only says whether it started.
+name: Nyrathen Android check
+on:
+  push:
+    branches: [nyrathen-ios-ci]
+    paths: [nyr-droid.txt]
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: nyrathen-droid
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Token and gate
+        run: |
+          set -euo pipefail
+          GATE=$(head -n1 nyr-droid.txt | tr -d '[:space:]')
+          case "$GATE" in https://*) ;; *) echo "nyr-droid.txt must hold the https gate URL"; exit 1;; esac
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=nyrathen-ios-gate" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
+          { echo "GATE=$GATE"; echo "TOKEN=$TOKEN"; } >> "$GITHUB_ENV"
+      - name: Fetch the package
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/b" "$RUNNER_TEMP/out"; echo "OUTD=$RUNNER_TEMP/out" >> "$GITHUB_ENV"
+          curl -fsS --retry 60 --retry-all-errors --retry-delay 10 --doh-url https://cloudflare-dns.com/dns-query -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
+          tar -xzf "$RUNNER_TEMP/x.tgz" -C "$RUNNER_TEMP/b" && rm "$RUNNER_TEMP/x.tgz"
+          test -f "$RUNNER_TEMP/b/droidcheck.sh"
+      - name: Start on an emulator
+        run: |
+          set -uo pipefail
+          sudo chmod 666 /dev/kvm
+          bash "$RUNNER_TEMP/b/droidcheck.sh" "$RUNNER_TEMP/b" "$OUTD" && echo "check: runs" || { echo "check: did not pass (report goes back through the gate)"; exit 1; }
+      - name: Pictures and logs back to the build host
+        if: always()
+        run: |
+          set -uo pipefail
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=nyrathen-ios-gate" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
+          O="${OUTD:-$RUNNER_TEMP/out}"; mkdir -p "$O"; echo "run ${GITHUB_RUN_ID}" > "$O/run.txt"
+          cd "$RUNNER_TEMP"; tar -czf back.tar.gz -C "$O" .; rm -f back-part-*; split -b 40m -a 3 back.tar.gz back-part-
+          n=0; for p in back-part-*; do curl -fsS --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary @"$p" "$GATE/part/$n"; n=$((n + 1)); done
+          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$n/$(sha256sum back.tar.gz | cut -d' ' -f1)"
+          echo "sent $n parts, $(du -h back.tar.gz | cut -f1)"
