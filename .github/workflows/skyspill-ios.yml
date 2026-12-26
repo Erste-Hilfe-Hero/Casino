@@ -1,0 +1,50 @@
+# Compile and simulator check of an Xcode project that is made elsewhere. Free macOS minutes of this public repo.
+# No secret and no game source lives here. The project comes from the build host through the gate address in ios.txt; every request
+# carries this job's GitHub OIDC token, which the gate checks. The log prints only step results, the report goes back through the
+# gate, nothing is uploaded as an artifact.
+name: Skyspill iOS check
+on:
+  push:
+    branches: [claude/project-thread-y0nntw]
+    paths: [ios.txt]
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: skyspill-ios
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: xcode-27
+    timeout-minutes: 45
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      AUD: skyspill-gate
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          sparse-checkout: ios.txt
+          sparse-checkout-cone-mode: false
+      - name: Fetch the project
+        run: |
+          set -euo pipefail
+          GATE=$(head -n1 ios.txt | tr -d '[:space:]'); case "$GATE" in https://*) ;; *) echo "ios.txt must hold the https gate address"; exit 1;; esac
+          cat > "$RUNNER_TEMP/gate.sh" <<'S'
+          # sends one request to the gate with a fresh token (it lives about 5 minutes); the public resolver knows the new name first
+          T=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$T"
+          P=$1; shift; curl -fsS --doh-url https://cloudflare-dns.com/dns-query --retry 8 --retry-all-errors --retry-delay 10 -H "Authorization: Bearer $T" "$@" "$GATE$P"
+          S
+          echo "GATE=$GATE" >> "$GITHUB_ENV"; export GATE
+          mkdir -p "$RUNNER_TEMP/pack" "$RUNNER_TEMP/out"; xcodebuild -version
+          bash "$RUNNER_TEMP/gate.sh" /xcode.tar.gz -o "$RUNNER_TEMP/x.tgz"
+          tar -xzf "$RUNNER_TEMP/x.tgz" -C "$RUNNER_TEMP/pack"; test -d "$RUNNER_TEMP/pack/app/ios/App/App.xcodeproj"
+      - name: Compile, plain start and self-playing tour on iPhone and iPad
+        run: bash "$RUNNER_TEMP/pack/simcheck.sh" "$RUNNER_TEMP/pack" "$RUNNER_TEMP/out" && echo passed || { echo "not passed, see the report"; exit 1; }
+      - name: Send the report back
+        if: always()
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"; tar -czf r.tgz -C out .; ls -l r.tgz | awk '{print $5, "bytes"}'
+          bash gate.sh /part/0 -X PUT --data-binary @r.tgz
+          bash gate.sh "/done/1/$(shasum -a 256 r.tgz | cut -d' ' -f1)" -X POST
