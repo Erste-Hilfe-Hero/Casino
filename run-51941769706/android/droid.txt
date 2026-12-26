@@ -1,0 +1,64 @@
+yes: standard output: Broken pipe
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+abis x86_64,arm64-v8a
+Performing Streamed Install
+Success
+picture 0-start-1 11:36:33
+picture 0-start-2 11:37:01
+picture 0-start-3 11:37:29
+picture 0-start-4 11:37:57
+picture 1-shop 11:38:14
+picture 2-title 11:38:22
+picture 3-begun 11:39:07
+picture 4-play-1 11:39:20
+picture 4-play-2 11:39:33
+picture 4-play-3 11:39:46
+picture 4-play-4 11:39:59
+picture 5-return 11:40:18
+DROID app runs at the end
+Unity lines 263 exceptions 64
+== store lines
+12-26 11:36:04.505  4819  4905 W BillingClient: There was an exception while unbinding service!
+12-26 11:36:04.505  4819  4905 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@9235608
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at android.app.ContextImpl.unbindService(ContextImpl.java:2168)
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:923)
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbj(com.android.billingclient:billing@@8.3.0:1)
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:10)
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+12-26 11:36:04.505  4819  4905 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-26 11:36:04.506  4819  4905 W BillingClient: There was an exception while unbinding service!
+12-26 11:36:04.506  4819  4905 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@62b2fc6
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at android.app.ContextImpl.unbindService(ContextImpl.java:2168)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:923)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbj(com.android.billingclient:billing@@8.3.0:1)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:10)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+12-26 11:36:04.506  4819  4905 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-26 11:36:04.508  4819  4905 W BillingClient: There was an exception while unbinding service!
+12-26 11:36:04.508  4819  4905 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@d9bcab4
+12-26 11:36:04.508  4819  4905 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+cut: Broken pipe (os error 32)
+cut: write error: Broken pipe
+grep: write error: Broken pipe
