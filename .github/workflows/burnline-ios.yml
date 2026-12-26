@@ -19,7 +19,7 @@ jobs:
   compile:
     # every iOS build uses Xcode 27 (label xcode-27); 27.2 pinned, the job fails on anything else
     runs-on: xcode-27
-    timeout-minutes: 120
+    timeout-minutes: 170
     env:
       DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
       AUD: burnline-gate
