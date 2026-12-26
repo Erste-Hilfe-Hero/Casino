@@ -1,0 +1,112 @@
+# iOS compile step for an Xcode project that is exported elsewhere. Free macOS minutes of this public repo.
+# No secret and no game source lives here. The exported Xcode project 
+# comes from the build host through a gate URL in ios.txt; every request carries this job's GitHub OIDC token,
+# which the gate checks. The job archives UNSIGNED, runs a simulator launch check and
+# sends app + a report back through the gate. Nothing is uploaded as an artifact, nothing is pushed, and the log
+# prints only step results (details travel back through the gate).
+name: Velvet iOS compile
+on:
+  push:
+    branches: [claude/project-thread-a8ssob]
+    paths: [ios.txt]
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: velvet-ios
+  cancel-in-progress: true
+jobs:
+  compile:
+    # every iOS build uses Xcode 27 (label xcode-27); 27.2 pinned, the job fails on anything else
+    runs-on: xcode-27
+    timeout-minutes: 120
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      AUD: velvet-gate
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Xcode 27.2 only
+        run: |
+          set -euo pipefail
+          xcodebuild -version | head -n1
+          xcodebuild -version | head -n1 | grep -qx 'Xcode 27.2' || { echo "not Xcode 27.2"; exit 1; }
+      - name: Token and gate
+        run: |
+          set -euo pipefail
+          GATE=$(head -n1 ios.txt | tr -d '[:space:]')
+          case "$GATE" in https://*) ;; *) echo "ios.txt must hold the https gate URL"; exit 1;; esac
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
+          { echo "GATE=$GATE"; echo "TOKEN=$TOKEN"; echo "RES=$RUNNER_TEMP/res"; echo "PACK=$RUNNER_TEMP/pack"; } >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/res/report" "$RUNNER_TEMP/pack"
+      - name: Fetch the exported project
+        run: |
+          set -euo pipefail
+          H=${GATE#https://}; H=${H%%/*}
+          # ask a public resolver directly: the mac's own resolver caches the early "no such name"
+          IP=""
+          for i in $(seq 1 60); do
+            IP=$(dig +short @1.1.1.1 "$H" A | grep -E '^[0-9.]+$' | head -n1 || true)
+            [ -n "$IP" ] && break
+            echo "waiting for the tunnel name ($i)"; sleep 10
+          done
+          [ -n "$IP" ] || { echo "the tunnel name never resolved"; exit 1; }
+          RESOLVE="$H:443:$IP"; echo "RESOLVE=$RESOLVE" >> "$GITHUB_ENV"
+          sudo dscacheutil -flushcache 2>/dev/null || true; sudo killall -HUP mDNSResponder 2>/dev/null || true
+          # the OIDC token lives about 5 minutes, so take a fresh one after the wait
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
+          curl -fsS --resolve "$RESOLVE" --retry 8 --retry-delay 10 --retry-all-errors -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz"
+          echo "received $(wc -c < "$RUNNER_TEMP/x.tgz") bytes"
+          tar -xzf "$RUNNER_TEMP/x.tgz" -C "$PACK" && rm "$RUNNER_TEMP/x.tgz"
+          test -d "$PACK/app/ios/App/App.xcodeproj"
+      - name: Archive unsigned
+        run: |
+          set -euo pipefail
+          R="$RES/report"
+          cd "$PACK/app/ios/App"
+          PROJ=$(ls -d *.xcodeproj | head -n1); SCHEME=${PROJ%.xcodeproj}
+          xcodebuild -project "$PROJ" -scheme "$SCHEME" -configuration Release -destination generic/platform=iOS \
+            -archivePath "$RUNNER_TEMP/a.xcarchive" archive \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" DEVELOPMENT_TEAM="" PROVISIONING_PROFILE_SPECIFIER="" \
+            > "$R/archive.log" 2>&1 || { echo "archive failed (log goes back through the gate)"; exit 1; }
+          SRC=$(ls -d "$RUNNER_TEMP"/a.xcarchive/Products/Applications/*.app | head -n1)
+          mkdir -p "$RES/app" && cp -R "$SRC" "$RES/app/"
+          APP="$RES/app/$(basename "$SRC")"
+          # the host signs everything again
+          find "$APP" -name _CodeSignature -type d -prune -exec rm -rf {} +
+          rm -f "$APP/embedded.mobileprovision"
+          { echo "xcode $(xcodebuild -version | head -n1)"
+            echo "DTXcode $(plutil -extract DTXcode raw "$APP/Info.plist" 2>/dev/null || echo none)"
+            echo "version $(plutil -extract CFBundleShortVersionString raw "$APP/Info.plist") $(plutil -extract CFBundleVersion raw "$APP/Info.plist")"
+            for pl in "$APP/Info.plist" "$APP"/Frameworks/*.framework/Info.plist; do echo "$pl: MinimumOSVersion $(plutil -extract MinimumOSVersion raw "$pl" 2>/dev/null || echo none)"; done
+          } > "$R/app-info.txt"
+          echo "archive ok"
+      - name: Simulator launch check (result goes back through the gate only)
+        continue-on-error: true
+        run: |
+          set -uo pipefail
+          APP=$(ls -d "$RES"/app/*.app | head -n1)
+          if [ -f "$PACK/simcheck.sh" ]; then
+            if bash "$PACK/simcheck.sh" "$PACK" "$RES/report/sim" > "$RES/report/sim-run.log" 2>&1; then echo "simulator check: started"; else echo "simulator check: did not pass (report goes back through the gate)"; exit 1; fi
+          else echo "simulator check: not shipped"; exit 1; fi
+      - name: Send app and report back through the gate
+        if: always()
+        run: |
+          set -uo pipefail
+          cd "$RUNNER_TEMP"
+          rm -rf "$PACK"
+          tar -czf app.tar.gz -C "$RES" .
+          ls -l app.tar.gz | awk '{print "payload", $5, "bytes"}'
+          # the first token can expire during a long archive (Nyrathen run 2): ask for a fresh one
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
+          split -b 90m -d -a 3 app.tar.gz part-
+          i=0
+          for f in part-*; do
+            curl -fsS ${RESOLVE:+--resolve "$RESOLVE"} --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary "@$f" "$GATE/part/$i" > /dev/null
+            i=$((i+1))
+          done
+          SUM=$(shasum -a 256 app.tar.gz | cut -d' ' -f1)
+          curl -fsS ${RESOLVE:+--resolve "$RESOLVE"} --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$i/$SUM"
+          echo "sent $i parts"
