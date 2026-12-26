@@ -1,0 +1,44 @@
+# Start check of an Android bundle that is built elsewhere, in an emulator (this public repo's Linux machines have KVM).
+# No secret and no game source lives here. The bundle comes from the build host through a gate URL in android.txt; every
+# request carries this job's GitHub OIDC token, which the gate checks. The log prints only step results, details travel
+# back through the gate; nothing is uploaded as an artifact and nothing is pushed.
+name: Galehorn Android start check
+on:
+  push:
+    branches: [claude/project-thread-txxjh2]
+    paths: [android.txt]
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: galehorn-android
+  cancel-in-progress: true
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env:
+      AUD: galehorn-gate
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Fetch the bundle, start it, send the report back
+        run: |
+          set -uo pipefail
+          GATE=$(head -n1 android.txt | tr -d '[:space:]')
+          case "$GATE" in https://*) ;; *) echo "android.txt must hold the https gate URL"; exit 1;; esac
+          token() { TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | jq -r .value); echo "::add-mask::$TOKEN"; }
+          H=${GATE#https://}; H=${H%%/*}; IP=""
+          for i in $(seq 1 60); do
+            IP=$(dig +short @1.1.1.1 "$H" A | grep -E '^[0-9.]+$' | head -n1 || true); [ -n "$IP" ] && break; sleep 10
+          done
+          [ -n "$IP" ] || { echo "the tunnel name never resolved"; exit 1; }
+          R="$H:443:$IP"; P="$RUNNER_TEMP/pack"; RES="$RUNNER_TEMP/res"; mkdir -p "$P" "$RES/report"
+          token
+          curl -fsS --resolve "$R" --retry 8 --retry-delay 10 --retry-all-errors -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" | tar -xz -C "$P" || exit 1
+          rc=0; timeout -k 20 3300 bash "$P/emucheck.sh" "$P/app.aab" "$RES/report" > /dev/null 2>&1 || rc=$?
+          [ $rc -eq 0 ] && echo "start check: passed" || echo "start check: did not pass (report goes back through the gate)"
+          cd "$RUNNER_TEMP"; tar -czf back.tgz -C "$RES" .; token
+          split -b 90m -d -a 3 back.tgz part-; i=0
+          for f in part-*; do curl -fsS --resolve "$R" --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary "@$f" "$GATE/part/$i" || exit 1; i=$((i+1)); done
+          curl -fsS --resolve "$R" --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$i/$(sha256sum back.tgz | cut -d' ' -f1)" || exit 1
+          exit $rc
