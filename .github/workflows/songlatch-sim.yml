@@ -37,7 +37,12 @@ jobs:
           tar -xzf "$RUNNER_TEMP/x.tgz" -C "$RUNNER_TEMP/b" && rm "$RUNNER_TEMP/x.tgz"
           test -d "$RUNNER_TEMP/b/app/ios/App/App.xcodeproj"; xcodebuild -version
       - name: Build, start and tour on iPhone and iPad (the log only travels back encrypted)
-        run: bash "$RUNNER_TEMP/b/simcheck.sh" "$RUNNER_TEMP/b" "$RUNNER_TEMP/out"
+        timeout-minutes: 25
+        # After 22 minutes the check ends itself with all its simulator processes, so the pictures taken so far still travel back.
+        run: |
+          bash "$RUNNER_TEMP/b/simcheck.sh" "$RUNNER_TEMP/b" "$RUNNER_TEMP/out" & P=$!
+          for i in $(seq 1 264); do kill -0 $P 2>/dev/null || { wait $P; exit $?; }; sleep 5; done
+          echo "Time is up"; kill -9 $P; pkill -9 -x simctl; pkill -9 -x xcodebuild; pkill -9 -x Simulator; pkill -9 -f launchd_sim; exit 1
       - name: Push the encrypted result
         if: always()
         env:
