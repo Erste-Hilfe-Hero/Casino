@@ -1,0 +1,109 @@
+yes: standard output: Broken pipe
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+abis x86_64,arm64-v8a
+Performing Streamed Install
+Success
+DROID app gone cold start 1
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+  package: com.nyrathen.ambergrave
+    Historical Process Exit for uid=10192
+        ApplicationExitInfo #0:
+          timestamp=2026-12-27 19:51:04.943 pid=4474 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=com.nyrathen.ambergrave reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 description=null state=empty trace=null
+12-27 19:50:28.489   552   907 I am_proc_died: [0,1049,WebViewLoader-x86_64,-700,0]
+12-27 19:50:43.338   552   605 I am_kill : [0,3695,com.android.intentresolver,0,change com.android.intentresolver]
+12-27 19:50:43.434   552   605 I am_kill : [0,3764,com.android.nfc,0,change com.android.nfc]
+12-27 19:51:03.746   552   605 I am_kill : [0,4639,com.google.android.settings.intelligence,0,change com.google.android.settings.intelligence]
+12-27 19:51:04.937   552  2305 I ActivityManager: Process com.nyrathen.ambergrave (pid 4474) has died: fg  TOP 
+12-27 19:51:04.937   552  2305 I am_proc_died: [0,4474,com.nyrathen.ambergrave,0,2]
+12-27 19:51:10.784   552   605 I am_kill : [0,2664,com.google.android.gm,0,change com.google.android.gm]
+12-27 19:51:13.045   153   153 I lowmemorykiller: lmkd data connection established
+12-27 19:51:13.099   153   153 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-27 19:51:13.099   153   153 I lowmemorykiller: Properties reinitilized
+12-27 19:51:13.099  5246  5246 I lowmemorykiller: lmkd updated properties successfully
+12-27 19:51:13.099   153   153 I lowmemorykiller: lmkd data connection dropped
+12-27 19:51:13.099   153   153 I lowmemorykiller: closing lmkd data connection
+12-27 19:51:13.456   552   626 I ActivityManager: Process com.google.android.gms.persistent (pid 1510) has died: fg  BTOP
+12-27 19:51:13.456   552   626 I am_proc_died: [0,1510,com.google.android.gms.persistent,0,3]
+12-27 19:51:13.483   552   994 I ActivityManager: Process com.google.android.gms (pid 1574) has died: fg  BFGS
+12-27 19:51:13.483   552   994 I am_proc_died: [0,1574,com.google.android.gms,0,5]
+12-27 19:51:13.823   552  2063 I ActivityManager: Process com.google.android.gms.ui (pid 4839) has died: svc SVC 
+12-27 19:51:13.824   552  2063 I am_proc_died: [0,4839,com.google.android.gms.ui,500,10]
+cold start 2 ok, loaded in 4.06 s,  TOTAL PSS: 310313 TOTAL RSS: 497632 TOT
+cold start 3 ok, loaded in 2.78 s,  TOTAL PSS: 310406 TOTAL RSS: 497096 TOT
+cold start 4 ok, loaded in 2.60 s,  TOTAL PSS: 310029 TOTAL RSS: 497532 TOT
+cold start 5 ok, loaded in 2.84 s,  TOTAL PSS: 310357 TOTAL RSS: 497172 TOT
+cold start 6 ok, loaded in 2.74 s,  TOTAL PSS: 310111 TOTAL RSS: 496692 TOT
+cold start 7 ok, loaded in 2.60 s,  TOTAL PSS: 309959 TOTAL RSS: 497376 TOT
+cold start 8 ok, loaded in 2.75 s,  TOTAL PSS: 310942 TOTAL RSS: 498140 TOT
+cold start 9 ok, loaded in 2.75 s,  TOTAL PSS: 309643 TOTAL RSS: 496812 TOT
+cold start 10 ok, loaded in 2.62 s,  TOTAL PSS: 310291 TOTAL RSS: 496804 TOT
+cold start 11 ok, loaded in 2.56 s,  TOTAL PSS: 310560 TOTAL RSS: 497024 TOT
+cold start 12 ok, loaded in 2.55 s,  TOTAL PSS: 309972 TOTAL RSS: 496544 TOT
+picture 0-start-1 19:56:00
+picture 0-start-2 19:56:26
+picture 0-start-3 19:56:55
+picture 0-start-4 19:57:26
+picture 0-start-5 19:58:29
+picture 1-shop 19:59:17
+picture 2-title 19:59:27
+picture 3-begun 20:00:10
+picture 4-play-1 20:00:24
+picture 4-play-2 20:00:37
+picture 4-play-3 20:00:50
+picture 4-play-4 20:01:03
+picture 5-return 20:01:22
+DROID app runs at the end
+Unity lines 129 exceptions 7
+== exceptions
+== game lines
+12-27 19:55:34.055  7552  7573 I Unity   : [Ambergrave] boot 1.1.0 Android 2400x1080
+12-27 19:55:36.774  7552  7573 I Unity   : [Ambergrave] loaded in 2.69 s
+12-27 19:59:54.326  7552  7573 I Unity   : [Ambergrave] zone bw_verge 96x90, 143 figures, 1647 props
+12-27 20:00:00.758  7552  7573 I Unity   : [Ambergrave] quality: 3 fps, 100 % late, 4 hitches: step 0 -> 2 (very slow)
+12-27 20:00:09.774  7552  7573 I Unity   : [Ambergrave] quality: 4 fps, 100 % late, 3 hitches: step 2 -> 4 (very slow)
+12-27 20:01:09.531  7552  7573 W Unity   : [Ambergrave] low memory
+== store lines
+12-27 19:55:34.907  7552  7573 W BillingClient: There was an exception while unbinding service!
+12-27 19:55:34.907  7552  7573 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@39574ea
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at android.app.ContextImpl.unbindService(ContextImpl.java:2168)
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:923)
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbj(com.android.billingclient:billing@@8.3.0:1)
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:10)
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+12-27 19:55:34.907  7552  7573 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-27 19:55:34.908  7552  7573 W BillingClient: There was an exception while unbinding service!
+12-27 19:55:34.908  7552  7573 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@491ce78
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at android.app.ContextImpl.unbindService(ContextImpl.java:2168)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:923)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbj(com.android.billingclient:billing@@8.3.0:1)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:10)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+12-27 19:55:34.908  7552  7573 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-27 19:55:34.909  7552  7573 W BillingClient: There was an exception while unbinding service!
+12-27 19:55:34.909  7552  7573 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@1cdf5b6
+12-27 19:55:34.909  7552  7573 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
