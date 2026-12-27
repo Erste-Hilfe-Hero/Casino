@@ -56,6 +56,7 @@ jobs:
           test -n "$APP"; echo "APP=$APP" >> "$GITHUB_ENV"; du -sh "$APP"
           rm -rf "$RUNNER_TEMP/b"
       - name: Screenshots on iPhone 6.9" and iPad 13"
+        timeout-minutes: 85
         run: |
           set -uo pipefail
           OUTD="$RUNNER_TEMP/out"; mkdir -p "$OUTD"; echo "OUTD=$OUTD" >> "$GITHUB_ENV"
@@ -109,7 +110,7 @@ jobs:
               done
               grep -qE '\[Tour\] done' "$D/app.log" && break
               case $i in 90|120|180|300) [ -z "$seen" ] && xcrun simctl io "$UDID" screenshot "$D/raw-start-$i.png" >/dev/null 2>&1 && echo "timed shot $TAG start-$i";; esac
-              [ $i -ge 2700 ] && { echo "tour did not finish in 22 min"; break; }
+              [ $(( $(date +%s) - T0 )) -ge 2100 ] && { echo "tour did not finish in 35 min"; break; } # run 52141847187 hung for 80 minutes and left no picture
               kill -0 $APPPID 2>/dev/null || { echo "app exited"; break; }
             done
             kill $APPPID 2>/dev/null || true
