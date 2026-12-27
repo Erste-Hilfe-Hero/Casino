@@ -1,0 +1,25 @@
+# One-time (Ali 27.12 10:49Z "Beides löschen alles"): remove Rolly on the Cheese + Last Drive from this repo: branches
+# rolly-sim-out + lastdrive-sim-out, and their workflows and gate files on nyrathen-ios-ci.
+name: Rolly + Last Drive cleanup
+on:
+  push:
+    branches: [claude/project-thread-3s1me5]
+    paths: [.github/workflows/rl-ld-cleanup.yml]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: nyrathen-ios-ci
+      - name: Remove files on nyrathen-ios-ci
+        run: |
+          git config user.name nyrathen-bot && git config user.email bot@nyrathen.invalid
+          git rm -q --ignore-unmatch .github/workflows/lastdrive-sim.yml .github/workflows/rolly-droid.yml .github/workflows/rolly-ios.yml .github/workflows/rolly-sim.yml ld-sim.txt rl-droid.txt rl-req.txt rl-sim.txt
+          git commit -qm "chore: remove Rolly on the Cheese + Last Drive (games deleted)" && git push -q origin HEAD:nyrathen-ios-ci && echo "files removed" || echo "nothing to remove"
+      - name: Delete branches
+        run: |
+          for b in rolly-sim-out lastdrive-sim-out; do git push -q origin --delete "refs/heads/$b" && echo "deleted $b" || echo "FAIL $b"; done
