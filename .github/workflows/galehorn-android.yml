@@ -14,17 +14,41 @@ concurrency:
   group: galehorn-android
   cancel-in-progress: true
 jobs:
+  # android.txt holds the gate address, or the commit of the build: then this cheap machine waits until the build host has put
+  # "<commit> <address>" on its page. So the request can be written together with the build and nobody copies an address.
+  address:
+    runs-on: ubuntu-latest
+    timeout-minutes: 125
+    outputs:
+      gate: ${{ steps.find.outputs.gate }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - id: find
+        run: |
+          set -uo pipefail
+          WANT=$(head -n1 android.txt | tr -d '[:space:]'); GATE=""
+          if printf '%s' "$WANT" | grep -qE '^[0-9a-f]{40}$'; then
+            for i in $(seq 1 720); do
+              read -r C U _ <<< "$(curl -fsS -m 20 "https://play.nyrathen.com/legal/gate-galehorn-android.txt?t=$(date +%s)" 2>/dev/null | head -n1) x x"
+              [ "$C" = "$WANT" ] && { GATE=$U; break; }
+              sleep 10
+            done
+          else GATE=$WANT; fi
+          printf '%s' "$GATE" | grep -qE '^https://[a-z0-9-]+\.trycloudflare\.com$' || { echo "no gate address for android.txt"; exit 1; }
+          echo "gate=$GATE" >> "$GITHUB_OUTPUT"
   start:
+    needs: address
     runs-on: ubuntu-latest
     timeout-minutes: 80
     env:
       AUD: galehorn-gate
+      ADDRESS: ${{ needs.address.outputs.gate }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Fetch the bundle, start it, send the report back
         run: |
           set -uo pipefail
-          GATE=$(head -n1 android.txt | tr -d '[:space:]')
+          GATE=$ADDRESS
           case "$GATE" in https://*) ;; *) echo "android.txt must hold the https gate URL"; exit 1;; esac
           token() { TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | jq -r .value); echo "::add-mask::$TOKEN"; }
           H=${GATE#https://}; H=${H%%/*}; IP=""
