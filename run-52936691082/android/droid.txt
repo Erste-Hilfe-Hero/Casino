@@ -1,0 +1,183 @@
+yes: standard output: Broken pipe
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+abis x86_64,arm64-v8a
+Performing Streamed Install
+Success
+DROID app gone right after boot
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+  package: com.nyrathen.ambergrave
+    Historical Process Exit for uid=10192
+        ApplicationExitInfo #0:
+          timestamp=2026-12-31 09:09:20.575 pid=4548 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=com.nyrathen.ambergrave reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=309MB rss=493MB description=null state=empty trace=null
+12-31 09:08:37.882   549   902 I am_proc_died: [0,1045,WebViewLoader-x86_64,-700,0]
+12-31 09:08:53.885   549   603 I am_kill : [0,3700,com.android.intentresolver,0,change com.android.intentresolver]
+12-31 09:08:54.685   549   603 I am_kill : [0,3801,com.android.nfc,0,change com.android.nfc]
+12-31 09:08:55.181   549   603 I am_kill : [0,2423,com.google.android.gm,0,change com.google.android.gm]
+12-31 09:09:12.305   549   603 I am_kill : [0,4689,com.google.android.settings.intelligence,0,change com.google.android.settings.intelligence]
+12-31 09:09:20.574   549   626 I ActivityManager: Process com.nyrathen.ambergrave (pid 4548) has died: fg  TOP 
+12-31 09:09:20.574   549   626 I am_proc_died: [0,4548,com.nyrathen.ambergrave,0,2]
+12-31 09:09:25.386   151   151 I lowmemorykiller: lmkd data connection established
+12-31 09:09:25.424   151   151 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-31 09:09:25.424   151   151 I lowmemorykiller: Properties reinitilized
+12-31 09:09:25.424  5256  5256 I lowmemorykiller: lmkd updated properties successfully
+12-31 09:09:25.424   151   151 I lowmemorykiller: lmkd data connection dropped
+12-31 09:09:25.424   151   151 I lowmemorykiller: closing lmkd data connection
+-- around the end
+12-31 09:09:14.918  4548  4548 I wm_on_paused_called: [44733048,com.unity3d.player.UnityPlayerGameActivity,performPause,661]
+12-31 09:09:14.918  4548  4590 I Unity   : Handle cmd APP_CMD_PAUSE(14)
+12-31 09:09:15.026  1142  1142 D CarrierSvcBindHelper: onPackageModified: com.nyrathen.ambergrave
+12-31 09:09:15.141  1142  1478 D ImsResolver: maybeAddedImsService, packageName: com.nyrathen.ambergrave
+12-31 09:09:15.247   918   918 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: com.nyrathen.ambergrave, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-31 09:09:15.269  1148  1185 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-31 09:09:15.270  1148  1185 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-31 09:09:15.880  1675  3219 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:16.116  1575  3178 I BlockstoreStorage: Clearing Blockstore Data for package com.nyrathen.ambergrave [CONTEXT service_id=258 ]
+12-31 09:09:16.246  1764  1764 I AiAiEcho: AppFetcherImpl onPackageChanged com.nyrathen.ambergrave.
+12-31 09:09:16.247  1764  2548 I AiAiEcho: AppIndexer Package:[com.nyrathen.ambergrave] UserProfile:[0] Enabled:[true].
+12-31 09:09:16.247  1764  2548 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.nyrathen.ambergrave], userId:[0], reason:[package is updated.].
+12-31 09:09:16.547   549   579 I am_pss  : [4548,10192,com.nyrathen.ambergrave,323773440,299253760,0,517251072,0,2,9]
+12-31 09:09:16.658  1148  1185 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-31 09:09:16.667  1148  1185 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-31 09:09:16.957  1675  3219 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:16.973  1785  2078 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:17.817  1859  2913 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:18.321  4909  4991 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:18.338  4909  4991 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:18.346  4909  4991 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:18.474  1518  3550 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-31 09:09:18.514  4909  4991 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:18.527  1518  3550 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-31 09:09:18.631  4909  5006 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:18.844  4909  4991 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:19.026  1675  1745 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:19.314  4909  5027 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:0,last3:], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-31 09:09:19.323  4909  5007 I BugleRcsEngine: [55] brnl.h: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
+12-31 09:09:19.396  1518  4835 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-31 09:09:19.448  1859  2914 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:19.477  4548  4590 I Unity   : Handle cmd APP_CMD_TERM_WINDOW(2)
+12-31 09:09:19.508  4909  5028 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:0,last3:], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-31 09:09:19.639  1859  2899 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:19.730  4548  4548 I wm_on_stop_called: [44733048,com.unity3d.player.UnityPlayerGameActivity,handleRelaunchActivity,1]
+12-31 09:09:19.730  4548  4590 I Unity   : Handle cmd APP_CMD_STOP(15)
+12-31 09:09:19.731  4548  4590 I Unity   : Handle cmd APP_CMD_SAVE_STATE(13)
+12-31 09:09:19.732  4909  4993 I BugleRcsEngine: [48] brnl.h: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
+12-31 09:09:19.733  4548  4548 I IL2CPP  : JNI_OnUnload
+12-31 09:09:19.733  4909  4993 I BugleTransport: RCS Configuration is empty. Enabled transport is Dual Reg [CONTEXT ratelimit_period="5 SECONDS" ]
+12-31 09:09:19.733  4909  4993 I BugleTransport: refreshChatTransport: isChatAvailable: false, enabledTransport: 1, configuration: <empty>
+12-31 09:09:19.733  4548  4590 I Unity   : Handle cmd APP_CMD_DESTROY(16)
+12-31 09:09:19.733  4548  4590 I Unity   : UnityApplication::DestroyInstance
+12-31 09:09:19.741   549   626 D CoreBackPreview: Window{7e95cbd u0 com.nyrathen.ambergrave/com.unity3d.player.UnityPlayerGameActivity}: Setting back callback null
+12-31 09:09:19.858  1859  2914 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:19.944  1859  2899 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:19.969  4174  4260 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:20.057  1859  2914 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:20.185  4548  4590 I Unity   : Starting Idle Loop
+12-31 09:09:20.185  4548  4590 I Unity   : UnityApplication::FinalDestroyInstance
+12-31 09:09:20.383  1859  2579 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:20.425  5070  5130 I BugleRcsEngine: [64] brnl.h: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
+12-31 09:09:20.437  5070  5130 I BugleRcsEngine: [64] brnl.h: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
+12-31 09:09:20.462  4548  4590 I Unity   : Quitting process
+12-31 09:09:20.463  1859  2899 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:20.536  1859  2579 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-31 09:09:20.571   549  2215 I ImeTracker: com.nyrathen.ambergrave:d306b076: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+12-31 09:09:20.571   549  2215 I ImeTracker: com.nyrathen.ambergrave:d306b076: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-31 09:09:20.572   549  2743 I WindowManager: WIN DEATH: Window{7e95cbd u0 com.nyrathen.ambergrave/com.unity3d.player.UnityPlayerGameActivity}
+12-31 09:09:20.572   549  2743 W InputManager-JNI: Input channel object '7e95cbd com.nyrathen.ambergrave/com.unity3d.player.UnityPlayerGameActivity (client)' was disposed without first being removed with the input manager!
+12-31 09:09:20.574   549   626 I ActivityManager: Process com.nyrathen.ambergrave (pid 4548) has died: fg  TOP 
+12-31 09:09:20.574   549   626 I am_proc_died: [0,4548,com.nyrathen.ambergrave,0,2]
+grep: write error: Broken pipe
+grep: write error: Broken pipe
+fresh install 1 ok, loaded in 1.94 s
+fresh install 2 ok, loaded in 1.88 s
+fresh install 3 ok, loaded in 1.86 s
+fresh install 4 ok, loaded in 1.90 s
+fresh install 5 ok, loaded in 1.89 s
+fresh install 6 ok, loaded in 1.88 s
+fresh install 7 ok, loaded in 1.88 s
+fresh install 8 ok, loaded in 1.81 s
+picture 0-start-1 09:14:41
+picture 0-start-2 09:15:11
+picture 0-start-3 09:15:39
+picture 0-start-4 09:16:07
+picture 0-start-5 09:17:10
+picture 1-shop 09:17:58
+picture 1-shop-bundles 09:18:15
+picture 1-shop-outfits 09:18:32
+picture 2-title 09:18:41
+picture 3-begun 09:19:24
+picture 4-play-1 09:19:37
+picture 4-play-2 09:19:49
+picture 4-play-3 09:20:03
+picture 4-play-4 09:20:17
+picture 5-return 09:20:36
+DROID app runs at the end
+Unity lines 227 exceptions 7
+== exceptions
+== game lines
+12-31 09:14:18.684  7810  7838 I Unity   : [Ambergrave] step engine 130 ms, 0 pictures, at 0.13 s
+12-31 09:14:18.967  7810  7838 I Unity   : [Ambergrave] step texts 303 ms, 0 pictures, at 0.43 s
+12-31 09:14:18.995  7810  7838 I Unity   : [Ambergrave] boot 1.2.0 Android 2400x1080
+12-31 09:14:20.779  7810  7838 I Unity   : [Ambergrave] step interface 1799 ms, 4 pictures, at 2.23 s
+12-31 09:14:20.923  7810  7838 I Unity   : [Ambergrave] loaded in 1.92 s
+12-31 09:14:37.232  7810  7838 I Unity   : [Ambergrave] step models 51 16466 ms, 11 pictures, at 18.70 s
+12-31 09:14:40.970  7810  7838 I Unity   : [Ambergrave] step light 3737 ms, 2 pictures, at 22.44 s
+12-31 09:14:44.783  7810  7838 I Unity   : [Ambergrave] step ground 3813 ms, 1 pictures, at 26.25 s
+12-31 09:14:45.415  7810  7838 I Unity   : [Ambergrave] step camp 632 ms, 1 pictures, at 26.88 s
+12-31 09:14:46.029  7810  7838 I Unity   : [Ambergrave] step title 613 ms, 0 pictures, at 27.49 s
+12-31 09:15:14.090  7810  7838 I Unity   : [Ambergrave] shaders ready, 20 in 33823 ms
+12-31 09:19:43.019  7810  7838 I Unity   : [Ambergrave] step simulation 296989 ms, 674 pictures, at 324.48 s
+12-31 09:19:44.312  7810  7838 I Unity   : [Ambergrave] step models 98 1294 ms, 12 pictures, at 325.78 s
+12-31 09:19:45.244  7810  7838 I Unity   : [Ambergrave] step light 931 ms, 8 pictures, at 326.71 s
+12-31 09:19:48.905  7810  7838 I Unity   : [Ambergrave] step ground 3661 ms, 1 pictures, at 330.37 s
+12-31 09:19:49.173  7810  7838 I Unity   : [Ambergrave] step place 269 ms, 1 pictures, at 330.64 s
+12-31 09:19:50.831  7810  7838 I Unity   : [Ambergrave] step figures 1657 ms, 6 pictures, at 332.30 s
+12-31 09:19:51.003  7810  7838 I Unity   : [Ambergrave] step ready 173 ms, 0 pictures, at 332.47 s
+12-31 09:19:51.004  7810  7838 I Unity   : [Ambergrave] zone bw_verge 96x90, 149 figures, 1649 props
+12-31 09:19:57.299  7810  7838 I Unity   : [Ambergrave] quality: 3 fps, 100 % late, 3 hitches: step 0 -> 2 (very slow)
+12-31 09:20:05.094  7810  7838 I Unity   : [Ambergrave] quality: 4 fps, 100 % late, 2 hitches: step 2 -> 4 (very slow)
+12-31 09:20:22.678  7810  7838 W Unity   : [Ambergrave] low memory
+== store lines
+12-31 09:14:20.564  7810  7838 W BillingClient: There was an exception while unbinding service!
+12-31 09:14:20.564  7810  7838 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@19edd12
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at android.app.ContextImpl.unbindService(ContextImpl.java:2168)
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:923)
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbj(com.android.billingclient:billing@@8.3.0:1)
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:10)
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+12-31 09:14:20.564  7810  7838 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-31 09:14:20.565  7810  7838 W BillingClient: There was an exception while unbinding service!
+12-31 09:14:20.565  7810  7838 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@86596e0
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at android.app.ContextImpl.unbindService(ContextImpl.java:2168)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:923)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbj(com.android.billingclient:billing@@8.3.0:1)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:10)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+12-31 09:14:20.565  7810  7838 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+12-31 09:14:20.566  7810  7838 W BillingClient: There was an exception while unbinding service!
+12-31 09:14:20.566  7810  7838 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@c09b85e
+12-31 09:14:20.566  7810  7838 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
