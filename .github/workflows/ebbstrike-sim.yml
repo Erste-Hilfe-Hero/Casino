@@ -152,8 +152,9 @@ jobs:
               kill -0 $APPPID 2>/dev/null || { echo "app exited"; break; }
             done
             # an interrupt, not a kill: simctl writes the index of the film only then
-            kill -INT $FILM 2>/dev/null || true; for k in $(seq 60); do kill -0 $FILM 2>/dev/null || break; sleep 1; done
-            avconvert -s "$RUNNER_TEMP/$TAG.mov" -o "$D/film.mp4" -p Preset1280x720 --replace >/dev/null 2>&1 || echo "::warning::film of $TAG not converted: $(tail -n 2 "$RUNNER_TEMP/$TAG-film.log")"
+            kill -INT $FILM 2>/dev/null || true; for k in $(seq 300); do kill -0 $FILM 2>/dev/null || break; sleep 1; done # 1.5 GB took over a minute to close (run 53149970936)
+            [ -n "${FF:-}" ] || { pip3 install -q --break-system-packages imageio-ffmpeg >/dev/null 2>&1 || true; FF=$(python3 -c 'import imageio_ffmpeg as f; print(f.get_ffmpeg_exe())' || echo ffmpeg); }
+            "$FF" -v error -y -i "$RUNNER_TEMP/$TAG.mov" -vf "scale='if(gt(iw,ih),1280,-2)':'if(gt(iw,ih),-2,1280)',fps=30" -c:v libx264 -preset veryfast -crf 29 -maxrate 900k -bufsize 2M -pix_fmt yuv420p -an "$D/film.mp4" > "$RUNNER_TEMP/$TAG-cut.log" 2>&1 || echo "::warning::film of $TAG not converted: $(tail -n 2 "$RUNNER_TEMP/$TAG-cut.log" | tr '\n' ' ')"
             ls -la "$RUNNER_TEMP/$TAG.mov" "$D/film.mp4" 2>/dev/null || true
             # a file over 100 MB would make the push of all pictures fail
             [ -f "$D/film.mp4" ] && [ "$(stat -f %z "$D/film.mp4")" -gt 95000000 ] && { rm "$D/film.mp4"; echo "::warning::film of $TAG too large"; } || true
