@@ -155,9 +155,7 @@ jobs:
             kill -INT $FILM 2>/dev/null || true; for k in $(seq 300); do kill -0 $FILM 2>/dev/null || break; sleep 1; done # 1.5 GB took over a minute to close (run 53149970936)
             [ -n "${FF:-}" ] || { pip3 install -q --break-system-packages imageio-ffmpeg >/dev/null 2>&1 || true; FF=$(python3 -c 'import imageio_ffmpeg as f; print(f.get_ffmpeg_exe())' || echo ffmpeg); }
             "$FF" -v error -y -i "$RUNNER_TEMP/$TAG.mov" -vf "scale='if(gt(iw,ih),1280,-2)':'if(gt(iw,ih),-2,1280)',fps=30" -c:v libx264 -preset veryfast -crf 29 -maxrate 900k -bufsize 2M -pix_fmt yuv420p -an "$D/film.mp4" > "$RUNNER_TEMP/$TAG-cut.log" 2>&1 || echo "::warning::film of $TAG not converted: $(tail -n 2 "$RUNNER_TEMP/$TAG-cut.log" | tr '\n' ' ')"
-            # the first battle once more in full size, for the preview video of the store (T1 = the battle is on the screen)
-            [ "$TAG" = iphone69 ] && [ -n "${T1:-}" ] && { "$FF" -v error -y -ss $((T1 - T0 - 4)) -t 60 -i "$RUNNER_TEMP/$TAG.mov" -c:v libx264 -preset veryfast -crf 18 -maxrate 11M -bufsize 20M -pix_fmt yuv420p -an "$D/battle.mp4" 2>&1 | tail -2 || true; }
-            ls -la "$RUNNER_TEMP/$TAG.mov" "$D/film.mp4" "$D/battle.mp4" 2>/dev/null || true
+            ls -la "$RUNNER_TEMP/$TAG.mov" "$D/film.mp4" 2>/dev/null || true
             # a file over 100 MB would make the push of all pictures fail
             [ -f "$D/film.mp4" ] && [ "$(stat -f %z "$D/film.mp4")" -gt 95000000 ] && { rm "$D/film.mp4"; echo "::warning::film of $TAG too large"; } || true
             kill $APPPID 2>/dev/null || true
