@@ -23,7 +23,7 @@ jobs:
           sleep 3; ls -l /dev/kvm
       - name: Emulator image
         run: |
-          set -eo pipefail
+          set -e
           SDK="$ANDROID_HOME/cmdline-tools/latest/bin"
           yes | "$SDK/sdkmanager" "system-images;android-34;google_apis;x86_64" emulator platform-tools > /dev/null
           echo no | "$SDK/avdmanager" create avd -n t -k "system-images;android-34;google_apis;x86_64" -d pixel_6 > /dev/null
@@ -32,7 +32,7 @@ jobs:
         run: |
           set -euo pipefail
           GATE=""
-          for i in $(seq 1 120); do
+          for i in $(seq 1 180); do
             U=$(curl -fsS --max-time 15 https://play.nyrathen.com/legal/tasty-emu-gate.txt 2>/dev/null | head -n1 | tr -d '[:space:]' || true)
             if echo "$U" | grep -qE '^https://[a-z0-9-]+\.trycloudflare\.com$'; then
               [ "$(curl -s -o /dev/null -w '%{http_code}' --max-time 15 "$U/xcode.tar.gz" || true)" = 403 ] && { GATE=$U; break; }
