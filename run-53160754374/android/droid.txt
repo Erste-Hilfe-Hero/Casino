@@ -1,0 +1,97 @@
+yes: standard output: Broken pipe
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+abis x86_64,arm64-v8a
+Performing Streamed Install
+Success
+right after boot ok, loaded in 2.27 s
+fresh install 1 ok, loaded in 1.89 s
+fresh install 2 ok, loaded in 1.85 s
+fresh install 3 ok, loaded in 1.84 s
+fresh install 4 ok, loaded in 1.83 s
+fresh install 5 ok, loaded in 1.84 s
+fresh install 6 ok, loaded in 1.86 s
+fresh install 7 ok, loaded in 1.88 s
+fresh install 8 ok, loaded in 1.87 s
+picture 0-start-1 15:52:06
+picture 0-start-2 15:52:33
+picture 0-start-3 15:53:01
+picture 0-start-4 15:53:32
+picture 0-start-5 15:54:35
+picture 1-shop 15:55:22
+picture 1-shop-bundles 15:55:39
+picture 1-shop-outfits 15:55:57
+picture 2-title 15:56:05
+picture 3-begun 15:56:48
+picture 4-play-1 15:56:59
+picture 4-play-2 15:57:13
+picture 4-play-3 15:57:26
+picture 4-play-4 15:57:39
+picture 5-return 15:57:59
+DROID app runs at the end
+Unity lines 228 exceptions 7
+== exceptions
+== game lines
+01-01 15:51:40.916  7726  7746 I Unity   : [Ambergrave] step engine 102 ms, 0 pictures, at 0.10 s
+01-01 15:51:41.204  7726  7746 I Unity   : [Ambergrave] step texts 309 ms, 0 pictures, at 0.41 s
+01-01 15:51:41.230  7726  7746 I Unity   : [Ambergrave] boot 1.3.0 Android 2400x1080
+01-01 15:51:42.969  7726  7746 I Unity   : [Ambergrave] step interface 1764 ms, 4 pictures, at 2.18 s
+01-01 15:51:43.100  7726  7746 I Unity   : [Ambergrave] loaded in 1.86 s
+01-01 15:51:58.729  7726  7746 I Unity   : [Ambergrave] step models 51 15761 ms, 11 pictures, at 17.94 s
+01-01 15:52:02.514  7726  7746 I Unity   : [Ambergrave] step light 3785 ms, 2 pictures, at 21.72 s
+01-01 15:52:06.703  7726  7746 I Unity   : [Ambergrave] step ground 4188 ms, 1 pictures, at 25.91 s
+01-01 15:52:07.310  7726  7746 I Unity   : [Ambergrave] step camp 609 ms, 1 pictures, at 26.52 s
+01-01 15:52:07.924  7726  7746 I Unity   : [Ambergrave] step title 614 ms, 0 pictures, at 27.13 s
+01-01 15:52:35.482  7726  7746 I Unity   : [Ambergrave] shaders ready, 20 in 33158 ms
+01-01 15:56:58.084  7726  7746 I Unity   : [Ambergrave] step simulation 290161 ms, 676 pictures, at 317.29 s
+01-01 15:57:00.095  7726  7746 I Unity   : [Ambergrave] step models 100 2012 ms, 18 pictures, at 319.30 s
+01-01 15:57:01.356  7726  7746 I Unity   : [Ambergrave] step light 1260 ms, 11 pictures, at 320.56 s
+01-01 15:57:04.670  7726  7746 I Unity   : [Ambergrave] step ground 3316 ms, 1 pictures, at 323.88 s
+01-01 15:57:04.878  7726  7746 I Unity   : [Ambergrave] step place 208 ms, 1 pictures, at 324.09 s
+01-01 15:57:06.134  7726  7746 I Unity   : [Ambergrave] step figures 1255 ms, 6 pictures, at 325.34 s
+01-01 15:57:06.323  7726  7746 I Unity   : [Ambergrave] step ready 189 ms, 0 pictures, at 325.53 s
+01-01 15:57:06.324  7726  7746 I Unity   : [Ambergrave] zone bw_verge 104x98, 161 figures, 2021 props
+01-01 15:57:12.539  7726  7746 I Unity   : [Ambergrave] quality: 3 fps, 100 % late, 3 hitches: step 0 -> 2 (very slow)
+01-01 15:57:20.068  7726  7746 I Unity   : [Ambergrave] quality: 4 fps, 100 % late, 2 hitches: step 2 -> 4 (very slow)
+01-01 15:57:45.405  7726  7746 W Unity   : [Ambergrave] low memory
+== store lines
+01-01 15:51:42.699  7726  7746 W BillingClient: There was an exception while unbinding service!
+01-01 15:51:42.699  7726  7746 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@b3925d2
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at android.app.ContextImpl.unbindService(ContextImpl.java:2168)
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:923)
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbj(com.android.billingclient:billing@@8.3.0:1)
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:10)
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+01-01 15:51:42.699  7726  7746 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+01-01 15:51:42.700  7726  7746 W BillingClient: There was an exception while unbinding service!
+01-01 15:51:42.700  7726  7746 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@1f0eda0
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at android.app.ContextImpl.unbindService(ContextImpl.java:2168)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:923)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbj(com.android.billingclient:billing@@8.3.0:1)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:10)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+01-01 15:51:42.700  7726  7746 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+01-01 15:51:42.701  7726  7746 W BillingClient: There was an exception while unbinding service!
+01-01 15:51:42.701  7726  7746 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@ddfcd1e
+01-01 15:51:42.701  7726  7746 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
