@@ -45,7 +45,8 @@ jobs:
           TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=nyrathen-ios-gate" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
           echo "::add-mask::$TOKEN"
           O="${OUTD:-$RUNNER_TEMP/out}"; mkdir -p "$O"; echo "run ${GITHUB_RUN_ID}" > "$O/run.txt"
-          cd "$RUNNER_TEMP"; tar -czf back.tar.gz -C "$O" .; rm -f back-part-*; split -b 40m -a 3 back.tar.gz back-part-
-          n=0; for p in back-part-*; do curl -fsS --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary @"$p" "$GATE/part/$n"; n=$((n + 1)); done
-          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$n/$(sha256sum back.tar.gz | cut -d' ' -f1)"
+          cd "$RUNNER_TEMP"; tar -czf back.tar.gz -C "$O" .; rm -f back-part-*; split -b 10m -a 3 back.tar.gz back-part-
+          token() { TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=nyrathen-ios-gate" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])'); echo "::add-mask::$TOKEN"; }  # a fresh one for every request: uploads can outlast it
+          n=0; for p in back-part-*; do token; curl -fsS --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary @"$p" "$GATE/part/$n"; n=$((n + 1)); done
+          token; curl -fsS --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$n/$(sha256sum back.tar.gz | cut -d' ' -f1)"
           echo "sent $n parts, $(du -h back.tar.gz | cut -f1)"
