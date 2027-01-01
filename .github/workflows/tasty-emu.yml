@@ -1,0 +1,92 @@
+# Flavorland Android launch check: one start of the store build in an emulator. No game code and no secret lives here.
+# The build host serves the APK through its OIDC-checked gate and gets screenshots and log back the same way.
+name: Tasty Island Android emulator check
+on:
+  push:
+    branches: [claude/project-thread-ue7042]
+    paths: [tasty-emu.txt]
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: tasty-emu
+  cancel-in-progress: true
+jobs:
+  emu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          sleep 3; ls -l /dev/kvm
+      - name: Emulator image
+        run: |
+          set -eo pipefail
+          SDK="$ANDROID_HOME/cmdline-tools/latest/bin"
+          yes | "$SDK/sdkmanager" "system-images;android-34;google_apis;x86_64" emulator platform-tools > /dev/null
+          echo no | "$SDK/avdmanager" create avd -n t -k "system-images;android-34;google_apis;x86_64" -d pixel_6 > /dev/null
+          echo "hw.ramSize=4096" >> "$HOME/.android/avd/t.avd/config.ini"
+      - name: Fetch the app from the gate
+        run: |
+          set -euo pipefail
+          GATE=""
+          for i in $(seq 1 120); do
+            U=$(curl -fsS --max-time 15 https://play.nyrathen.com/legal/tasty-emu-gate.txt 2>/dev/null | head -n1 | tr -d '[:space:]' || true)
+            if echo "$U" | grep -qE '^https://[a-z0-9-]+\.trycloudflare\.com$'; then
+              [ "$(curl -s -o /dev/null -w '%{http_code}' --max-time 15 "$U/xcode.tar.gz" || true)" = 403 ] && { GATE=$U; break; }
+            fi
+            sleep 10
+          done
+          [ -n "$GATE" ] || { echo "no live gate"; exit 1; }
+          echo "GATE=$GATE" >> "$GITHUB_ENV"
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=nyrathen-ios-gate" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
+          curl -fsS --retry 3 -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/a.tgz"
+          tar -xzf "$RUNNER_TEMP/a.tgz" -C "$RUNNER_TEMP"; ls -l "$RUNNER_TEMP/universal.apk"
+      - name: Start the app
+        run: |
+          set -uo pipefail
+          export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          OUT="$RUNNER_TEMP/out"; mkdir -p "$OUT"; S="$OUT/summary.txt"; : > "$S"
+          emulator -avd t -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot > "$OUT/emulator.log" 2>&1 &
+          timeout 600 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 5; done' || { echo "FAIL emulator did not boot" >> "$S"; exit 0; }
+          echo "booted, abis $(adb shell getprop ro.product.cpu.abilist)" >> "$S"
+          adb shell wm size >> "$S"
+          adb shell settings put global window_animation_scale 0
+          adb install -r "$RUNNER_TEMP/universal.apk" >> "$S" 2>&1 || { echo "FAIL install" >> "$S"; exit 0; }
+          P=com.nyrathen.amysmergebakery
+          echo "app $(adb shell dumpsys package $P | grep -m2 -E 'versionName|versionCode' | tr -s ' ' | tr '\n' ' ')" >> "$S"
+          ACT=$(adb shell cmd package resolve-activity --brief $P | tail -1 | tr -d '\r')
+          alive() { [ -n "$(adb shell pidof $P | tr -d '\r')" ] && echo "alive at $1" >> "$S" || echo "FAIL process gone at $1" >> "$S"; }
+          shot() { adb exec-out screencap -p > "$OUT/$1.png"; alive "$1"; }
+          # fractions of a 1080x2400 screen
+          tap() { adb shell input tap "$1" "$2"; sleep "${3:-8}"; }
+          adb logcat -c
+          adb shell am start -W -n "$ACT" >> "$S" 2>&1
+          sleep 30; shot 01-30s
+          sleep 60; shot 02-90s
+          tap 965 250 15; shot 03-after-skip
+          sleep 20; shot 04-board
+          tap 890 180 10; shot 05-gems-plus
+          tap 540 1200 5; shot 06-tap-mid
+          adb shell am force-stop $P; sleep 3
+          adb shell am start -W -n "$ACT" >> "$S" 2>&1; sleep 60; shot 07-second-start
+          adb shell am force-stop $P; sleep 3
+          adb shell "am start -W -n $ACT -e unity '-tishot shop -tidemo 8'" >> "$S" 2>&1; sleep 60; shot 08-shop-arg
+          adb logcat -d | grep -E 'Unity|AndroidRuntime|FATAL|Tasty|TIBilling|amysmergebakery|DEBUG +:' | tail -n 1500 > "$OUT/logcat.txt"
+          echo "fatal lines: $(grep -c -E 'FATAL EXCEPTION|Fatal signal' "$OUT/logcat.txt")" >> "$S"
+          echo "exception lines: $(grep -c 'Exception' "$OUT/logcat.txt")" >> "$S"
+          adb emu kill || true
+      - name: Send results back
+        if: always()
+        run: |
+          set -uo pipefail
+          [ -n "${GATE:-}" ] && [ -d "$RUNNER_TEMP/out" ] || exit 0
+          cd "$RUNNER_TEMP"; tar -czf up.tar.gz -C out .
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=nyrathen-ios-gate" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          echo "::add-mask::$TOKEN"
+          curl -fsS --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary @up.tar.gz "$GATE/part/0"
+          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/1/$(sha256sum up.tar.gz | cut -d' ' -f1)"
+          cat out/summary.txt
