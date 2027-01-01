@@ -121,6 +121,9 @@ jobs:
             xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularBars 4 || true
             xcrun simctl install "$UDID" "$APP"
             echo "launch $TAG utc $(python3 -c 'import datetime; print(datetime.datetime.utcnow().strftime("%H:%M:%S.%f")[:-3])')"; T0=$(date +%s)
+            # the whole run as a film, started before the app so that the first loading picture is in it
+            xcrun simctl io "$UDID" recordVideo --codec h264 --force "$RUNNER_TEMP/$TAG.mov" > "$RUNNER_TEMP/$TAG-film.log" 2>&1 & FILM=$!
+            sleep 3
             xcrun simctl launch --console-pty "$UDID" "$BID" > "$D/app.log" 2>&1 & APPPID=$!
             # start-up check: early timed shots show how soon the loading screen is on screen
             ( for s in 3 5 8 12 15 20 30; do while [ $(( $(date +%s) - T0 )) -lt $s ]; do sleep 0.2; done
@@ -148,6 +151,12 @@ jobs:
               [ $i -ge 2900 ] && { echo "tour did not finish in 25 min"; break; }
               kill -0 $APPPID 2>/dev/null || { echo "app exited"; break; }
             done
+            # an interrupt, not a kill: simctl writes the index of the film only then
+            kill -INT $FILM 2>/dev/null || true; for k in $(seq 60); do kill -0 $FILM 2>/dev/null || break; sleep 1; done
+            avconvert -s "$RUNNER_TEMP/$TAG.mov" -o "$D/film.mp4" -p Preset1280x720 --replace >/dev/null 2>&1 || echo "::warning::film of $TAG not converted: $(tail -n 2 "$RUNNER_TEMP/$TAG-film.log")"
+            ls -la "$RUNNER_TEMP/$TAG.mov" "$D/film.mp4" 2>/dev/null || true
+            # a file over 100 MB would make the push of all pictures fail
+            [ -f "$D/film.mp4" ] && [ "$(stat -f %z "$D/film.mp4")" -gt 95000000 ] && { rm "$D/film.mp4"; echo "::warning::film of $TAG too large"; } || true
             kill $APPPID 2>/dev/null || true
             # the game's own frame per shot (ScreenCapture to Documents/shot-NAME.png, exact size, never rotated) beats the simctl capture
             mkdir -p "$D/u"; [ -n "$DATA" ] && cp "$DATA"/Documents/shot-*.png "$D/u/" 2>/dev/null || true
