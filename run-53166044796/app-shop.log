@@ -1,0 +1,181 @@
+CrashReporter: initialized
+2027-01-01 17:08:00.741 Flavorland[61067:149994] Built from '6000.3/staging' branch, Version '6000.3.26f1 (de8167e7440c)', Build type 'Release', Scripting Backend 'il2cpp'
+2027-01-01 17:08:00.744 Flavorland[61067:149994] MemoryManager: Using 'Default' Allocator.
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+-> applicationDidFinishLaunching()
+-> sceneWillEnterForeground()
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Initializing Metal device caps: Apple iOS simulator GPU
+Apple GPU Family: 2
+MSL Version: 3.0
+Has Float MSAA: 0
+Has Float Filtering: 0
+ReadWrite Texture Tier: 0
+Initialize engine version: 6000.3.26f1 (de8167e7440c)
+UnloadTime: 0.267875 ms
+GameLoop: device Apple iOS simulator GPU, Metal (Metal), model arm64, cpu 3x, mem 7168 MB, screen 1320x2868
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:Awake()
+UnityEngine.GameObject:Internal_AddComponentWithType(Type)
+UnityEngine.GameObject:AddComponent()
+
+[Tasty] start, screen 1320x2868, scale 3, dpi 0, W 440, lang en
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:BootGame()
+Tasty.App:Awake()
+UnityEngine.GameObject:Internal_AddComponentWithType(Type)
+UnityEngine.GameObject:AddComponent()
+
+CADisplayLink created
+[Tasty] first frame after 0.19 s
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:Update()
+
+Player Setting 'Adjust iOS FPS based on thermal state' is ON
+thermalStateDidChange: Nominal
+Thermal state is Nominal/Fair. Setting target frame rate to 60.
+-> applicationWillEnterForeground()
+-> sceneDidBecomeActive()
+-> applicationDidBecomeActive()
+[Tasty] shotstate shop modal=shop
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.G:RunLater()
+Tasty.G:Frame(Single)
+Tasty.App:Update()
+
+GameLoop: fps p5 24.9 p50 55.5 max frame 643 ms, target 60, frames 414, idle30 frames 0, cpu ms p50 11.4 p95 17.6 max 254.1, gfx per frame: batches 300, uploads 34.1, verts 169312, memory MB: reserved 94, script 56
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen main fps p5 10000.0 p50 10000.0 max frame 0 ms, target 60, frames 1, idle30 frames 0, cpu ms p50 0.0 p95 0.0 max 0.0
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen shop fps p5 24.9 p50 55.5 max frame 643 ms, target 60, frames 413, idle30 frames 0, cpu ms p50 11.4 p95 17.6 max 254.1
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: fps p5 28.5 p50 47.9 max frame 56 ms, target 60, frames 411, idle30 frames 0, cpu ms p50 11.8 p95 16.9 max 23.7, gfx per frame: batches 300, uploads 31.6, verts 168450, memory MB: reserved 94, script 56
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen shop fps p5 28.5 p50 47.9 max frame 56 ms, target 60, frames 411, idle30 frames 0, cpu ms p50 11.8 p95 16.9 max 23.7
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: fps - (idle frames 300), gfx per frame: batches 300, uploads 32.3, verts 168447, memory MB: reserved 94, script 56
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen shop fps - (idle frames 300)
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: fps - (idle frames 298), gfx per frame: batches 300, uploads 31.6, verts 168444, memory MB: reserved 94, script 56
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen shop fps - (idle frames 298)
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: fps - (idle frames 294), gfx per frame: batches 300, uploads 30.6, verts 168443, memory MB: reserved 94, script 56
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen shop fps - (idle frames 294)
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: fps - (idle frames 272), gfx per frame: batches 300, uploads 32.0, verts 168434, memory MB: reserved 94, script 56
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen shop fps - (idle frames 272)
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: fps - (idle frames 270), gfx per frame: batches 300, uploads 31.2, verts 168434, memory MB: reserved 94, script 56
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen shop fps - (idle frames 270)
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: fps - (idle frames 299), gfx per frame: batches 300, uploads 31.6, verts 168437, memory MB: reserved 94, script 56
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen shop fps - (idle frames 299)
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: fps - (idle frames 278), gfx per frame: batches 300, uploads 30.5, verts 168430, memory MB: reserved 94, script 56
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen shop fps - (idle frames 278)
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: fps - (idle frames 287), gfx per frame: batches 300, uploads 31.9, verts 168429, memory MB: reserved 94, script 56
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+GameLoop: screen shop fps - (idle frames 287)
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+Tasty.App:FpsLog()
+Tasty.App:Update()
+
+com.nyrathen.amysmergebakery: 61067

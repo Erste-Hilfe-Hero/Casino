@@ -1,0 +1,22 @@
+casino run 53166044796
+app Flavorland.app com.nyrathen.amysmergebakery 1.0.5 (245)
+device iPhone_18_Pro_Max 8032D466-0CD8-413E-84DF-4E303703E126 iOS-27-2
+boot rc=0
+bootstatus rc=0
+scene intro first content after about 15 s
+scene intro process alive (pid ?)
+scene intro: 100 log lines, '[Tasty] start' lines: 1
+scene board first content after about 15 s
+scene board process alive (pid ?)
+scene board: 140 log lines, '[Tasty] start' lines: 1
+scene shop first content after about 15 s
+scene shop process alive (pid ?)
+scene shop: 180 log lines, '[Tasty] start' lines: 1
+video walkthrough.mp4 175989536 bytes
+content intro.png colours=859 top=3.5%
+content board.png colours=1126 top=8.8%
+content shop.png colours=766 top=18.4%
+scene differs intro vs board diff=68.8 (-tishot ignored if equal)
+scene differs intro vs shop diff=75.3 (-tishot ignored if equal)
+scene differs board vs shop diff=73.1 (-tishot ignored if equal)
+RESULT OK
