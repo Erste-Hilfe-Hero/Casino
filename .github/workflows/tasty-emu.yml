@@ -24,10 +24,11 @@ jobs:
       - name: Emulator image
         run: |
           set -e
+          export ANDROID_AVD_HOME="$HOME/avd"; mkdir -p "$ANDROID_AVD_HOME"; echo "ANDROID_AVD_HOME=$ANDROID_AVD_HOME" >> "$GITHUB_ENV"
           SDK="$ANDROID_HOME/cmdline-tools/latest/bin"
           yes | "$SDK/sdkmanager" "system-images;android-34;google_apis;x86_64" emulator platform-tools > /dev/null
           echo no | "$SDK/avdmanager" create avd -n t -k "system-images;android-34;google_apis;x86_64" -d pixel_6 > /dev/null
-          echo "hw.ramSize=4096" >> "$HOME/.android/avd/t.avd/config.ini"
+          echo "hw.ramSize=4096" >> "$ANDROID_AVD_HOME/t.avd/config.ini"
       - name: Fetch the app from the gate
         run: |
           set -euo pipefail
