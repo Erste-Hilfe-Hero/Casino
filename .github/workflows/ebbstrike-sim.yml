@@ -128,14 +128,14 @@ jobs:
             # start-up check: early timed shots show how soon the loading screen is on screen
             ( for s in 3 5 8 12 15 20 30; do while [ $(( $(date +%s) - T0 )) -lt $s ]; do sleep 0.2; done
                 xcrun simctl io "$UDID" screenshot "$D/raw-start-$s.png" >/dev/null 2>&1 && echo "timed shot $TAG start-$s at +$(( $(date +%s) - T0 ))s"; done ) &
-            seen=""
+            seen=""; T1=""
             DATA=""
             # the app waits after each shot until ack-<shot> sits in its Documents folder if it wants to; the sim draws ~9 fps
             for i in $(seq 1 3000); do
               sleep 0.5
               for s in $(grep -oE '\[Tour\] shot-[a-z0-9-]+' "$D/app.log" | awk '{print $2}'); do
                 case " $seen " in *" $s "*) continue;; esac
-                seen="$seen $s"; sleep 0.5
+                seen="$seen $s"; T1=${T1:-$(date +%s)}; sleep 0.5
                 xcrun simctl io "$UDID" screenshot "$D/raw-$s.png" >/dev/null 2>&1 && echo "shot $TAG $s"
                 [ -n "$DATA" ] || DATA=$(xcrun simctl get_app_container "$UDID" "$BID" data 2>/dev/null || true)
                 [ -n "$DATA" ] && mkdir -p "$DATA/Documents" && touch "$DATA/Documents/ack-${s#shot-}"
@@ -155,7 +155,9 @@ jobs:
             kill -INT $FILM 2>/dev/null || true; for k in $(seq 300); do kill -0 $FILM 2>/dev/null || break; sleep 1; done # 1.5 GB took over a minute to close (run 53149970936)
             [ -n "${FF:-}" ] || { pip3 install -q --break-system-packages imageio-ffmpeg >/dev/null 2>&1 || true; FF=$(python3 -c 'import imageio_ffmpeg as f; print(f.get_ffmpeg_exe())' || echo ffmpeg); }
             "$FF" -v error -y -i "$RUNNER_TEMP/$TAG.mov" -vf "scale='if(gt(iw,ih),1280,-2)':'if(gt(iw,ih),-2,1280)',fps=30" -c:v libx264 -preset veryfast -crf 29 -maxrate 900k -bufsize 2M -pix_fmt yuv420p -an "$D/film.mp4" > "$RUNNER_TEMP/$TAG-cut.log" 2>&1 || echo "::warning::film of $TAG not converted: $(tail -n 2 "$RUNNER_TEMP/$TAG-cut.log" | tr '\n' ' ')"
-            ls -la "$RUNNER_TEMP/$TAG.mov" "$D/film.mp4" 2>/dev/null || true
+            # the first battle once more in full size, for the preview video of the store (T1 = the battle is on the screen)
+            [ "$TAG" = iphone69 ] && [ -n "${T1:-}" ] && { "$FF" -v error -y -ss $((T1 - T0 - 4)) -t 60 -i "$RUNNER_TEMP/$TAG.mov" -c:v libx264 -preset veryfast -crf 18 -maxrate 11M -bufsize 20M -pix_fmt yuv420p -an "$D/battle.mp4" 2>&1 | tail -2 || true; }
+            ls -la "$RUNNER_TEMP/$TAG.mov" "$D/film.mp4" "$D/battle.mp4" 2>/dev/null || true
             # a file over 100 MB would make the push of all pictures fail
             [ -f "$D/film.mp4" ] && [ "$(stat -f %z "$D/film.mp4")" -gt 95000000 ] && { rm "$D/film.mp4"; echo "::warning::film of $TAG too large"; } || true
             kill $APPPID 2>/dev/null || true
