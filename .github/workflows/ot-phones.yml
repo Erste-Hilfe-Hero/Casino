@@ -61,12 +61,16 @@ jobs:
           curl -fsS --retry 8 --retry-delay 10 --retry-all-errors -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz" || exit 1
           tar -xzf "$RUNNER_TEMP/x.tgz" -C "$P"
           rc=0; bash "$P/check.sh" "$P" "$RES" > /dev/null 2>&1 & C=$!
-          ( sleep 2700; pkill -9 -P $C; kill -9 $C ) > /dev/null 2>&1 & S=$!
-          wait $C || rc=$?; kill $S 2>/dev/null || true
+          # a sign of life every minute, so a machine that stands still shows where: the gate keeps it as part 901 (text) and 902 (last picture)
+          beat() { while sleep 60; do { date -u; cat "$RES/check.txt"; echo "-- busy"; ps -Ao pcpu,pmem,etime,command 2>/dev/null | sort -rn | head -14 | cut -c1-150; tail -n 5 "$RES"/*.err "$RES"/*start.log; } > "$RUNNER_TEMP/beat.txt" 2>/dev/null; token > /dev/null
+            curl -fsS -m 40 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary "@$RUNNER_TEMP/beat.txt" "$GATE/part/901"; F=$(ls -t "$RES"/*.png "$RES"/*/*.png 2>/dev/null | head -1); [ -n "$F" ] && curl -fsS -m 40 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary "@$F" "$GATE/part/902"; done; }
+          beat > /dev/null 2>&1 & H=$!
+          ( sleep 1500; pkill -9 -P $C; kill -9 $C ) > /dev/null 2>&1 & S=$!
+          wait $C || rc=$?; kill -9 $S $H 2>/dev/null || true
           [ $rc -eq 0 ] && echo "check: passed" || echo "check: did not pass (report goes back through the gate)"
           cd "$RUNNER_TEMP"; tar -czf back.tgz -C "$RES" .; token
           split -b 90m -d -a 3 back.tgz part- 2>/dev/null || split -b 90m -a 3 back.tgz part-; i=0
-          for f in part-*; do curl -fsS --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary "@$f" "$GATE/part/$i" || exit 1; i=$((i+1)); done
+          for f in part-*; do curl -fsS -m 300 --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary "@$f" "$GATE/part/$i" || exit 1; i=$((i+1)); done
           SUM=$(python3 -c 'import hashlib; print(hashlib.sha256(open("back.tgz","rb").read()).hexdigest())')
-          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$i/$SUM" || exit 1
+          curl -fsS -m 300 --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$i/$SUM" || exit 1
           exit $rc
