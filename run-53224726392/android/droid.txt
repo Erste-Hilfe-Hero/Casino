@@ -1,0 +1,192 @@
+yes: standard output: Broken pipe
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+abis x86_64,arm64-v8a
+Performing Streamed Install
+Success
+DROID app gone right after boot
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+  package: com.nyrathen.ambergrave
+    Historical Process Exit for uid=10192
+        ApplicationExitInfo #0:
+          timestamp=2027-01-02 00:46:09.086 pid=4995 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=com.nyrathen.ambergrave reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 description=null state=empty trace=null
+01-02 00:45:39.259   549   621 I am_proc_died: [0,1046,WebViewLoader-x86_64,-700,0]
+01-02 00:45:53.600   549   601 I am_kill : [0,3825,com.android.intentresolver,0,change com.android.intentresolver]
+01-02 00:45:53.624   549   601 I am_kill : [0,3850,com.android.nfc,0,change com.android.nfc]
+01-02 00:45:54.040   549   601 I am_kill : [0,2623,com.google.android.gm,0,change com.google.android.gm]
+01-02 00:45:56.175   549   601 I am_kill : [0,4157,com.google.android.settings.intelligence,0,change com.google.android.settings.intelligence]
+01-02 00:46:06.639   549   601 I am_kill : [0,4286,com.google.android.settings.intelligence,0,change com.google.android.settings.intelligence]
+01-02 00:46:09.080   549   621 I ActivityManager: Process com.nyrathen.ambergrave (pid 4995) has died: fg  TOP 
+01-02 00:46:09.080   549   621 I am_proc_died: [0,4995,com.nyrathen.ambergrave,0,2]
+01-02 00:46:10.912   549  2459 I ActivityManager: Process com.android.externalstorage (pid 3001) has died: cch+45 CEM 
+01-02 00:46:10.912   549  2459 I am_proc_died: [0,3001,com.android.externalstorage,945,19]
+01-02 00:46:16.653   154   154 I lowmemorykiller: lmkd data connection established
+01-02 00:46:16.702   154   154 I lowmemorykiller: Using psi monitors for memory pressure detection
+01-02 00:46:16.702   154   154 I lowmemorykiller: Properties reinitilized
+01-02 00:46:16.703  5397  5397 I lowmemorykiller: lmkd updated properties successfully
+01-02 00:46:16.703   154   154 I lowmemorykiller: lmkd data connection dropped
+01-02 00:46:16.703   154   154 I lowmemorykiller: closing lmkd data connection
+01-02 00:46:18.612   549   980 I ActivityManager: Process com.google.android.gms (pid 1567) has died: fg  BTOP
+01-02 00:46:18.612   549   980 I am_proc_died: [0,1567,com.google.android.gms,0,3]
+01-02 00:46:18.624   549   562 I ActivityManager: Process com.google.android.gms.persistent (pid 1512) has died: fg  BTOP
+01-02 00:46:18.624   549   562 I am_proc_died: [0,1512,com.google.android.gms.persistent,0,3]
+01-02 00:46:18.891   549  2460 I ActivityManager: Process com.google.android.gms.ui (pid 4463) has died: fg  SVC 
+01-02 00:46:18.891   549  2460 I am_proc_died: [0,4463,com.google.android.gms.ui,0,10]
+-- around the end
+grep: write error: Broken pipe
+grep: write error: Broken pipe
+01-02 00:46:07.687  4995  4995 V GraphicsEnvironment: com.nyrathen.ambergrave is not listed in per-application setting
+01-02 00:46:07.818   549   634 I configuration_changed: 536872064
+01-02 00:46:07.857  1141  1193 W libc    : Access denied finding property "ro.vendor.aware_available"
+01-02 00:46:07.868  1769  2148 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+01-02 00:46:07.881   549   634 I wm_wallpaper_surface: [0,0,Window{9e98b5d u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}]
+01-02 00:46:07.882  1663  1663 W GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1557 onConfigurationChanged() : NewConfig = {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h363dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(128, 0 - 2400, 1
+01-02 00:46:07.882  1663  1663 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1575 changedMask : 20000480
+01-02 00:46:07.884  1663  1663 I StyledKeyboardTheme: StyledKeyboardTheme.<init>():87 Pref: [], themeName: [silk:], darkMode: [false], cacheKey: [overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c]
+01-02 00:46:07.884  1663  1663 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_materiallight_phone_400_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d
+01-02 00:46:07.884   549   567 W system_server: Long monitor contention with owner binder:549_5 (634) at android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int)(ActivityTaskManagerService.java:1133) waiters=1 in void com.android.server.wm.RootWindowContainer.onDisplayC
+01-02 00:46:07.884   549   567 I dvm_lock_sample: [system_server,1,android.ui,122,RootWindowContainer.java,2602,void com.android.server.wm.RootWindowContainer.onDisplayChanged(int),ActivityTaskManagerService.java,1133,android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(
+01-02 00:46:07.885   549   569 W system_server: Long monitor contention with owner binder:549_5 (634) at android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int)(ActivityTaskManagerService.java:1133) waiters=2 in void com.android.server.wm.WindowManagerService$LocalServ
+01-02 00:46:07.885   549   569 I dvm_lock_sample: [system_server,1,android.display,121,WindowManagerService.java,7661,void com.android.server.wm.WindowManagerService$LocalService.requestTraversalFromDisplayManager(),ActivityTaskManagerService.java,1133,android.content.res.Configuration com.android.server.wm.ActivityTaskManagerSe
+01-02 00:46:07.906  1180  1180 D b/254119092: DisplayController#onConfigurationChanged: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h363dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(128, 0 - 2400, 1017) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION
+01-02 00:46:07.910   549   566 V WindowManager:     info={id=9 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{3a69f8d Task{c8e6d02 #8 type=standard A=10192:com.nyrathen.ambergrave}}} m=CHANGE f=NONE p=WCT{RemoteToken{f88088f DefaultTaskDisplayArea@193583103}} leash=Surface(name=Task=8)/@0xb4c5f51 sb=Rect(0, 0 - 1080,
+01-02 00:46:08.000  1663  1663 I StyledKeyboardTheme: StyledKeyboardTheme.<init>():87 Pref: [], themeName: [silk:], darkMode: [false], cacheKey: [overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c]
+01-02 00:46:08.004  1663  1663 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_materiallight_phone_400_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d
+01-02 00:46:08.036   549  2419 I WindowManager: finishDrawing of orientation change: Window{c648d8 u0 ScreenDecorOverlayBottom} 155ms
+01-02 00:46:08.089  1180  1180 D b/254119092: TaskbarManager#mComponentCallbacks.onConfigurationChanged: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h363dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(128, 0 - 2400, 1017) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplay
+01-02 00:46:08.089  1180  1180 D b/254119092: ComponentCallbacks#onConfigurationChanged() configDiffForRecreate={CONFIG_ORIENTATION, CONFIG_SCREEN_SIZE, CONFIG_WINDOW_CONFIGURATION}
+01-02 00:46:08.111   549  2419 I WindowManager: finishDrawing of orientation change: Window{3b4cffd u0 ScreenDecorOverlay} 230ms
+01-02 00:46:08.149  4475  4591 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+01-02 00:46:08.187   549   570 I dvm_lock_sample: [system_server,1,android.anim,33,InputMonitor.java,121,void com.android.server.wm.InputMonitor$UpdateInputWindows.run(),ActivityTaskManagerService.java,1133,android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int),6]
+01-02 00:46:08.204  1088  1110 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:546)
+01-02 00:46:08.204  1088  1110 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
+01-02 00:46:08.226   549   622 I commit_sys_config_file: [overlays,34113]
+01-02 00:46:08.246  4995  4995 I auditd  : type=1400 audit(0.0:34): avc:  denied  { getattr } for  comm="then.ambergrave" path="/dev/pmsg0" dev="tmpfs" ino=385 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0 app=com.nyrathen.ambergrave
+01-02 00:46:08.246  4995  4995 W then.ambergrave: type=1400 audit(0.0:34): avc:  denied  { getattr } for  path="/dev/pmsg0" dev="tmpfs" ino=385 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0 app=com.nyrathen.ambergrave
+01-02 00:46:08.334   549   566 I wm_relaunch_resume_activity: [0,19627597,8,com.nyrathen.ambergrave/com.unity3d.player.UnityPlayerGameActivity,80000000]
+01-02 00:46:08.354  1141  1193 W libc    : Access denied finding property "ro.vendor.aware_available"
+01-02 00:46:08.431   549   566 W Looper  : Slow dispatch took 194ms android.fg h=android.os.Handler c=com.android.server.om.OverlayManagerService$$ExternalSyntheticLambda0@132cda0 m=0
+01-02 00:46:08.440  1663  1993 I PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdatesInternal():350 Latency of updating configurations from phenotype (experiment v4): 10
+01-02 00:46:08.440  1663  1993 I PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdates():277 Latency of updating configurations from phenotype (ExperimentV4): 10
+01-02 00:46:08.556  1663  1663 I StyledKeyboardTheme: StyledKeyboardTheme.<init>():87 Pref: [], themeName: [silk:], darkMode: [false], cacheKey: [overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c]
+01-02 00:46:08.556  1663  1663 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_400_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e
+01-02 00:46:08.639  4995  4995 I IL2CPP  : JNI_OnLoad
+01-02 00:46:08.639  4995  4995 V Unity   : Context Type: GameActivity
+01-02 00:46:08.919  4995  5054 I Unity   : UnityApplication::CreateInstance
+01-02 00:46:08.923  4995  5054 I Unity   : GameActivity Package Version '4.4.0'
+01-02 00:46:08.924  4995  5054 I Unity   : Starting Game Loop
+01-02 00:46:08.944  4995  4995 I wm_on_create_called: [19627597,com.unity3d.player.UnityPlayerGameActivity,performCreate,497]
+01-02 00:46:08.948  4995  4995 I wm_on_start_called: [19627597,com.unity3d.player.UnityPlayerGameActivity,handleStartActivity,1]
+01-02 00:46:08.948  4995  5054 I Unity   : Handle cmd APP_CMD_START(11)
+01-02 00:46:08.953  4995  4995 I wm_on_resume_called: [19627597,com.unity3d.player.UnityPlayerGameActivity,RESUME_ACTIVITY,3]
+01-02 00:46:08.953  4995  5054 I Unity   : Handle cmd APP_CMD_RESUME(12)
+01-02 00:46:08.957  4995  4995 I wm_on_top_resumed_gained_called: [19627597,com.unity3d.player.UnityPlayerGameActivity,topStateChangedWhenResumed]
+01-02 00:46:08.959  4995  4995 I wm_on_top_resumed_lost_called: [19627597,com.unity3d.player.UnityPlayerGameActivity,pausing]
+01-02 00:46:08.961  4995  4995 I wm_on_paused_called: [19627597,com.unity3d.player.UnityPlayerGameActivity,performPause,2]
+01-02 00:46:08.962  4995  5054 I Unity   : Handle cmd APP_CMD_PAUSE(14)
+01-02 00:46:08.962  4995  5054 I Unity   : Handle cmd APP_CMD_STOP(15)
+01-02 00:46:08.962  4995  4995 I wm_on_stop_called: [19627597,com.unity3d.player.UnityPlayerGameActivity,handleRelaunchActivity,0]
+01-02 00:46:08.962  4995  5054 I Unity   : Handle cmd APP_CMD_SAVE_STATE(13)
+01-02 00:46:08.967  4995  4995 I IL2CPP  : JNI_OnUnload
+01-02 00:46:09.047  4995  5054 I Unity   : Handle cmd APP_CMD_DESTROY(16)
+01-02 00:46:09.047  4995  5054 I Unity   : UnityApplication::DestroyInstance
+01-02 00:46:09.048  4995  5054 I Unity   : Starting Idle Loop
+01-02 00:46:09.048  4995  5054 I Unity   : UnityApplication::FinalDestroyInstance
+01-02 00:46:09.048  4995  5054 I Unity   : Quitting process
+01-02 00:46:09.075   549  2460 I WindowManager: WIN DEATH: Window{a3329a7 u0 com.nyrathen.ambergrave/com.unity3d.player.UnityPlayerGameActivity}
+01-02 00:46:09.075   549  2460 W InputManager-JNI: Input channel object 'a3329a7 com.nyrathen.ambergrave/com.unity3d.player.UnityPlayerGameActivity (client)' was disposed without first being removed with the input manager!
+01-02 00:46:09.080   549   621 I ActivityManager: Process com.nyrathen.ambergrave (pid 4995) has died: fg  TOP 
+01-02 00:46:09.080   549   621 I am_proc_died: [0,4995,com.nyrathen.ambergrave,0,2]
+fresh install 1 ok, loaded in 1.58 s
+fresh install 2 ok, loaded in 1.45 s
+fresh install 3 ok, loaded in 1.42 s
+fresh install 4 ok, loaded in 1.52 s
+fresh install 5 ok, loaded in 1.48 s
+fresh install 6 ok, loaded in 1.51 s
+fresh install 7 ok, loaded in 1.52 s
+fresh install 8 ok, loaded in 1.52 s
+picture 0-start-1 00:51:41
+picture 0-start-2 00:52:08
+picture 0-start-3 00:52:36
+picture 0-start-4 00:53:04
+picture 0-start-5 00:54:08
+picture 1-shop 00:54:55
+picture 1-shop-bundles 00:55:12
+picture 1-shop-outfits 00:55:29
+picture 2-title 00:55:37
+picture 3-begun 00:56:20
+picture 4-play-1 00:56:32
+picture 4-play-2 00:56:44
+picture 4-play-3 00:56:56
+picture 4-play-4 00:57:09
+picture 5-return 00:57:28
+DROID app runs at the end
+Unity lines 233 exceptions 7
+== exceptions
+== game lines
+01-02 00:51:14.225  7956  7978 I Unity   : [Ambergrave] step engine 70 ms, 0 pictures, at 0.07 s
+01-02 00:51:14.473  7956  7978 I Unity   : [Ambergrave] step texts 261 ms, 0 pictures, at 0.33 s
+01-02 00:51:14.490  7956  7978 I Unity   : [Ambergrave] boot 1.5.0 Android 2400x1080
+01-02 00:51:15.792  7956  7978 I Unity   : [Ambergrave] step interface 1318 ms, 4 pictures, at 1.65 s
+01-02 00:51:15.897  7956  7978 I Unity   : [Ambergrave] loaded in 1.40 s
+01-02 00:51:20.883  7956  7978 I Unity   : [Ambergrave] step models 51 5091 ms, 7 pictures, at 6.74 s
+01-02 00:51:23.462  7956  7978 I Unity   : [Ambergrave] step light 2579 ms, 2 pictures, at 9.32 s
+01-02 00:51:29.167  7956  7978 I Unity   : [Ambergrave] step ground 5705 ms, 1 pictures, at 15.02 s
+01-02 00:51:32.863  7956  7978 I Unity   : [Ambergrave] step camp 3696 ms, 1 pictures, at 18.72 s
+01-02 00:51:33.475  7956  7978 I Unity   : [Ambergrave] step title 612 ms, 0 pictures, at 19.33 s
+01-02 00:52:10.609  7956  7978 I Unity   : [Ambergrave] shaders ready, 20 in 29390 ms
+01-02 00:56:38.421  7956  7978 I Unity   : [Ambergrave] step simulation 304947 ms, 750 pictures, at 324.28 s
+01-02 00:56:39.388  7956  7978 I Unity   : [Ambergrave] step models 99 966 ms, 11 pictures, at 325.25 s
+01-02 00:56:40.231  7956  7978 I Unity   : [Ambergrave] step light 842 ms, 8 pictures, at 326.09 s
+01-02 00:56:43.369  7956  7978 I Unity   : [Ambergrave] step ground 3139 ms, 1 pictures, at 329.23 s
+01-02 00:56:43.610  7956  7978 I Unity   : [Ambergrave] step place 241 ms, 1 pictures, at 329.47 s
+01-02 00:56:45.051  7956  7978 I Unity   : [Ambergrave] step figures 1442 ms, 6 pictures, at 330.91 s
+01-02 00:56:45.213  7956  7978 I Unity   : [Ambergrave] step ready 162 ms, 0 pictures, at 331.07 s
+01-02 00:56:45.214  7956  7978 I Unity   : [Ambergrave] zone bw_verge 104x98, 158 figures, 1868 props
+01-02 00:56:51.514  7956  7978 I Unity   : [Ambergrave] quality: 3 fps, 100 % late, 3 hitches: step 0 -> 2 (very slow)
+01-02 00:56:58.323  7956  7978 I Unity   : [Ambergrave] quality: 4 fps, 100 % late, 3 hitches: step 2 -> 4 (very slow)
+01-02 00:57:14.889  7956  7978 W Unity   : [Ambergrave] low memory
+== store lines
+01-02 00:51:15.591  7956  7978 W BillingClient: There was an exception while unbinding service!
+01-02 00:51:15.591  7956  7978 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@f81f932
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at android.app.ContextImpl.unbindService(ContextImpl.java:2168)
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:923)
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbj(com.android.billingclient:billing@@8.3.0:1)
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:10)
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+01-02 00:51:15.591  7956  7978 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+01-02 00:51:15.592  7956  7978 W BillingClient: There was an exception while unbinding service!
+01-02 00:51:15.592  7956  7978 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@5b76000
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at android.app.ContextImpl.unbindService(ContextImpl.java:2168)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:923)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbj(com.android.billingclient:billing@@8.3.0:1)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:10)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.unity3d.player.ReflectionHelper.nativeProxyInvoke(Native Method)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.unity3d.player.ReflectionHelper.-$$Nest$smnativeProxyInvoke(Unknown Source:0)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.unity3d.player.t.invoke(SourceFile:491)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at $Proxy8.onBillingSetupFinished(Unknown Source)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzbi(com.android.billingclient:billing@@8.3.0:43)
+01-02 00:51:15.592  7956  7978 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.startConnection(com.android.billingclient:billing@@8.3.0:2)
+01-02 00:51:15.593  7956  7978 W BillingClient: There was an exception while unbinding service!
+01-02 00:51:15.593  7956  7978 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbw@bd2767e
+01-02 00:51:15.593  7956  7978 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
