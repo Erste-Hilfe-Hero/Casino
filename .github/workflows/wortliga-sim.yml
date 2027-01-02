@@ -18,6 +18,10 @@ concurrency:
 jobs:
   shots:
     runs-on: xcode-27
+    strategy: # both devices side by side: one tour takes half an hour
+      fail-fast: false
+      matrix:
+        device: [iphone69, ipad13]
     timeout-minutes: 120
     env:
       DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
@@ -101,6 +105,8 @@ jobs:
               done
               grep -qE '\[Autoplay\] (done|quit)' "$D/app.log" && break
               case $i in 45|60|90|150) [ -z "$seen" ] && xcrun simctl io "$UDID" screenshot "$D/raw-start-$i.png" >/dev/null 2>&1 && echo "timed shot $TAG start-$i";; esac
+              # optional line 4 of wl-sim.txt: stop each device after that many pictures
+              M=$(sed -n 4p "$GITHUB_WORKSPACE/wl-sim.txt" | tr -cd 0-9); [ -n "$M" ] && [ "$(echo $seen | wc -w)" -ge "$M" ] && { echo "stopped after $M pictures"; break; }
               [ $i -ge 1400 ] && { echo "tour did not finish in 1400 rounds"; break; }
               kill -0 $APPPID 2>/dev/null || { echo "app exited"; break; }
             done
@@ -124,6 +130,7 @@ jobs:
           }
           # optional line 2 of wl-sim.txt: the device tags to capture (default iphone69), e.g. "ipad13" to redo one device
           DEVS=$(sed -n 2p "$GITHUB_WORKSPACE/wl-sim.txt" | tr -d '\r'); DEVS=${DEVS:-iphone69}
+          case " $DEVS " in *" ${{ matrix.device }} "*) DEVS=${{ matrix.device }};; *) echo "no run on ${{ matrix.device }} asked for"; exit 0;; esac
           case " $DEVS " in *" iphone69 "*) run_device iphone69 1320 2868 "iPhone 18 Pro Max" "iPhone 17 Pro Max" "iPhone 16 Pro Max" "iPhone Air";; esac
           case " $DEVS " in *" ipad13 "*) run_device ipad13 2064 2752 "iPad Pro 13-inch" "iPad Pro (12.9-inch)" "iPad Air 13-inch";; esac
           find "$OUTD" -type f | sort
@@ -140,10 +147,12 @@ jobs:
           R="$RUNNER_TEMP/o"; git init -q "$R"; cd "$R"
           git config user.name "wortliga-sim"; git config user.email "wortliga-sim@users.noreply.github.com"
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          # run 53293349434: the mac lost its network for a minute here and every picture was gone: wait for it
+          for n in $(seq 1 40); do git ls-remote -q origin HEAD >/dev/null 2>&1 && break; echo "no network, try $n"; sleep 15; done
           if git fetch -q origin wortliga-sim-out; then git checkout -q -B out FETCH_HEAD; else git checkout -q -b out; fi
           mkdir -p "run-${GITHUB_RUN_ID}"; cp -R "$OUTD"/* "run-${GITHUB_RUN_ID}/"
-          git add "run-${GITHUB_RUN_ID}"; git commit -qm "sim run ${GITHUB_RUN_ID}"; git push -q origin out:wortliga-sim-out
-          echo "pushed run-${GITHUB_RUN_ID}"
+          git add "run-${GITHUB_RUN_ID}"; git commit -qm "sim run ${GITHUB_RUN_ID}"
+          for n in $(seq 1 20); do git push -q origin out:wortliga-sim-out && { echo "pushed run-${GITHUB_RUN_ID}"; break; }; sleep 15; git fetch -q origin wortliga-sim-out && git rebase -q FETCH_HEAD || true; done
       - name: Tell the build host it is done
         if: always()
         run: |
@@ -152,4 +161,4 @@ jobs:
           echo "::add-mask::$TOKEN"
           echo "run ${GITHUB_RUN_ID}" > done.txt; tar -czf done.tar.gz done.txt
           curl -fsS --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary @done.tar.gz "$GATE/part/0"
-          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/1/$(shasum -a 256 done.tar.gz | cut -d' ' -f1)"
+          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/1/$(shasum -a 256 done.tar.gz | cut -d' ' -f1)" || true # the other device said it already
