@@ -108,6 +108,8 @@ jobs:
               grep -qE '\[Autoplay\] (done|quit)' "$D/app.log" && break
               case $i in 45|60|90|150) [ -z "$seen" ] && xcrun simctl io "$UDID" screenshot "$D/raw-start-$i.png" >/dev/null 2>&1 && echo "timed shot $TAG start-$i";; esac
               [ $i -ge 900 ] && { echo "tour did not finish in 15 min"; break; }
+              # run 53224715910: 418 pictures ran into the 120 min job limit and the push was killed, so nothing arrived
+              [ $(( $(date +%s) - T0 )) -ge 4800 ] && { echo "tour stopped after 80 min, pictures so far are kept"; break; }
               kill -0 $APPPID 2>/dev/null || { echo "app exited"; break; }
             done
             kill $APPPID 2>/dev/null || true
