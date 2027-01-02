@@ -36,7 +36,7 @@ jobs:
               sleep 10
             done
           else GATE=$WANT; fi
-          printf '%s' "$GATE" | grep -qE '^https://[a-z0-9-]+\.trycloudflare\.com$' || { echo "no gate address for ios.txt"; exit 1; }
+          printf '%s' "$GATE" | grep -qE '^https://([a-z0-9-]+\.trycloudflare\.com|play\.nyrathen\.com/g-[0-9a-f]{32})$' || { echo "no gate address for ios.txt"; exit 1; }
           echo "gate=$GATE" >> "$GITHUB_OUTPUT"
   compile:
     needs: address
