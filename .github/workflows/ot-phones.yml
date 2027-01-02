@@ -1,0 +1,72 @@
+# Start checks of two phone builds that are exported elsewhere: an Android test app in an emulator (Linux machine with KVM) and
+# an exported Xcode project on the free Mac (Xcode 27), compiled unsigned and played in the simulator.
+# No secret and no app source lives here. The package comes from the build host through a gate; every request carries this
+# job's GitHub OIDC token, which the gate checks. build.txt holds the commit of the build: the small "address" job waits
+# until the build host has put "<commit> <address>" on its page. The log prints only step results, details travel back
+# through the gate; nothing is uploaded as an artifact and nothing is pushed.
+name: OT phone checks
+on:
+  push:
+    branches: [claude/project-thread-8vkvdg]
+    paths: [build.txt]
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: ot-phones
+  cancel-in-progress: true
+jobs:
+  address:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { kind: [android, ios] }
+    outputs:
+      android: ${{ steps.find.outputs.android }}
+      ios: ${{ steps.find.outputs.ios }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - id: find
+        run: |
+          set -uo pipefail
+          WANT=$(head -n1 build.txt | tr -d '[:space:]'); GATE=""
+          for i in $(seq 1 700); do
+            read -r C U _ <<< "$(curl -fsS -m 20 "https://play.nyrathen.com/legal/gate-ot-${{ matrix.kind }}.txt?t=$(date +%s)" 2>/dev/null | head -n1) x x"
+            [ "$C" = "$WANT" ] && { GATE=$U; break; }
+            sleep 10
+          done
+          printf '%s' "$GATE" | grep -qE '^https://(play\.nyrathen\.com/g-[0-9a-f]{32}|[a-z0-9-]+\.trycloudflare\.com)$' || { echo "no gate address"; exit 1; }
+          echo "${{ matrix.kind }}=$GATE" >> "$GITHUB_OUTPUT"
+  check:
+    needs: address
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { kind: android, machine: ubuntu-latest }
+          - { kind: ios, machine: xcode-27 }
+    runs-on: ${{ matrix.machine }}
+    timeout-minutes: 75
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      GATE: ${{ needs.address.outputs[matrix.kind] }}
+    steps:
+      - name: Fetch, check, send the report back
+        run: |
+          set -uo pipefail
+          P="$RUNNER_TEMP/pack"; RES="$RUNNER_TEMP/res"; mkdir -p "$P" "$RES"
+          token() { TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=ot-gate" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])'); echo "::add-mask::$TOKEN"; }
+          token
+          curl -fsS --retry 8 --retry-delay 10 --retry-all-errors -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz" || exit 1
+          tar -xzf "$RUNNER_TEMP/x.tgz" -C "$P"
+          rc=0; bash "$P/check.sh" "$P" "$RES" > /dev/null 2>&1 & C=$!
+          ( sleep 3300; kill $C ) > /dev/null 2>&1 & S=$!
+          wait $C || rc=$?; kill $S 2>/dev/null || true
+          [ $rc -eq 0 ] && echo "check: passed" || echo "check: did not pass (report goes back through the gate)"
+          cd "$RUNNER_TEMP"; tar -czf back.tgz -C "$RES" .; token
+          split -b 90m -d -a 3 back.tgz part- 2>/dev/null || split -b 90m -a 3 back.tgz part-; i=0
+          for f in part-*; do curl -fsS --retry 3 -X PUT -H "Authorization: Bearer $TOKEN" --data-binary "@$f" "$GATE/part/$i" || exit 1; i=$((i+1)); done
+          SUM=$(python3 -c 'import hashlib; print(hashlib.sha256(open("back.tgz","rb").read()).hexdigest())')
+          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $TOKEN" "$GATE/done/$i/$SUM" || exit 1
+          exit $rc
