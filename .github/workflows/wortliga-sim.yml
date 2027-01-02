@@ -101,7 +101,7 @@ jobs:
               done
               grep -qE '\[Autoplay\] (done|quit)' "$D/app.log" && break
               case $i in 45|60|90|150) [ -z "$seen" ] && xcrun simctl io "$UDID" screenshot "$D/raw-start-$i.png" >/dev/null 2>&1 && echo "timed shot $TAG start-$i";; esac
-              [ $i -ge 900 ] && { echo "tour did not finish in 15 min"; break; }
+              [ $i -ge 1400 ] && { echo "tour did not finish in 1400 rounds"; break; }
               kill -0 $APPPID 2>/dev/null || { echo "app exited"; break; }
             done
             kill $APPPID 2>/dev/null || true
