@@ -61,7 +61,7 @@ jobs:
           curl -fsS --retry 8 --retry-delay 10 --retry-all-errors -H "Authorization: Bearer $TOKEN" "$GATE/xcode.tar.gz" -o "$RUNNER_TEMP/x.tgz" || exit 1
           tar -xzf "$RUNNER_TEMP/x.tgz" -C "$P"
           rc=0; bash "$P/check.sh" "$P" "$RES" > /dev/null 2>&1 & C=$!
-          ( sleep 3300; kill $C ) > /dev/null 2>&1 & S=$!
+          ( sleep 2700; pkill -9 -P $C; kill -9 $C ) > /dev/null 2>&1 & S=$!
           wait $C || rc=$?; kill $S 2>/dev/null || true
           [ $rc -eq 0 ] && echo "check: passed" || echo "check: did not pass (report goes back through the gate)"
           cd "$RUNNER_TEMP"; tar -czf back.tgz -C "$RES" .; token
